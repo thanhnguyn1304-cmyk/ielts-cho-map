@@ -1009,7 +1009,7 @@ IELTS.addBook({
           },
           {
             "title": "LIFE ON MARS?",
-            "text": "<p><b>A</b> When scientists began observing Mars with their first primitive telescopes, they assumed from the start that the planet was peopled. The 18th-century astronomer William Herschel, noting the seasons and atmosphere of Mars, declared that 'its inhabitants enjoy a situation similar to our own'. Later, US scientist Percival Lowell argued that Martian canals had been built by technologically advanced Martians to transport water from the poles to the equator of their drying world.</p><p><b>B</b> The vision of an advanced culture trapped on a drying world was taken up by the British writer H.G. Wells in 1898 in his masterpiece The War of the Worlds, in which Earth is subjected to a pitiless invasion from a race of hideous Martians armed with poison gas and heat rays. Martians became synonymous with grotesque, threatening aliens, at least as far as the public was concerned.</p><p><b>C</b> Then, in the late 1960s, rocket science changed our image of Mars forever. The US Mariner probes swept past Mars and sent back pictures, not of a world covered in vegetation, as many scientists still expected, but of vistas of cratered, arid deserts.</p><p><b>D</b> A second area of support for the idea that living organisms could survive Mars's harshness has been provided by the study of extremophiles, bacteria that have been found in increasingly hostile landscapes on Earth – acid lakes, for example, and volcanoes. Since that time, two critical pieces of evidence have been found on Earth which support the idea that Mars has life. The first is known as ALH84001, a meteorite that was blasted into space when a large body struck Mars 15 million years ago and which spiralled across the solar system to crash into the Antarctic.</p><p><b>E</b> Mars lost its magnetic field several billion years ago, explains British astronomer Paul Murdin. 'Earth retained one, and it protects our atmosphere. Without that protection, Mars's gases and water boiled off.' In the past few years, astronomers have become convinced that the Martian surface, although hostile and arid today, was once lush and welcoming. Images sent back by recent probes such as the Mars Global Surveyor have revealed dried-up riverbeds and old estuaries.</p><p><b>F</b> And where there is ice, there is likely to be liquid water, probably underneath.</p><p><b>G</b> These are aimed at conducting experiments to detect the presence of a substance called carbon 13 in soil and rock samples on Mars.</p><p><b>H</b> 'For a start, we will be able to find out if Martian organisms have DNA, the golden molecule that controls the replication of earthly creatures.'</p>",
+            "text": "<p><b>A</b> When scientists began observing Mars with their first primitive telescopes, they assumed from the start that the planet was peopled. The 18th-century astronomer William Herschel, noting the seasons and atmosphere of Mars, declared that 'its inhabitants enjoy a situation similar to our own'. A century later, astronomers asserted that they could detect canals running across the Martian landscape. These canals, argued US scientist Percival Lowell, had been built by technologically advanced Martians to transport water from the poles to the equator of their drying world. 'Martian folk are possessed of inventions of which we have not dreamed,' he argued.</p><p><b>B</b> The vision of an advanced culture trapped on a drying world was taken up by the British writer H.G. Wells in 1898 in his masterpiece The War of the Worlds, in which Earth is subjected to a pitiless invasion from a race of hideous Martians armed with poison gas and heat rays. Martians became synonymous with grotesque, threatening aliens, at least as far as the public was concerned. Scientists were more restrained, but still supported the idea that the planet might support relatively complex life forms.</p><p><b>C</b> Then, in the late 1960s, rocket science changed our image of Mars forever. The US Mariner probes swept past Mars and sent back pictures, not of a world covered in vegetation, as many scientists still expected, but of vistas of cratered, arid deserts. Finally, in 1975, two huge US probes settled on the Martian surface and began a series of experiments aimed at pinpointing, once and for all, the existence of air-breathing organisms. None were found, for the Viking probes landed in areas as dead as the Sahara Desert. All that was sent back were images of a bleak, boulder-strewn terrain. Mars was declared officially dead – for a while.</p><p><b>D</b> Since that time, two critical pieces of evidence have been found on Earth which support the idea that Mars has life. The first is known as ALH84001, a meteorite that was blasted into space when a large body struck Mars 15 million years ago and which spiralled across the solar system to crash into the Antarctic. Analysis carried out by NASA scientist Imre Friedmann showed that the meteorite contained elements identical to those found on Mars by the Viking probes, and revealed chains of crystals similar to those created by earthbound bacteria. Friedmann believes that these could only have been created by living organisms. Others, however, argue that the crystals could have been laid down by simple chemical processes. A second area of support for the idea that living organisms could survive Mars's harshness has been provided by the study of extremophiles, bacteria that have been found in increasingly hostile landscapes on Earth – acid lakes, for example, and volcanoes.</p><p><b>E</b> In the past few years, astronomers have become convinced that the Martian surface, although hostile and arid today, was once lush and welcoming. Images sent back by recent probes such as the Mars Global Surveyor have revealed dried-up riverbeds and old estuaries. Rivers poured into ancient seas, it appears, and rain swept the sodden terrain. Then catastrophe struck. Mars lost its magnetic field several billion years ago, explains British astronomer Paul Murdin. 'Earth retained one, and it protects our atmosphere. Without that protection, Mars's gases and water boiled off.' That is why they are so different today.</p><p><b>F</b> The discovery of signs of water on Mars has changed everything. Some researchers believe that water from underground reservoirs still gushes through Martian valleys as occasional flash floods bubble to the surface. In the 1990s, the Mars Odyssey probe began to map the chemical make-up of the Mars soil, and discovered that much of the ground in the southern hemisphere of Mars is mixed with large quantities of ice. And where there is ice, there is likely to be liquid water, probably underneath. 'There are huge underground reservoirs on Mars,' says Marcello Coradini, head of planetary exploration for the European Space Agency. 'I am now convinced of that.'</p><p><b>G</b> Current projects are hoping to clarify the question of the presence of water once and for all. These are aimed at conducting experiments to detect the presence of a substance called carbon 13 in soil and rock samples on Mars; this would be, according to some researchers, an unequivocal indicator of the presence of living organisms, past or present.</p><p><b>H</b> But would the presence of a few Martian organisms alter our world view in any significant way? Professor Juan Pérez Mercader of Madrid's Centre for Astrobiology in Spain believes that it would. 'For a start, we will be able to find out if Martian organisms have DNA, the golden molecule that controls the replication of earthly creatures.' If there is no DNA, that would show that Martian biology is quite unlike Earth's, and that on two planets, side by side in the same solar system, life evolved independently. If DNA is located, it would mean that life on Mars and on Earth may spring from the same source. 'If organisms can pop up that easily, our chances of finding intelligent versions elsewhere in the universe will look extremely good,' Pérez Mercader states. The discovery of any evidence of living organisms on Mars would also mean renewed purpose for manned space flight projects.</p>",
             "groups": [
               {
                 "instr": "Questions 27–32<br>Reading Passage 3 has eight paragraphs, <b>A–H</b>.<br>Which paragraph contains the following information?<br>Write the correct letter, <b>A–H</b>, in boxes 27–32 on your answer sheet.",
@@ -1018,27 +1018,27 @@ IELTS.addBook({
                 "items": [
                   {
                     "q": 27,
-                    "text": "a reference to Martian material found on Earth"
+                    "text": "evidence that a rock found on Earth originated on Mars"
                   },
                   {
                     "q": 28,
-                    "text": "an explanation of the chemical test designed for Mars samples"
+                    "text": "a plan to analyse material on Mars"
                   },
                   {
                     "q": 29,
-                    "text": "a reason why Mars lost its atmosphere and surface water"
+                    "text": "the reason Mars is no longer similar to Earth"
                   },
                   {
                     "q": 30,
-                    "text": "the likelihood of liquid water below the ice layer"
+                    "text": "an observation suggesting that there is currently water on Mars"
                   },
                   {
                     "q": 31,
-                    "text": "the theory of canals carrying polar water"
+                    "text": "a claim that construction had taken place on Mars"
                   },
                   {
                     "q": 32,
-                    "text": "a genetic investigation planned for Martian organisms"
+                    "text": "a possibility that humans and Martians could share the same origins"
                   }
                 ]
               },
@@ -1050,40 +1050,40 @@ IELTS.addBook({
                     "q": 33,
                     "text": "The 18th-century astronomer William Herschel believed that",
                     "options": [
-                      "Mars had no atmosphere",
-                      "living conditions on Mars resembled those on Earth",
-                      "canals were constructed by Martians",
-                      "Mars was completely covered in water"
+                      "the Martians were physically similar to humans.",
+                      "the Martian environment resembled that of Earth.",
+                      "members of the Martian race were extremely primitive.",
+                      "the climatic conditions on Mars were very dry."
                     ]
                   },
                   {
                     "q": 34,
-                    "text": "H.G. Wells' novel The War of the Worlds depicted Martians as",
+                    "text": "At the end of the 19th century, the public's ideas about Martians changed because of",
                     "options": [
-                      "peaceful farmers",
-                      "creatures without technology",
-                      "grotesque and aggressive invaders",
-                      "invisible beings"
+                      "scientific discussion.",
+                      "media reports.",
+                      "a work of literature.",
+                      "a magazine illustration."
                     ]
                   },
                   {
                     "q": 35,
-                    "text": "The Mariner probes of the late 1960s showed that Mars was",
+                    "text": "What does the writer say happened in the 1960s?",
                     "options": [
-                      "rich in vegetation",
-                      "inhabited by simple organisms",
-                      "warm and humid",
-                      "a desolate world with craters and deserts"
+                      "The appearance of some regions of Mars changed.",
+                      "Evidence of organisms was found on Mars.",
+                      "The Martian atmosphere was tested scientifically.",
+                      "Earlier beliefs about Mars were disproven."
                     ]
                   },
                   {
                     "q": 36,
-                    "text": "The study of extremophiles on Earth indicates that",
+                    "text": "The study of extremophiles suggests that",
                     "options": [
-                      "organisms can survive in exceptionally hostile environments",
-                      "bacteria cannot survive on Mars",
-                      "Mars has higher volcanic activity than Earth",
-                      "volcanoes prevent the existence of life"
+                      "organisms can survive on Mars.",
+                      "organisms on Earth are like those found on Mars.",
+                      "Martian conditions resemble those in Earth's volcanoes.",
+                      "Martian crystals can survive acid conditions."
                     ]
                   }
                 ]
@@ -1099,19 +1099,19 @@ IELTS.addBook({
                 "items": [
                   {
                     "q": 37,
-                    "text": "Percival Lowell argued that canals were constructed to transport water on Mars."
+                    "text": "Lowell believed that Martian technology was more developed than human technology."
                   },
                   {
                     "q": 38,
-                    "text": "Analysis of ALH84001 conclusively proved that life never existed on Mars."
+                    "text": "Information gained from Viking probes remains unchallenged."
                   },
                   {
                     "q": 39,
-                    "text": "Evidence suggests the Martian surface had abundant water in its distant past."
+                    "text": "There is evidence that there has been significant climate change on Mars."
                   },
                   {
                     "q": 40,
-                    "text": "If Martian DNA is found, it will definitely differ from earthly DNA."
+                    "text": "Spanish scientists plan to launch space probes if DNA is found on Mars."
                   }
                 ]
               }

@@ -10,6 +10,43 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def vol8_t2_mars(reading, restored):
+    """VOL 8 Test 2 "Life on Mars?": the site had a cut-down passage (C, D and F-H shortened,
+    the Friedmann, Viking, Coradini and Perez Mercader material missing) and rewritten questions
+    27-40. Restore the PDF's passage (pages 21-22) and question wording (pages 23-24). The PDF's
+    key (D G E F A H B C D A, YES NO YES NOT GIVEN) is unchanged and fits this text."""
+    p = reading(208, 2)['passages'][2]
+    p['text'] = restored['v8-t2-p3']['html']
+    match, mcq, yng = p['groups']
+    for it, text in zip(match['items'], [
+            'evidence that a rock found on Earth originated on Mars',
+            'a plan to analyse material on Mars',
+            'the reason Mars is no longer similar to Earth',
+            'an observation suggesting that there is currently water on Mars',
+            'a claim that construction had taken place on Mars',
+            'a possibility that humans and Martians could share the same origins']):
+        it['text'] = text
+    for it, (text, options) in zip(mcq['items'], [
+            ('The 18th-century astronomer William Herschel believed that',
+             ['the Martians were physically similar to humans.', 'the Martian environment resembled that of Earth.',
+              'members of the Martian race were extremely primitive.', 'the climatic conditions on Mars were very dry.']),
+            ("At the end of the 19th century, the public's ideas about Martians changed because of",
+             ['scientific discussion.', 'media reports.', 'a work of literature.', 'a magazine illustration.']),
+            ('What does the writer say happened in the 1960s?',
+             ['The appearance of some regions of Mars changed.', 'Evidence of organisms was found on Mars.',
+              'The Martian atmosphere was tested scientifically.', 'Earlier beliefs about Mars were disproven.']),
+            ('The study of extremophiles suggests that',
+             ['organisms can survive on Mars.', 'organisms on Earth are like those found on Mars.',
+              "Martian conditions resemble those in Earth's volcanoes.", 'Martian crystals can survive acid conditions.'])]):
+        it['text'], it['options'] = text, options
+    for it, text in zip(yng['items'], [
+            'Lowell believed that Martian technology was more developed than human technology.',
+            'Information gained from Viking probes remains unchallenged.',
+            'There is evidence that there has been significant climate change on Mars.',
+            'Spanish scientists plan to launch space probes if DNA is found on Mars.']):
+        it['text'] = text
+
+
 def vol5_t5_listening(listening):
     """VOL 5 Test 5 Listening checked against a transcript of the recordings. The key file had a
     typo in Q3 and shifted Q34-37 by one gap."""
@@ -350,6 +387,7 @@ def main():
     robot = reading(208, 4)['passages'][1]
     restored = json.loads((ROOT / 'tools/original-content-excerpts.json').read_text(encoding='utf8'))
     robot['text'] = robot['text'].split('<p><b>F</b>')[0] + restored['v8-t4-p2-FG']['html']
+    vol8_t2_mars(reading, restored)
 
     changed = {}
     for path, text, start, end, obj, before in registrations:

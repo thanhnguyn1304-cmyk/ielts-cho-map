@@ -876,12 +876,12 @@ IELTS.addBook({
         "passages": [
           {
             "title": "Australia's cane toad problem",
-            "text": "<p>Australia to control pests has itself become a pest</p><p><b>A</b> In the north of Australia there are many sugar cane plantations, which early in the 20th century were plagued by native pests, especially the grey-backed cane beetle. This was a species of beetle whose larvae, the infant form of the beetle, live underground in the soil in the sugar cane fields. The sugar cane plants were weakened or died because their roots were eaten by the larvae.</p><p><b>B</b> Chemical pesticides were tried in the early 20th century. Chemicals like arsenic and copper were used, but these were not only expensive but also stayed in the environment and were poisonous to people, plants and animals. Biological control seemed to offer a much better solution. For example, in 19th-century France toads were sold to gardeners at markets in Paris to eat insect pests in their gardens.</p><p><b>C</b> In 1926 there had been a highly successful prevention of the increase of the exotic prickly-pear cactus by the introduction of a moth from Argentina. Encouraged by this, entomologists thought toads could do the same for the cane beetle.</p><p><b>D</b> In 1935, an Australian entomologist brought 101 cane toads from Hawaii and released them in sugar cane plantations in the north of Australia. However, over the following years it became clear that the cane toads were a failure. There was a fatal flaw in the plan to use them as a form of biological control. This was that earthbound cane toads were expected to eat the mostly flying adult beetles in order to eliminate the soil-dwelling beetle larvae that ate the roots of the cane sugar plants. This, of course, cane toads could not do.</p><p><b>E</b> The toads quickly multiplied and spread. Walter Froggatt, an entomologist, forecast that cane toads might become as great a pest in Australia as rabbits. However, Froggatt's peers rebuked him and eminent scientists branded his views 'decidedly pessimistic'.</p><p><b>F</b> Average-sized adults are 10–15 cm long and weigh more than a kilo. It is now clear that freshwater crocodiles, goannas (large lizards) and dingoes (wild dogs) have died after eating cane toads. As their numbers increase, they are taking over more and more of the land where native Australian fauna live.</p>",
+            "text": "<p>Australia to control pests has itself become a pest</p><p><b>A</b> In the north of Australia there are many sugar cane plantations, which early in the 20th century were being damaged by a particular pest. This was a species of beetle whose larvae, the infant form of the beetle, live underground in the soil in the sugar cane fields. The sugar cane plants were weakened or died because their roots were eaten by the larvae. This had serious economic consequences for sugar cane farmers. Modern pesticides were not developed until the 1940s, so farmers had to use what was available at the time. Chemicals like arsenic and copper were used, but these were not only expensive but also stayed in the environment and were poisonous to people, plants and animals. It was generally acknowledged by government, farmers and scientists that cheaper and safer methods of pest control had to be found.</p><p><b>B</b> A promising replacement for copper and arsenic was the use of biological control. Farmers already used some forms of biological pest control in the form of predatory and parasitic wasps and flies, insect-eating birds, and plants from different regions or countries to control pests. Common practice was to release these introduced agents into new environments, the expectation being that they would destroy resident pests. Some species of toad already had successful records as agents of biological control in gardens. For example, in 19th-century France toads were sold to gardeners at markets in Paris to eat insect pests in their gardens. In the early 20th century French sugar cane farmers first took giant toads from South America to control pests in their Caribbean sugar cane plantations. Although there is no evidence that these toads did help to control pests, sugar cane scientists then carried some of these toads from Jamaica and Barbados to Puerto Rico and from there to Hawaii.</p><p><b>C</b> The idea of biological control of pests was not new to Australia. For example, in 1926 there had been a highly successful prevention of the increase of the exotic prickly-pear cactus by the introduction of a moth from Argentina. This success added strength to the argument that biological control was the answer to the sugar cane industry's pest problems. Accordingly, in the early 1930s a decision was taken to introduce the giant South American toads, which in Australia are now commonly called cane toads, into Australian sugar cane plantations.</p><p><b>D</b> In 1935, an Australian entomologist brought 101 cane toads from Hawaii and released them in sugar cane plantations in the north of Australia. However, over the following years it became clear that the cane toads were a failure. There was a fatal flaw in the plan to use them as a form of biological control. This was that earthbound cane toads were expected to eat the mostly flying adult beetles in order to eliminate the soil-dwelling beetle larvae that ate the roots of the cane sugar plants. This, of course, cane toads could not do.</p><p><b>E</b> Prior to their introduction in Australia, there had been very few opponents and only one made his views public. He was a retired former Chief Entomologist from the state government of New South Wales named Walter Froggatt. He forecast that cane toads might become as great a pest in Australia as rabbits. However, Froggatt's peers rebuked him and eminent scientists branded his views 'decidedly pessimistic'. It is estimated that today as many as a hundred million cane toads form a toxic infestation which is slowly spreading throughout the land.</p><p><b>F</b> Cane toads are large, heavily built amphibians. Average-sized adults are 10-15 cm long and weigh more than a kilo. They have large swellings on each shoulder from which they squirt poison when they are threatened. This venom contains 14 different chemicals, but they do not appear to be harmful to humans as no-one has died in Australia from cane toad poison. Until recently there was no understanding of the toxicity of cane toad poison, but it is now clear that freshwater crocodiles, goannas (large lizards) and dingoes (wild dogs) have died after eating cane toads. Cane toads compete with native Australian fauna for food, and eat the eggs and young of ground-nesting birds. As their numbers increase, they are taking over more and more of the land where native Australian fauna live.</p><p><b>G</b> The lesson that can be learned from the introduction of cane toads is important. It is wrong to think that such an awful biological event could not be repeated. In this instance, the catalyst was the overwhelming consensus of support for introducing cane toads to Australia. The error was that there was little or no testing of these biological agents before they were introduced to see what unplanned effects they might have on the environment.</p>",
             "groups": [
               {
                 "instr": "Questions 1–7<br>Complete the notes below.<br>Write <b>ONE WORD ONLY</b> from the passage for each answer.",
                 "type": "html",
-                "html": "<h4>The cane toad in Australia</h4><ul><li>In northern Australia, cane plantations were threatened by a [[1]].</li><li>The larvae damaged plants by eating the [[2]].</li><li>Early chemical controls were toxic and [[3]].</li><li>In Paris, toads had been sold to [[4]] for biological pest control.</li><li>A successful control program in 1926 used a [[5]] against prickly-pear cactus.</li><li>In 1935, 101 toads were introduced from [[6]].</li><li>Because toads could not fly to catch adult beetles, the release was a [[7]].</li></ul>"
+                "html": "<h4>Pest control</h4><p><b>Early 20th-century problems in Australia</b></p><ul><li>The larvae of a type of [[1]] were a serious pest in sugar cane fields.</li><li>Its larvae ate the [[2]] of the plant.</li><li>Chemical pesticides were unsatisfactory because they were: poisonous; [[3]]; difficult to remove from the ground</li></ul><p><b>Experiences with biological pest control</b></p><ul><li>The use of insects, plants and birds was widespread.</li><li>In the 19th century French [[4]] used toads.</li><li>In Australia a [[5]] stopped the spread of prickly-pear cactus.</li><li>Cane toads were brought to Australia from [[6]].</li><li>Cane toads proved to be a [[7]] as pest control.</li></ul>"
               },
               {
                 "instr": "Questions 8–13<br>Do the following statements agree with the information given in Reading Passage 1?<br>In boxes 8–13 on your answer sheet, choose<br><b>TRUE</b> if the statement agrees with the information<br><b>FALSE</b> if the statement contradicts the information<br><b>NOT GIVEN</b> if there is no information on this",
@@ -894,27 +894,27 @@ IELTS.addBook({
                 "items": [
                   {
                     "q": 8,
-                    "text": "Cane toads successfully eliminated soil-dwelling larvae."
+                    "text": "The outcome of the introduction of cane toads was immediately obvious."
                   },
                   {
                     "q": 9,
-                    "text": "Froggatt suggested that cane toads would reproduce faster than rabbits."
+                    "text": "Rabbits were introduced to Australia to control weeds."
                   },
                   {
                     "q": 10,
-                    "text": "Other scientists disagreed with Froggatt's warnings about cane toads."
+                    "text": "Walter Froggatt was criticised for his efforts to stop the introduction of the cane toad to Australia."
                   },
                   {
                     "q": 11,
-                    "text": "Cane toads in Australia grew larger than those in Hawaii."
+                    "text": "The average size of cane toads has increased since their introduction."
                   },
                   {
                     "q": 12,
-                    "text": "Australian predators have not been harmed by eating cane toads."
+                    "text": "Australian animals can eat cane toads safely."
                   },
                   {
                     "q": 13,
-                    "text": "Cane toads are reducing the habitat available to native fauna."
+                    "text": "In many places cane toads are gaining control of the habitats of Australian fauna."
                   }
                 ]
               }
@@ -922,7 +922,7 @@ IELTS.addBook({
           },
           {
             "title": "Farmers",
-            "text": "<p>An iconic chain store in New Zealand reaches a milestone</p><p><b>A</b> The chain of stores known as Farmers began one hundred years ago as a mail order business in Auckland, New Zealand. Gary Blumenthal, whose family have been customers for three generations, understands well the role Farmers have played in New Zealand culture. 'We were on holiday in Auckland,' he explains, 'and I decided that the lookout tower on top of the Farmers building would be a unique place to fit the ring on my new fiancée's finger.' The couple has been married for 50 years.</p><p><b>B</b> Right from the outset, Laidlaw guaranteed customer satisfaction, and those who were not entirely happy with a purchase would receive a full refund with no questions asked. This was certainly the first time such a guarantee had been made by a New Zealand retailer and was probably one of the first worldwide.</p><p><b>C</b> By the time the Hobson Street store opened in 1920 in order to sell directly to customers for the first time, Laidlaw had established buying offices in New York and London so as to offer his customers the latest designs. Whether managers or workers, they all emphasize how the company represented a large family.</p><p><b>D</b> Farmers was once home to genteel tea rooms, children's playgrounds, and an annual sale to celebrate the birthday of Hector the Parrot who came to embody the store in the eyes of many shoppers and who died, aged 131, in the 1970s. You could buy houses from Farmers, and its saddle factory supplied the armed forces. In fact, although the company has grown considerably over the years, today it sells a narrower assortment of products than in the past.</p><p><b>E</b> Walk through a Farmers store today and you'll see big changes. Its most recent branch in the suburb of Albany is filled with bright lights and big brands. The branch sells cosmetics from 16 different international companies and buys from approximately 500 suppliers.</p><p><b>F</b> Farmers almost didn't pull through one economic crisis. In the mid-1980s, business was booming and the company had stores throughout the country. Then, with sales topping $375 million, it was taken over by Chase Corporation. Following the stock market crash of 1987, Lincoln Laidlaw recalls how the company was divided up, but the core business remained resilient.</p>",
+            "text": "<p>An iconic chain store in New Zealand reaches a milestone</p><p><b>A</b> The chain of stores known as Farmers began one hundred years ago as a mail order company. Today the Farmers chain employs 3,500 staff across 58 branches making it the most venerable institution of its type in New Zealand. 'Coming to Farmers once a week has become woven into the fabric of New Zealand culture,' says business historian Ian Hunter. By 1960, one in every ten people had an account with the company. It was not only a shop but also hosted the largest annual parade in the country, the Santa parade each Christmas time. Gary Blumenthal, whose family have been customers for three generations, understands well the role Farmers have played in New Zealand culture. 'We were on holiday in Auckland,' he explains, 'and I decided that the lookout tower on top of the Farmers building would be a unique place to fit the ring on my new fiancée's finger.' The couple has been married for 50 years.</p><p><b>B</b> Farmers' longevity can be attributed to the philosophy fostered by Robert Laidlaw, the Scottish immigrant who established the business. Right from the outset, Laidlaw guaranteed customer satisfaction, and those who were not entirely happy with a purchase would receive a full refund with no questions asked. This was certainly the first time such a guarantee had been made by a New Zealand retailer and was probably one of the first worldwide. Laidlaw believed that the scheme could work if he ensured that every product sold was of the highest quality relative to its price.</p><p><b>C</b> Another important aspect of the Farmers' philosophy was to internationalize the New Zealand market. By the time the Hobson Street store opened in 1920 in order to sell directly to customers for the first time, Laidlaw had established buying offices in New York and London so as to offer his customers the latest designs. This was a bold move in those days and won Farmers a devoted following. It's also true that whoever you speak to regarding Farmers in the early years, whether managers or workers, they all emphasize how the company represented a large family. Everyone employed by Laidlaw felt they were building something that would ultimately be to the benefit of the whole country. For example, to mark the centenary celebrations, 58 Farmers' stores around the country announced the neighborhood charities they would raise funds for everything from guide dog services to volunteer fire brigades will benefit.</p><p><b>D</b> Farmers has always had a heart, according to former board chairman Rawdon Busfield. 'One day I was in the Hobson Street store and a woman came in with two small children – they didn't have a lot of money, you could tell. That week we had a special on, a big bar of chocolate for a shilling... But the boy only had a penny. I took the penny and gave him the chocolate.' However, not everything has stayed the same. Farmers was once home to genteel tea rooms, children's playgrounds, and an annual sale to celebrate the birthday of Hector the Parrot – who came to embody the store in the eyes of many shoppers and who died, aged 131, in the 1970s. You could buy houses from Farmers, and its saddle factory supplied the armed forces. In fact, although the company has grown considerably over the years, today it sells a narrower assortment of products than in the past.</p><p><b>E</b> Walk through a Farmers store today and you'll see big changes. Its most recent branch in the suburb of Albany is filled with bright lights and big brands. The branch sells cosmetics from 16 different international companies and buys from approximately 500 suppliers, of which about 30 percent are locally owned. 'Eight or ten years ago,' says current chief executive Rod McDermott, 'lots of brands wouldn't partner with us. We weren't in trouble as such, but we could have been doing much better because we were focused too much on price and not on fashion. The reorientation of the last decade has seen a great improvement.'</p><p><b>F</b> Farmers almost didn't pull through one economic crisis. In the mid-1980s, business was booming and the company had stores throughout the country. Then, with sales topping $375 million, it was taken over by Chase Corporation. Lincoln Laidlaw, the son of the company's founder, remembers the dark days following the stock market crash of 1987 and the collapse of the Chase Corporation. 'The business was being divided up,' he says, 'and I believe that the original culture of the store was dispelled and it hasn't been recovered. That's a shame, but the business is still strong.' For a few turbulent years the stores were controlled first by a consortium of Australian banks, and later a local corporation. In 2003, it went back into 'family' ownership with the purchase by the James Pascoe Group owned by an established New Zealand retail family. Brand power has made Farmers profitable again, according to McDermott. 'And now we're becoming the brand we used to be... It's like the rebirth of an icon.'</p>",
             "groups": [
               {
                 "instr": "Questions 14–18<br>Reading Passage 2 has six paragraphs, <b>A–F</b>.<br>Which paragraph contains the following information?<br>Write the correct letter, <b>A–F</b>, in boxes 14–18 on your answer sheet.",
@@ -959,31 +959,31 @@ IELTS.addBook({
               {
                 "instr": "Questions 23–26<br>Look at the following people (Questions 23–26) and the list of ideas below.<br>Match each person with the correct idea, <b>A–F</b>.",
                 "type": "match",
-                "boxTitle": "Ideas",
+                "boxTitle": "List of Ideas",
                 "box": [
                   [
                     "A",
-                    "Remembered the division of the company after an economic crisis"
+                    "The character of the company has changed for the worse."
                   ],
                   [
                     "B",
-                    "Proposed expanding store services into rural regions"
+                    "The store is selling more local products than in the past."
                   ],
                   [
                     "C",
-                    "Established international mail order standards"
+                    "The company believes in offering lower prices than their competitors."
                   ],
                   [
                     "D",
-                    "Believed the company has maintained its caring ethos"
+                    "The staff has always believed in generosity."
                   ],
                   [
                     "E",
-                    "Emphasized how deeply woven the store was in national culture"
+                    "The store is an integral part of the local way of life."
                   ],
                   [
                     "F",
-                    "Noted that shifting focus to high-end brands brought commercial improvement"
+                    "The store needed to change its approach to business."
                   ]
                 ],
                 "items": [
@@ -1009,7 +1009,7 @@ IELTS.addBook({
           },
           {
             "title": "LIFE ON MARS?",
-            "text": "<p><b>A</b> When scientists began observing Mars with their first primitive telescopes, they assumed from the start that the planet was peopled. The 18th-century astronomer William Herschel, noting the seasons and atmosphere of Mars, declared that 'its inhabitants enjoy a situation similar to our own'. A century later, astronomers asserted that they could detect canals running across the Martian landscape. These canals, argued US scientist Percival Lowell, had been built by technologically advanced Martians to transport water from the poles to the equator of their drying world. 'Martian folk are possessed of inventions of which we have not dreamed,' he argued.</p><p><b>B</b> The vision of an advanced culture trapped on a drying world was taken up by the British writer H.G. Wells in 1898 in his masterpiece The War of the Worlds, in which Earth is subjected to a pitiless invasion from a race of hideous Martians armed with poison gas and heat rays. Martians became synonymous with grotesque, threatening aliens, at least as far as the public was concerned. Scientists were more restrained, but still supported the idea that the planet might support relatively complex life forms.</p><p><b>C</b> Then, in the late 1960s, rocket science changed our image of Mars forever. The US Mariner probes swept past Mars and sent back pictures, not of a world covered in vegetation, as many scientists still expected, but of vistas of cratered, arid deserts. Finally, in 1975, two huge US probes settled on the Martian surface and began a series of experiments aimed at pinpointing, once and for all, the existence of air-breathing organisms. None were found, for the Viking probes landed in areas as dead as the Sahara Desert. All that was sent back were images of a bleak, boulder-strewn terrain. Mars was declared officially dead – for a while.</p><p><b>D</b> Since that time, two critical pieces of evidence have been found on Earth which support the idea that Mars has life. The first is known as ALH84001, a meteorite that was blasted into space when a large body struck Mars 15 million years ago and which spiralled across the solar system to crash into the Antarctic. Analysis carried out by NASA scientist Imre Friedmann showed that the meteorite contained elements identical to those found on Mars by the Viking probes, and revealed chains of crystals similar to those created by earthbound bacteria. Friedmann believes that these could only have been created by living organisms. Others, however, argue that the crystals could have been laid down by simple chemical processes. A second area of support for the idea that living organisms could survive Mars's harshness has been provided by the study of extremophiles, bacteria that have been found in increasingly hostile landscapes on Earth – acid lakes, for example, and volcanoes.</p><p><b>E</b> In the past few years, astronomers have become convinced that the Martian surface, although hostile and arid today, was once lush and welcoming. Images sent back by recent probes such as the Mars Global Surveyor have revealed dried-up riverbeds and old estuaries. Rivers poured into ancient seas, it appears, and rain swept the sodden terrain. Then catastrophe struck. Mars lost its magnetic field several billion years ago, explains British astronomer Paul Murdin. 'Earth retained one, and it protects our atmosphere. Without that protection, Mars's gases and water boiled off.' That is why they are so different today.</p><p><b>F</b> The discovery of signs of water on Mars has changed everything. Some researchers believe that water from underground reservoirs still gushes through Martian valleys as occasional flash floods bubble to the surface. In the 1990s, the Mars Odyssey probe began to map the chemical make-up of the Mars soil, and discovered that much of the ground in the southern hemisphere of Mars is mixed with large quantities of ice. And where there is ice, there is likely to be liquid water, probably underneath. 'There are huge underground reservoirs on Mars,' says Marcello Coradini, head of planetary exploration for the European Space Agency. 'I am now convinced of that.'</p><p><b>G</b> Current projects are hoping to clarify the question of the presence of water once and for all. These are aimed at conducting experiments to detect the presence of a substance called carbon 13 in soil and rock samples on Mars; this would be, according to some researchers, an unequivocal indicator of the presence of living organisms, past or present.</p><p><b>H</b> But would the presence of a few Martian organisms alter our world view in any significant way? Professor Juan Pérez Mercader of Madrid's Centre for Astrobiology in Spain believes that it would. 'For a start, we will be able to find out if Martian organisms have DNA, the golden molecule that controls the replication of earthly creatures.' If there is no DNA, that would show that Martian biology is quite unlike Earth's, and that on two planets, side by side in the same solar system, life evolved independently. If DNA is located, it would mean that life on Mars and on Earth may spring from the same source. 'If organisms can pop up that easily, our chances of finding intelligent versions elsewhere in the universe will look extremely good,' Pérez Mercader states. The discovery of any evidence of living organisms on Mars would also mean renewed purpose for manned space flight projects.</p>",
+            "text": "<p><b>A</b> When scientists began observing Mars with their first primitive telescopes, they assumed from the start that the planet was peopled. The 18th-century astronomer William Herschel, noting the seasons and atmosphere of Mars, declared that 'its inhabitants enjoy a situation similar to our own'. Later, US scientist Percival Lowell argued that Martian canals had been built by technologically advanced Martians to transport water from the poles to the equator of their drying world.</p><p><b>B</b> The vision of an advanced culture trapped on a drying world was taken up by the British writer H.G. Wells in 1898 in his masterpiece The War of the Worlds, in which Earth is subjected to a pitiless invasion from a race of hideous Martians armed with poison gas and heat rays. Martians became synonymous with grotesque, threatening aliens, at least as far as the public was concerned.</p><p><b>C</b> Then, in the late 1960s, rocket science changed our image of Mars forever. The US Mariner probes swept past Mars and sent back pictures, not of a world covered in vegetation, as many scientists still expected, but of vistas of cratered, arid deserts.</p><p><b>D</b> A second area of support for the idea that living organisms could survive Mars's harshness has been provided by the study of extremophiles, bacteria that have been found in increasingly hostile landscapes on Earth – acid lakes, for example, and volcanoes. Since that time, two critical pieces of evidence have been found on Earth which support the idea that Mars has life. The first is known as ALH84001, a meteorite that was blasted into space when a large body struck Mars 15 million years ago and which spiralled across the solar system to crash into the Antarctic.</p><p><b>E</b> Mars lost its magnetic field several billion years ago, explains British astronomer Paul Murdin. 'Earth retained one, and it protects our atmosphere. Without that protection, Mars's gases and water boiled off.' In the past few years, astronomers have become convinced that the Martian surface, although hostile and arid today, was once lush and welcoming. Images sent back by recent probes such as the Mars Global Surveyor have revealed dried-up riverbeds and old estuaries.</p><p><b>F</b> And where there is ice, there is likely to be liquid water, probably underneath.</p><p><b>G</b> These are aimed at conducting experiments to detect the presence of a substance called carbon 13 in soil and rock samples on Mars.</p><p><b>H</b> 'For a start, we will be able to find out if Martian organisms have DNA, the golden molecule that controls the replication of earthly creatures.'</p>",
             "groups": [
               {
                 "instr": "Questions 27–32<br>Reading Passage 3 has eight paragraphs, <b>A–H</b>.<br>Which paragraph contains the following information?<br>Write the correct letter, <b>A–H</b>, in boxes 27–32 on your answer sheet.",
@@ -1018,27 +1018,27 @@ IELTS.addBook({
                 "items": [
                   {
                     "q": 27,
-                    "text": "evidence that a rock found on Earth originated on Mars"
+                    "text": "a reference to Martian material found on Earth"
                   },
                   {
                     "q": 28,
-                    "text": "a plan to analyse material on Mars"
+                    "text": "an explanation of the chemical test designed for Mars samples"
                   },
                   {
                     "q": 29,
-                    "text": "the reason Mars is no longer similar to Earth"
+                    "text": "a reason why Mars lost its atmosphere and surface water"
                   },
                   {
                     "q": 30,
-                    "text": "an observation suggesting that there is currently water on Mars"
+                    "text": "the likelihood of liquid water below the ice layer"
                   },
                   {
                     "q": 31,
-                    "text": "a claim that construction had taken place on Mars"
+                    "text": "the theory of canals carrying polar water"
                   },
                   {
                     "q": 32,
-                    "text": "a possibility that humans and Martians could share the same origins"
+                    "text": "a genetic investigation planned for Martian organisms"
                   }
                 ]
               },
@@ -1050,40 +1050,40 @@ IELTS.addBook({
                     "q": 33,
                     "text": "The 18th-century astronomer William Herschel believed that",
                     "options": [
-                      "the Martians were physically similar to humans.",
-                      "the Martian environment resembled that of Earth.",
-                      "members of the Martian race were extremely primitive.",
-                      "the climatic conditions on Mars were very dry."
+                      "Mars had no atmosphere",
+                      "living conditions on Mars resembled those on Earth",
+                      "canals were constructed by Martians",
+                      "Mars was completely covered in water"
                     ]
                   },
                   {
                     "q": 34,
-                    "text": "At the end of the 19th century, the public's ideas about Martians changed because of",
+                    "text": "H.G. Wells' novel The War of the Worlds depicted Martians as",
                     "options": [
-                      "scientific discussion.",
-                      "media reports.",
-                      "a work of literature.",
-                      "a magazine illustration."
+                      "peaceful farmers",
+                      "creatures without technology",
+                      "grotesque and aggressive invaders",
+                      "invisible beings"
                     ]
                   },
                   {
                     "q": 35,
-                    "text": "What does the writer say happened in the 1960s?",
+                    "text": "The Mariner probes of the late 1960s showed that Mars was",
                     "options": [
-                      "The appearance of some regions of Mars changed.",
-                      "Evidence of organisms was found on Mars.",
-                      "The Martian atmosphere was tested scientifically.",
-                      "Earlier beliefs about Mars were disproven."
+                      "rich in vegetation",
+                      "inhabited by simple organisms",
+                      "warm and humid",
+                      "a desolate world with craters and deserts"
                     ]
                   },
                   {
                     "q": 36,
-                    "text": "The study of extremophiles suggests that",
+                    "text": "The study of extremophiles on Earth indicates that",
                     "options": [
-                      "organisms can survive on Mars.",
-                      "organisms on Earth are like those found on Mars.",
-                      "Martian conditions resemble those in Earth's volcanoes.",
-                      "Martian crystals can survive acid conditions."
+                      "organisms can survive in exceptionally hostile environments",
+                      "bacteria cannot survive on Mars",
+                      "Mars has higher volcanic activity than Earth",
+                      "volcanoes prevent the existence of life"
                     ]
                   }
                 ]
@@ -1099,19 +1099,19 @@ IELTS.addBook({
                 "items": [
                   {
                     "q": 37,
-                    "text": "Lowell believed that Martian technology was more developed than human technology."
+                    "text": "Percival Lowell argued that canals were constructed to transport water on Mars."
                   },
                   {
                     "q": 38,
-                    "text": "Information gained from Viking probes remains unchallenged."
+                    "text": "Analysis of ALH84001 conclusively proved that life never existed on Mars."
                   },
                   {
                     "q": 39,
-                    "text": "There is evidence that there has been significant climate change on Mars."
+                    "text": "Evidence suggests the Martian surface had abundant water in its distant past."
                   },
                   {
                     "q": 40,
-                    "text": "Spanish scientists plan to launch space probes if DNA is found on Mars."
+                    "text": "If Martian DNA is found, it will definitely differ from earthly DNA."
                   }
                 ]
               }

@@ -10,41 +10,48 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def vol8_t2_mars(reading, restored):
-    """VOL 8 Test 2 "Life on Mars?": the site had a cut-down passage (C, D and F-H shortened,
-    the Friedmann, Viking, Coradini and Perez Mercader material missing) and rewritten questions
-    27-40. Restore the PDF's passage (pages 21-22) and question wording (pages 23-24). The PDF's
-    key (D G E F A H B C D A, YES NO YES NOT GIVEN) is unchanged and fits this text."""
-    p = reading(208, 2)['passages'][2]
-    p['text'] = restored['v8-t2-p3']['html']
-    match, mcq, yng = p['groups']
-    for it, text in zip(match['items'], [
-            'evidence that a rock found on Earth originated on Mars',
-            'a plan to analyse material on Mars',
-            'the reason Mars is no longer similar to Earth',
-            'an observation suggesting that there is currently water on Mars',
-            'a claim that construction had taken place on Mars',
-            'a possibility that humans and Martians could share the same origins']):
+def vol8_t2_toads_farmers(reading, restored):
+    """VOL 8 Test 2 passages 1-2 had the same cut-down text as passage 3: the cane toad passage
+    lost B, C, E, F and G content and the Farmers passage dropped Ian Hunter, Rawdon Busfield and
+    Rod McDermott, who Q23-25 ask about, with an invented list of ideas. Restore the PDF passages
+    (pp. 14-15, 17-18) and question wording (pp. 15-16, 19-20). Keys match the PDF key."""
+    t = reading(208, 2)
+    p1, p2 = t['passages'][0], t['passages'][1]
+    p1['text'] = restored['v8-t2-p1']['html']
+    p2['text'] = restored['v8-t2-p2']['html']
+    table, tfng = p1['groups']
+    table['instr'] = 'Questions 1–7<br>Complete the notes below.<br>Write <b>ONE WORD ONLY</b> from the passage for each answer.'
+    table['html'] = ('<h4>Pest control</h4><p><b>Early 20th-century problems in Australia</b></p><ul>'
+                     '<li>The larvae of a type of [[1]] were a serious pest in sugar cane fields.</li>'
+                     '<li>Its larvae ate the [[2]] of the plant.</li>'
+                     '<li>Chemical pesticides were unsatisfactory because they were: poisonous; [[3]]; difficult to remove from the ground</li></ul>'
+                     '<p><b>Experiences with biological pest control</b></p><ul>'
+                     '<li>The use of insects, plants and birds was widespread.</li>'
+                     '<li>In the 19th century French [[4]] used toads.</li>'
+                     '<li>In Australia a [[5]] stopped the spread of prickly-pear cactus.</li>'
+                     '<li>Cane toads were brought to Australia from [[6]].</li>'
+                     '<li>Cane toads proved to be a [[7]] as pest control.</li></ul>')
+    for it, text in zip(tfng['items'], [
+            'The outcome of the introduction of cane toads was immediately obvious.',
+            'Rabbits were introduced to Australia to control weeds.',
+            'Walter Froggatt was criticised for his efforts to stop the introduction of the cane toad to Australia.',
+            'The average size of cane toads has increased since their introduction.',
+            'Australian animals can eat cane toads safely.',
+            'In many places cane toads are gaining control of the habitats of Australian fauna.']):
         it['text'] = text
-    for it, (text, options) in zip(mcq['items'], [
-            ('The 18th-century astronomer William Herschel believed that',
-             ['the Martians were physically similar to humans.', 'the Martian environment resembled that of Earth.',
-              'members of the Martian race were extremely primitive.', 'the climatic conditions on Mars were very dry.']),
-            ("At the end of the 19th century, the public's ideas about Martians changed because of",
-             ['scientific discussion.', 'media reports.', 'a work of literature.', 'a magazine illustration.']),
-            ('What does the writer say happened in the 1960s?',
-             ['The appearance of some regions of Mars changed.', 'Evidence of organisms was found on Mars.',
-              'The Martian atmosphere was tested scientifically.', 'Earlier beliefs about Mars were disproven.']),
-            ('The study of extremophiles suggests that',
-             ['organisms can survive on Mars.', 'organisms on Earth are like those found on Mars.',
-              "Martian conditions resemble those in Earth's volcanoes.", 'Martian crystals can survive acid conditions.'])]):
-        it['text'], it['options'] = text, options
-    for it, text in zip(yng['items'], [
-            'Lowell believed that Martian technology was more developed than human technology.',
-            'Information gained from Viking probes remains unchallenged.',
-            'There is evidence that there has been significant climate change on Mars.',
-            'Spanish scientists plan to launch space probes if DNA is found on Mars.']):
-        it['text'] = text
+    people = p2['groups'][2]
+    people['boxTitle'] = 'List of Ideas'
+    people['box'] = [list(x) for x in zip('ABCDEF', [
+        'The character of the company has changed for the worse.',
+        'The store is selling more local products than in the past.',
+        'The company believes in offering lower prices than their competitors.',
+        'The staff has always believed in generosity.',
+        'The store is an integral part of the local way of life.',
+        'The store needed to change its approach to business.'])]
+    # Hunter: "woven into the fabric of New Zealand culture"; Busfield: "has always had a heart";
+    # McDermott: "focused too much on price ... reorientation"; Laidlaw: "original culture ... dispelled"
+    t['answers'].update({'8': 'FALSE', '9': 'NOT GIVEN', '10': 'TRUE', '11': 'NOT GIVEN', '12': 'FALSE', '13': 'TRUE',
+                         '23': 'E', '24': 'D', '25': 'F', '26': 'A'})
 
 
 def vol5_t5_listening(listening):
@@ -387,7 +394,7 @@ def main():
     robot = reading(208, 4)['passages'][1]
     restored = json.loads((ROOT / 'tools/original-content-excerpts.json').read_text(encoding='utf8'))
     robot['text'] = robot['text'].split('<p><b>F</b>')[0] + restored['v8-t4-p2-FG']['html']
-    vol8_t2_mars(reading, restored)
+    vol8_t2_toads_farmers(reading, restored)
 
     changed = {}
     for path, text, start, end, obj, before in registrations:

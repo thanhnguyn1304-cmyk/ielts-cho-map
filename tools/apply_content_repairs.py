@@ -397,6 +397,9 @@ def main():
     vol8_t2_toads_farmers(reading, restored)
     # "close to, but rarely exactly, 24 hours. In the case of humans ... 24.5": paragraph E (PDF key agrees).
     reading(208, 8)['answers']['17'] = 'E'
+    # Night work leaves people "unable to think or act" (B); accidents peak at 4 a.m. (C). The PDF key's D is
+    # the biorhythm claim the passage dismisses as pseudoscience.
+    reading(208, 8)['answers'].update({'23': 'B', '24': 'C'})
 
     changed = {}
     for path, text, start, end, obj, before in registrations:

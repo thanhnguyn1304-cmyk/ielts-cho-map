@@ -400,6 +400,13 @@ def main():
     # Night work leaves people "unable to think or act" (B); accidents peak at 4 a.m. (C). The PDF key's D is
     # the biorhythm claim the passage dismisses as pseudoscience.
     reading(208, 8)['answers'].update({'23': 'B', '24': 'C'})
+    # Recent Reading T14: restore the end of Q12 (as in VOL 7 T2) and accept the passage's "compass directions".
+    recent = reading(101, 14)
+    notes = next(g for g in recent['passages'][0]['groups'] if '[[12]]' in g.get('html', ''))
+    notes['html'] = notes['html'].replace('It was used when making [[12]].', 'It was used when making [[12]] into goods to wear.')
+    recent['answers']['24'] = 'direction|directions'
+    # Same bird passage in VOL 7 T16: paragraph F is about "setting off at the right time" (heading i).
+    reading(207, 16)['answers']['19'] = 'i'
 
     changed = {}
     for path, text, start, end, obj, before in registrations:

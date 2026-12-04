@@ -7084,7 +7084,7 @@ IELTS.addBook({
        {
         "instr": "Questions 10–13<br>Complete the notes below.<br>Write <b>ONE WORD ONLY</b> from the passage for each answer.",
         "type": "html",
-        "html": "<h4 class=\"center\">Amurca</h4><p>In ancient times this waste liquid was usually thrown away, which led to [[10]].</p><p>Romans had practical applications for amurca:</p><ul><li>When dried, it created a hard surface, so was used on the [[11]] of certain buildings.</li><li>It was used when making [[12]].</li><li>On farms it was used as a [[13]] to stop insects or animals damaging crops.</li></ul>"
+        "html": "<h4 class=\"center\">Amurca</h4><p>In ancient times this waste liquid was usually thrown away, which led to [[10]].</p><p>Romans had practical applications for amurca:</p><ul><li>When dried, it created a hard surface, so was used on the [[11]] of certain buildings.</li><li>It was used when making [[12]] into goods to wear.</li><li>On farms it was used as a [[13]] to stop insects or animals damaging crops.</li></ul>"
        }
       ]
      },
@@ -7350,7 +7350,7 @@ IELTS.addBook({
      "21": "A",
      "22": "C",
      "23": "parental",
-     "24": "direction",
+     "24": "direction|directions",
      "25": "predators",
      "26": "visible",
      "32": "G",

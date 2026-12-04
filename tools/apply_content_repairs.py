@@ -395,6 +395,8 @@ def main():
     restored = json.loads((ROOT / 'tools/original-content-excerpts.json').read_text(encoding='utf8'))
     robot['text'] = robot['text'].split('<p><b>F</b>')[0] + restored['v8-t4-p2-FG']['html']
     vol8_t2_toads_farmers(reading, restored)
+    # "close to, but rarely exactly, 24 hours. In the case of humans ... 24.5": paragraph E (PDF key agrees).
+    reading(208, 8)['answers']['17'] = 'E'
 
     changed = {}
     for path, text, start, end, obj, before in registrations:

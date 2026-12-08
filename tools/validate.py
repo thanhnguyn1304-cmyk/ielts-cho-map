@@ -99,7 +99,8 @@ def check_test(book, test, skill, root=ROOT):
     dup = sorted({q for q in seen if seen.count(q) > 1})
     if dup:
         errs.append(f"questions appear twice: {dup}")
-    expect = list(range(1, 41))
+    # a named single-passage test (e.g. Recent Reading "8/12") covers only its own question range
+    expect = list(range(min(seen), max(seen) + 1)) if test.get('name') and seen else list(range(1, 41))
     missing = [q for q in expect if q not in seen]
     if missing:
         errs.append(f"questions missing from the layout: {missing}")

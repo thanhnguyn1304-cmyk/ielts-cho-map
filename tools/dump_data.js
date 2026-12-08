@@ -21,11 +21,12 @@ const IELTS = {
     const t = books.find(x => x.id === id)?.tests.find(x => x.n === n);
     if (t?.listening) scripts.forEach((s, i) => { if (t.listening.parts[i]) t.listening.parts[i].script = s; });
   },
-  addReading: (id, n, reading) => {
+  addReading: (id, n, reading, name) => {
     const b = books.find(x => x.id === id);
     let t = b.tests.find(x => x.n === n);
     if (!t) { t = { n }; b.tests.push(t); }
     t.reading = reading;
+    if (name) t.name = name;
   },
 };
 for (const f of files) new Function("IELTS", fs.readFileSync(path.join(root, f), "utf8"))(IELTS);

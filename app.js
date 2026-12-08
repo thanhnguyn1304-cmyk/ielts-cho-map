@@ -7,6 +7,9 @@ const IELTS = (() => {
     { key: "recent", label: "📝 Recent Tests", ids: [101, 102] }
   ];
   const ALL_BOOKS = BOOK_GROUPS.flatMap(g => g.ids);
+  // a test can carry a display name (e.g. "8/12") instead of its number
+  const testName = (t) => t.name || `Test ${t.n}`;
+  const testShort = (t) => t.name || `T${t.n}`;
   const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id > 100 ? "Recent Tests" : `Cam ${id}`;
   const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
   const SKILL_NAMES = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
@@ -882,7 +885,7 @@ const IELTS = (() => {
             const partName = isW ? `Task ${item.task}` : item.skill === "listening" ? `Part ${item.index + 1}` : `Passage ${item.index + 1}`;
             const title = item.heading || (isW ? `Writing Task ${item.task}` : item.sec.title || `${partName} ${item.test.n}`);
             const href = isW ? `#/${item.book.id}/${item.test.n}/writing` : `#/${item.book.id}/${item.test.n}/${item.skill}/p${item.index + 1}/g${item.groupIndex + 1}`;
-            const sub = isW ? `${esc(bookFull(item.book.id))} · Test ${item.test.n} · Task ${item.task}` : `${esc(bookFull(item.book.id))} · Test ${item.test.n} · ${SKILL_NAMES[item.skill]} · ${partName}`;
+            const sub = isW ? `${esc(bookFull(item.book.id))} · ${esc(testName(item.test))} · Task ${item.task}` : `${esc(bookFull(item.book.id))} · ${esc(testName(item.test))} · ${SKILL_NAMES[item.skill]} · ${partName}`;
             return `<a class="qtype-result" href="${href}"><small>${sub}</small><b>${esc(title)}</b>${isW ? "" : availabilityWarning(item.test, item.skill, item.sec)}<span class="qtype-result-types">${item.labels.map(label => `<i>${esc(label)}</i>`).join("")}</span></a>`;
           }).join("")}</div>` : ""}
       </div>`;
@@ -958,7 +961,7 @@ const IELTS = (() => {
       const grid = h(`<div class="tiles"></div>`);
       b.tests.forEach((t, ti) => {
         const sub = b.id > 100 && t.reading ? `<div class="tile-sub">${t.reading.passages.map(p => esc(p.title)).join(" · ")}</div>` : "";
-        const tile = h(`<div class="tile v${ti % 4}"><div class="tile-top"><span class="tile-no">${t.n}</span><div><div class="tile-title">Test ${t.n}</div>${sub}</div></div><div class="tile-skills"></div></div>`);
+        const tile = h(`<div class="tile v${ti % 4}"><div class="tile-top"><span class="tile-no">${t.name ? "★" : t.n}</span><div><div class="tile-title">${esc(testName(t))}</div>${sub}</div></div><div class="tile-skills"></div></div>`);
         const box = tile.querySelector(".tile-skills");
         for (const s of Object.keys(SKILL_NAMES)) {
           if (!t[s]) continue;
@@ -1435,7 +1438,7 @@ const IELTS = (() => {
           <div class="sc-main">
             <div class="sc-title">
               <span class="sc-sk ${it.skill}">${it.skill === "listening" ? "🎧 Listening" : "📖 Reading"}</span>
-              <b>${esc(bookFull(it.book.id))} · Test ${it.test.n}</b>
+              <b>${esc(bookFull(it.book.id))} · ${esc(testName(it.test))}</b>
               ${scopeBadge}
               <span class="sc-date">${dateLabel}</span>
             </div>
@@ -1580,7 +1583,7 @@ const IELTS = (() => {
       return score != null ? `<span class="pick-score">${score}/${total} · first try</span>` : "";
     };
     const m = h(`<div class="modal"><div class="modal-card pick">
-      <div class="pick-title">${esc(b.title)} · Test ${t.n}<br><b>${SKILL_NAMES[sk]}</b></div>
+      <div class="pick-title">${esc(b.title)} · ${esc(testName(t))}<br><b>${SKILL_NAMES[sk]}</b></div>
       <a class="pick-full" href="${base}">📝 Làm full test <small>(${label} 1–${secs.length} · 40 câu)</small>${availabilityWarning(t, sk)}${scoreOf(`ielts:${b.id}:${t.n}:${sk}`, 40)}</a>
       <div class="pick-sub">hoặc luyện từng phần</div>
       <div class="pick-grid">${secs.map((s, i) => {
@@ -1684,7 +1687,7 @@ const IELTS = (() => {
     const base = `#/${book.id}/${test.n}/listening`;
     const wrap = h(`<div class="home2"><section class="book listening-mode-picker">
       <a class="m-btn" href="#/">← Trang chủ</a>
-      <h1>${esc(bookFull(book.id))} · Test ${test.n}</h1>
+      <h1>${esc(bookFull(book.id))} · ${esc(testName(test))}</h1>
       <h2>Listening · Full test</h2>${availabilityWarning(test, "listening")}
       <div class="pick-grid">
         <a class="pick-part" href="${base}/normal"><b>Luyện thường · Normal</b><small>Chuyển Part sẽ chuyển audio đến đầu phần đó.</small></a>
@@ -1736,9 +1739,9 @@ const IELTS = (() => {
     const locked = (q) => st.revealed || st.marks[q] === true;
     const allQs = sections.flatMap(sectionQs);
     const label = skill === "listening" ? "Part" : "Passage";
-    document.title = `${bookShort(book.id)} T${test.n} ${SKILL_NAMES[skill]}${only == null ? "" : ` ${label} ${only + 1}${scopeLabel ? ` · ${scopeLabel}` : ""}`} · IELTS cho Mập`;
+    document.title = `${bookShort(book.id)} ${testShort(test)} ${SKILL_NAMES[skill]}${only == null ? "" : ` ${label} ${only + 1}${scopeLabel ? ` · ${scopeLabel}` : ""}`} · IELTS cho Mập`;
     // band tables are for 40 questions; scale a single part up for an estimate
-    store.set("ielts:last", { hash: basePath, label: `${bookShort(book.id)} · Test ${test.n} · ${SKILL_NAMES[skill]}${only == null ? "" : ` ${label} ${only + 1}${scopeLabel ? ` · ${scopeLabel}` : ""}`}` });
+    store.set("ielts:last", { hash: basePath, label: `${bookShort(book.id)} · ${testName(test)} · ${SKILL_NAMES[skill]}${only == null ? "" : ` ${label} ${only + 1}${scopeLabel ? ` · ${scopeLabel}` : ""}`}` });
     const bandOf = (right) => bandFor(skill, Math.round(right * 40 / allQs.length));
 
     // Default timer: full reading = 60m (3600s), single reading = 20m (1200s), single listening = 15m (900s), full listening = count-up (0)
@@ -1767,7 +1770,7 @@ const IELTS = (() => {
       <div class="sheet">
         <div class="sheet-head">
           <div><b class="ttl"></b> <span class="range"></span><div class="sub"></div><div class="part-mismatch"></div></div>
-          <div class="src">${esc(book.title)} – Test ${test.n}</div>
+          <div class="src">${esc(book.title)} – ${esc(testName(test))}</div>
         </div>
         <div class="panes"></div>
       </div>
@@ -2217,7 +2220,7 @@ const IELTS = (() => {
     }
 
     function renderResults() {
-      document.title = `Kết quả ${SKILL_NAMES[skill]}${only == null ? "" : ` · ${label} ${only + 1}${scopeLabel ? ` · ${scopeLabel}` : ""}`} · ${book.id > 100 ? "Real Test" : "C" + book.id} T${test.n}`;
+      document.title = `Kết quả ${SKILL_NAMES[skill]}${only == null ? "" : ` · ${label} ${only + 1}${scopeLabel ? ` · ${scopeLabel}` : ""}`} · ${book.id > 100 ? "Real Test" : "C" + book.id} ${testShort(test)}`;
       const right = allQs.filter(isRight).length;
       const skipped = allQs.filter(q => !hasAnswer(q)).length;
       const wrong = allQs.length - right - skipped;
@@ -2236,7 +2239,7 @@ const IELTS = (() => {
             <div class="res-actions"><a class="res-btn" href="#/">Trang chủ</a><button class="res-btn" data-a="retry">Làm lại</button></div>
           </div>
           <div class="res-hero">
-            <div><div class="res-kicker">Kết quả bài · ${esc(book.title)} – Test ${test.n}</div><div class="res-title">${SKILL_NAMES[skill]}${only == null ? "" : ` · ${label} ${only + 1}${scopeLabel ? ` · ${scopeLabel}` : ""}`}</div></div>
+            <div><div class="res-kicker">Kết quả bài · ${esc(book.title)} – ${esc(testName(test))}</div><div class="res-title">${SKILL_NAMES[skill]}${only == null ? "" : ` · ${label} ${only + 1}${scopeLabel ? ` · ${scopeLabel}` : ""}`}</div></div>
             <div class="res-mascot"><div class="bubble">${msg}</div><img src="assets/logo-cut.png" alt=""></div>
           </div>
           <div class="res-stats${only == null ? "" : " three"}">
@@ -2538,7 +2541,7 @@ const IELTS = (() => {
       <div class="sheet writing-sheet">
         <div class="sheet-head">
           <div><b class="ttl"></b> <span class="range"></span></div>
-          <div class="src">${esc(book.title)} – Test ${test.n}</div>
+          <div class="src">${esc(book.title)} – ${esc(testName(test))}</div>
         </div>
         <div class="panes"></div>
       </div>
@@ -2689,7 +2692,7 @@ const IELTS = (() => {
         ${toolsHtml()}
       </div></div>
       <div class="sheet">
-        <div class="sheet-head"><div><b>Speaking</b> <span class="range">· Part 1 – 3</span></div><div class="src">${esc(book.title)} – Test ${test.n}</div></div>
+        <div class="sheet-head"><div><b>Speaking</b> <span class="range">· Part 1 – 3</span></div><div class="src">${esc(book.title)} – ${esc(testName(test))}</div></div>
         <div class="panes"><div class="pane"><div class="group"><div class="group-body">${test.speaking}</div></div></div></div>
       </div>
     </div>`);
@@ -2733,11 +2736,12 @@ const IELTS = (() => {
       if (t?.listening) scripts.forEach((s, i) => { if (t.listening.parts[i]) t.listening.parts[i].script = s; });
     },
     // attach a Reading test to an already-added book (data/cNN-reading.js)
-    addReading(bookId, n, reading) {
+    addReading(bookId, n, reading, name) {
       const b = books.find(x => x.id === bookId);
       let t = b.tests.find(x => x.n === n);
       if (!t) { t = { n }; b.tests.push(t); b.tests.sort((a, c) => a.n - c.n); }
       t.reading = reading;
+      if (name) t.name = name;
     },
     setQuestionTypeOverrides(overrides) { Object.assign(QUESTION_TYPE_OVERRIDES, overrides); },
     start() { applyPrefs(); window.addEventListener("hashchange", route); route(); }

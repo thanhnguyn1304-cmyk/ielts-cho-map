@@ -377,29 +377,154 @@ LINKED = [(207, 5, 1), (209, 9, 1), (209, 5, 1), (208, 4, 1), (207, 10, 1), (206
           (209, 5, 2), (209, 2, 2), (202, 10, 3), (207, 4, 3), (205, 5, 4), (209, 9, 4), (209, 8, 4)]
 linked = [{"n": 5 + i, "book": b, "test": t, "part": p} for i, (b, t, p) in enumerate(LINKED)]
 
-# Duck Circle list (screenshots): sections found on the site, in the list's order, with the list's names.
-# Not on the site (recent exam recalls, not found online): Bicycle rental form, Incident report, Shampoo Market
-# Project, Surveys and reform in hospital, Laughter, Wedding travel booking, The history of purses, Holiday
-# accommodation Foxton Bay, Western train incident report, Driver support service, Elephants conservation, The vikings.
+# Duck Circle list (screenshots), in the list's order. Sections already on the site are linked to the original
+# part; the rest are recreated exam-recall recordings from tutorlistening.com (audio in assets/audio/duck/),
+# with answer keys checked against a transcript of each recording.
+# Not found anywhere: Surveys and reform in hospital, Wedding travel booking, The history of purses,
+# Elephants conservation (Part 3).
+FORM1 = "Questions 1–10<br>Complete the {kind} below.<br>Write <b>{limit}</b> for each answer."
+
+
+def lpart(title, audio, groups):
+    return {"title": title, "audio": "assets/audio/duck/" + audio, "groups": groups}
+
+
+def notes(q_range, kind, limit, html):
+    return {"type": "html", "instr": FORM1.replace("1–10", q_range).format(kind=kind, limit=limit), "html": html}
+
+
+bicycle = lpart("Bicycle Rental Form", "bicycle-rental.mp3", [notes("1–10", "form", "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+    "<h4 class=\"center\">Bicycle Rental Form</h4>"
+    "<p>Type of bicycle: [[1]]</p><p>Special price: £[[2]] (and £40 as a [[3]])</p>"
+    "<p><b>What the special price includes:</b></p><ul><li>insurance against [[4]]</li><li>a good lock</li><li>a city map</li><li>two [[5]], head and tail</li></ul>"
+    "<p><b>Not included in the price:</b></p><ul><li>[[6]]</li></ul>"
+    "<p>Rent a [[7]] at £3</p><p>The shop has a [[8]] for repeat customers</p>"
+    "<p>Tomorrow, the shop closes at [[9]]</p><p>Address: 28 [[10]]</p>")])
+bicycle_ans = {"1": "classic", "2": "52", "3": "deposit", "4": "damage", "5": "lights", "6": "helmet", "7": "repair kit",
+               "8": "reduction", "9": "6:15|6.15|6.15 pm|6:15 pm", "10": "Cliffton Street|Cliffton"}
+
+incident = lpart("Incident Report", "incident-report.mp3", [notes("1–10", "notes", "ONE WORD AND/OR A NUMBER",
+    "<h4 class=\"center\">Incident Report</h4><p><i>Example</i> — Name: Anna Lumley</p>"
+    "<p>Telephone: [[1]]</p><p>Date of arrival: [[2]]</p><p>Address: 235 [[3]] Road, East Sea</p>"
+    "<p>The total value of insurance: $[[4]]</p>"
+    "<p><b>Missing items:</b></p><ul><li>lamps and chairs (not expensive)</li><li>furniture and [[5]]</li>"
+    "<li>a rocking horse, some [[6]] and fruit bowls</li></ul>"
+    "<p><b>Items ordered:</b></p><ul><li>a clock</li><li>a [[7]]</li></ul>"
+    "<p><b>Damaged items:</b></p><ul><li>the [[8]] needs to be replaced</li>"
+    "<li>a [[9]] of one of the dining chairs is split</li><li>four [[10]] were broken</li></ul>")])
+incident_ans = {"1": "077876345", "2": "27 February|27th February|27 Feb|27th Feb|February 27|February 27th",
+                "3": "Akendale", "4": "3,450|3450", "5": "books", "6": "paintings", "7": "mirror", "8": "desk",
+                "9": "leg", "10": "plates"}
+
+driver = lpart("Driver Support", "driver-support.mp3", [notes("1–10", "notes", "ONE WORD AND/OR A NUMBER",
+    "<h4 class=\"center\">Driver Support</h4><p><b>Personal information</b></p>"
+    "<p>Name: John Blake</p><p>Address: 116 [[1]] Road, Salisbury</p><p>Postcode: [[2]]</p>"
+    "<p><b>Details of the car</b></p><p>Make and model: Honda Accord</p><p>Registration number: [[3]]</p><p>Current colour: [[4]]</p>"
+    "<p><b>Details of the incident</b></p><p>One problem: short of [[5]]</p>"
+    "<p>Current location: stuck in the [[6]] close to a [[7]]</p>"
+    "<p>Another problem (his mother): suffering from a [[8]] problem</p>"
+    "<p><b>Responses</b></p><p>Length of time for mechanics to come: [[9]]</p><p>Find a [[10]] place to look after his mother</p>")])
+driver_ans = {"1": "Charlecote", "2": "SE13AL|SE1 3AL", "3": "S232TAT|S23 2TAT", "4": "green", "5": "oil", "6": "mud",
+              "7": "bridge", "8": "back", "9": "40 minutes|forty minutes", "10": "warm"}
+
+foxton = lpart("Holiday Accommodation Foxton Bay", "foxton-bay.mp3", [notes("1–10", "notes", "ONE WORD AND/OR A NUMBER",
+    "<h4 class=\"center\">Holiday Accommodation Foxton Bay</h4><p>Near a beach, which is beautiful and [[1]]</p>"
+    "<p><b>Amenities:</b></p><ul><li>a swimming pool, which can be [[2]] so swimmers feel comfortable</li><li>tennis courts</li><li>[[3]] hire services</li></ul>"
+    "<p><b>Accommodation:</b> self-catering cottages with</p><ul><li>two bedrooms</li><li>a kitchen with facilities such as a [[4]]</li>"
+    "<li>a living room with TV and a collection of family [[5]]</li><li>a welcome pack, which includes [[6]], tea and other beverages</li></ul>"
+    "<p><b>Other information:</b></p><ul><li>takes [[7]] minutes to drive to the nearest town</li><li>a [[8]] is a five-minute drive from the holiday park</li>"
+    "<li>the nearest town has good restaurants by the harbour, amusement parks and a [[9]]</li></ul>"
+    "<p><b>Cost</b> for the week beginning 22 August: £[[10]]</p>")])
+foxton_ans = {"1": "safe", "2": "heated", "3": "bicycle", "4": "microwave", "5": "games", "6": "milk", "7": "40|forty",
+              "8": "supermarket", "9": "cinema", "10": "915"}
+
+western = lpart("Western Train Incident Report", "western-train.mp3", [notes("1–10", "form", "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+    "<h4 class=\"center\">Western Train Incident Report</h4><p>Item: travel bag</p><p>Name: Paul [[1]]</p>"
+    "<p>Last time noted the lost item: [[2]]</p><p>Last place noted the lost item: Coach [[3]]</p>"
+    "<p><b>Description of the lost item (main features):</b></p><ul><li>a soft bag on the [[4]]</li><li>[[5]]</li></ul>"
+    "<p>There was a [[6]] jacket and a [[7]] inside the bag.</p><p>The total estimated value of the lost items is £[[8]]</p>"
+    "<p>Address: 21 [[9]] Street, Canterbury</p><p>Postcode: [[10]]</p>")])
+western_ans = {"1": "Smithers", "2": "14th July|14 July|July 14|July 14th", "3": "E", "4": "rack", "5": "two pockets|2 pockets",
+               "6": "leather", "7": "notebook", "8": "445",  # bag about £100 + leather jacket £345 (key said 345)
+               "9": "Kierke", "10": "GW432HA|GW43 2HA"}
+
+shampoo = lpart("Shampoo Marketing Project", "shampoo.mp3", [
+    {"type": "mcq", "instr": "Questions 21–26<br>Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.", "items": [
+        {"q": 21, "text": "Janet says that over time, shampoo has become", "options": ["a cheaper product.", "more hygienic in its effects.", "a different kind of commodity."]},
+        {"q": 22, "text": "What does Janet say about ‘bad hair days’?", "options": ["They really do exist.", "Women worry about them more than men.", "Their name is inaccurate."]},
+        {"q": 23, "text": "What do Janet and Michael say about the chemicals used in shampoos?", "options": ["All shampoos contain the same chemicals.", "The chemicals are believed to be dangerous.", "The presence of the chemicals is rarely publicised."]},
+        {"q": 24, "text": "According to Janet, printing directly onto shampoo bottles, rather than onto labels,", "options": ["costs more.", "looks less attractive.", "takes a lot longer."]},
+        {"q": 25, "text": "With regard to environmental issues, Michael and Janet want to investigate", "options": ["the appearance of shampoo bottles.", "variations in the weight of shampoo bottles.", "the source of recycled plastic in shampoo bottles."]},
+        {"q": 26, "text": "Michael bases his own shampoo purchase decisions on his", "options": ["loyalty to certain brands.", "desire to get value for money.", "willingness to try new products."]}]},
+    {"type": "match", "instr": "Questions 27–30<br>According to the speakers, what is the main advertising focus of each of the following shampoo advertisements?<br>Choose <b>FOUR</b> answers from the box and write the correct letter, <b>A–G</b>, next to Questions 27–30.",
+     "boxTitle": "Advertising focuses", "box": [["A", "link to relaxation"], ["B", "enviable lifestyle"], ["C", "natural ingredients"], ["D", "masculine image"],
+                                             ["E", "product reliability"], ["F", "romantic interest"], ["G", "use by celebrities"]],
+     "items": [{"q": 27, "text": "Zing"}, {"q": 28, "text": "Splash"}, {"q": 29, "text": "Just Go"}, {"q": 30, "text": "Brozene"}]}])
+shampoo_ans = {"21": "C", "22": "A", "23": "C", "24": "B", "25": "B", "26": "C", "27": "B", "28": "F", "29": "E", "30": "A"}
+
+laughter = lpart("Laughter", "laughter.mp3", [notes("31–40", "notes", "NO MORE THAN THREE WORDS",
+    "<h4 class=\"center\">Laughter</h4><p><b>The nature of laughter</b></p>"
+    "<ul><li>Laughter is a [[31]] process – involves movement and sound</li><li>It is controlled by our [[32]]</li></ul>"
+    "<p><b>Reasons for laughter</b></p><ul><li>Only 10% of laughter is caused by jokes or funny stories</li>"
+    "<li>May have begun as a sign of [[33]] after a dangerous situation</li><li>Nowadays may help to develop [[34]] within a group</li>"
+    "<li>Connected to [[35]] (e.g. use of humour by politicians or bosses)</li><li>May be related to male/female differences (e.g. women laugh more at male speakers)</li>"
+    "<li>May be used in a [[36]] way to keep someone out of a group</li></ul>"
+    "<p><b>Benefits of laughter</b></p><ul><li>Safe method for the [[37]] of emotions such as anger and sadness</li><li>Provides good aerobic exercise</li>"
+    "<li>Leads to a drop in levels of stress-related [[38]]</li><li>Improves the [[39]]</li><li>Can stop [[40]] and improve sleep</li></ul>")])
+laughter_ans = {"31": "physical", "32": "instincts", "33": "relief", "34": "(social) bonds", "35": "power", "36": "negative",
+                "37": "release", "38": "hormones", "39": "immune system", "40": "bad dreams"}
+
+vikings = lpart("The Vikings", "vikings.mp3", [notes("31–40", "notes", "ONE WORD ONLY",
+    "<h4 class=\"center\">The Vikings</h4><p><b>Trade and exploration</b></p>"
+    "<ul><li>Vikings were skilled traders and explorers, travelling great distances by sea.</li>"
+    "<li>A [[31]] was discovered, proving that there was interaction between the Vikings and Indigenous people in North America.</li>"
+    "<li>They relied on a variety of [[32]] to defend themselves and for hunting.</li></ul>"
+    "<p><b>Ships and daily life</b></p><ul><li>They were exceptional shipbuilders and constructed vessels with a [[33]] that enabled long-distance travel.</li>"
+    "<li>To ensure food lasted during voyages, they used [[34]] for preservation.</li>"
+    "<li>For drinking, Vikings often used a [[35]], and their common eating utensil was a [[36]].</li></ul>"
+    "<p><b>Skills and arts</b></p><ul><li>In order to sustain their sea journeys, they had the ability to [[37]] damaged ships.</li>"
+    "<li>They crafted essential tools and weapons using [[38]].</li><li>Much of their history and stories were passed down through [[39]].</li></ul>"
+    "<p><b>Society and law</b></p><ul><li>Viking society granted women certain rights, including the ability to go to court to request a [[40]].</li></ul>")])
+vikings_ans = {"31": "coin", "32": "weapons", "33": "sail", "34": "salt", "35": "horn", "36": "fork", "37": "repair",
+               "38": "metal", "39": "poems", "40": "divorce"}
+
+NEW = {"bicycle": (bicycle, bicycle_ans), "incident": (incident, incident_ans), "shampoo": (shampoo, shampoo_ans),
+       "laughter": (laughter, laughter_ans), "foxton": (foxton, foxton_ans), "western": (western, western_ans),
+       "driver": (driver, driver_ans), "vikings": (vikings, vikings_ans)}
+
 DUCK = [
-    ("Forensic linguistics", 209, 1, 3),
-    ("Natural rubber production", 21, 1, 4),          # Cambridge 21 "Sources of rubber": same lecture topic
-    ("Volunteer work application form Grace Brown", 205, 6, 1),
-    ("Inquiries on hot air balloon trip", 205, 9, 1),
-    ("The sense of smell", 203, 9, 4),
-    ("Birthday party arrangements", 204, 1, 1),
-    ("Melbourne Zoo", 202, 5, 2),                     # "Zoo": kangaroos, koalas, wild dogs + map
-    ("Information for fire wardens", 204, 6, 2),
-    ("Dolphin presentation", 205, 1, 3),
-    ("African clawed frog", 207, 8, 4),
-    ("Oxytocin and trust", 205, 5, 4),
-    ("Historical mining village", 21, 2, 2),          # Cambridge 21 Melby Coal Mine: map + multiple choice
-    ("Film club", 203, 10, 1),
-    ("Caller record card", 209, 8, 1),
-    ("Second-hand cars", 204, 10, 1),
+    ("Forensic linguistics", (209, 1, 3)),
+    ("Natural rubber production", (21, 1, 4)),          # Cambridge 21 "Sources of rubber": same lecture topic
+    ("Volunteer work application form Grace Brown", (205, 6, 1)),
+    ("Inquiries on hot air balloon trip", (205, 9, 1)),
+    ("The sense of smell", (203, 9, 4)),
+    ("Birthday party arrangements", (204, 1, 1)),
+    ("Bicycle rental form", "bicycle"),
+    ("Incident report", "incident"),
+    ("Melbourne Zoo", (202, 5, 2)),                     # "Zoo": kangaroos, koalas, wild dogs + map
+    ("Shampoo Market Project", "shampoo"),
+    ("Laughter", "laughter"),
+    ("Information for fire wardens", (204, 6, 2)),
+    ("Holiday accommodation Foxton Bay", "foxton"),
+    ("Dolphin presentation", (205, 1, 3)),
+    ("African clawed frog", (207, 8, 4)),
+    ("Western train incident report", "western"),
+    ("Driver support service", "driver"),
+    ("Oxytocin and trust", (205, 5, 4)),
+    ("Historical mining village", (21, 2, 2)),          # Cambridge 21 Melby Coal Mine: map + multiple choice
+    ("Film club", (203, 10, 1)),
+    ("The vikings", "vikings"),
+    ("Caller record card", (209, 8, 1)),
+    ("Second-hand cars", (204, 10, 1)),
 ]
-duck_book = {"id": 104, "title": "Duck Circle Focus", "tests": []}
-duck = [{"n": i + 1, "name": name, "book": b, "test": t, "part": p} for i, (name, b, t, p) in enumerate(DUCK)]
+duck_tests, duck = [], []
+for i, (name, src) in enumerate(DUCK):
+    if isinstance(src, str):
+        part, ans = NEW[src]
+        duck_tests.append({"n": i + 1, "name": name, "listening": {"parts": [part], "answers": ans}})
+    else:
+        duck.append({"n": i + 1, "name": name, "book": src[0], "test": src[1], "part": src[2]})
+duck_book = {"id": 104, "title": "Duck Circle Focus", "tests": duck_tests}
 
 book = {"id": 103, "title": "Focus", "tests": [
     {"n": 1, "name": "5/12", "reading": ocean},

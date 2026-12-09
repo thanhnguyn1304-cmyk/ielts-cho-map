@@ -1005,3 +1005,10 @@ mark.hl-linker {
 [data-theme="dark"] .writing-img-wrap {
   background: #2b2524;
 }
+
+/* library search by passage title */
+.lib-search { width: 100%; box-sizing: border-box; margin: 0 0 14px; padding: 11px 16px; border: 2.5px solid var(--frame); border-radius: 999px; font: 600 15px "Nunito"; background: #fff; color: var(--ink); }
+.lib-search:focus { outline: none; box-shadow: 3px 3px 0 var(--frame); }
+.library.searching .lib-subtabs, .library.searching .lib-body { display: none !important; }
+.lib-search-results .qtype-results-head { margin-top: 0; }
+.lib-search-empty { color: var(--muted); font-weight: 600; margin: 4px 0 14px; }

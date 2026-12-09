@@ -319,7 +319,7 @@ IELTS.addReading(101, 17, {
   "19": "iii",
   "20": "vi",
   "21": "sewing machine|sewing machines",
-  "22": "department stores|department store",
+  "22": "department stores|department store|retail outlets",
   "23": "(fixed) prices",
   "24": "Europe",
   "25": "C",
@@ -406,3 +406,249 @@ IELTS.addReading(101, 17, {
   }
  }
 }, "8/12");
+IELTS.addReading(101, 18, {
+ "passages": [
+  {
+   "title": "Rebranding Art Museums",
+   "text": "<h3>Rebranding Art Museums</h3>\n<p class=\"sub\"><i>A study of the reopened National Gallery of Victoria</i></p>\n<p>As anyone with even a passing interest in cultural institutions will know, art museums are adapting to keep up with changes in society. Do any of these newly developed spaces indicate a fundamental shift in the ways we engage with art at the beginning of the twenty-first century? The answer is a qualified Yes—and also, it must be said, No. A clear sense of this can be gained by considering the 2003 redevelopment of the National Gallery of Victoria (NGV) in Melbourne, Australia’s second-largest city, in the light of the aspirations embodied in the original building that served as its template.</p>\n<p>The first building was considered a thoroughly modern museum when it opened to the public in 1968. We should not forget that it was not all bad; there were certainly innovative aspects that one must credit to the vision and insight of the architect, Roy Grounds. For one thing, the 1968 building signaled a strong sense of engagement both in its design and layout.</p>\n<p>It was set apart from traditional notions of art museums, and over the years, this idea has been questioned and superseded by the growing impetus towards an alternative model of the museum—one that engages the public in more open-ended ways. The layout of its galleries was designed to facilitate the rapid and efficient circulation of visitors. It also contained a series of greatly expanded temporary exhibition galleries and a vast Great Hall, which represented an unprecedented emphasis on the ancillary roles of corporate functions and public performances in the contemporary museum.</p>\n<p>This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship and the need to generate additional funds via room hire. Furthermore, the Great Hall has, for forty years, provided an area for children to roam at large before being escorted through the much less spatially accommodating galleries themselves. As an unintimidating introduction to the lifelong rigors of visiting art museums, its impact on attendance cannot be overestimated.</p>\n<p>At the same time, other aspects of the 1968 NGV have not withstood the test of time so well. Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the institution.</p>\n<p>With these considerations in mind, Mario Bellini’s redeveloped NGV opened in 2003, and his design reflects what the new, improved, twenty-first-century global museum feels it should be emphasizing to its visitors. Here, the institution’s energies are focused not so much on the technical subtleties of how to design the galleries themselves, but rather on presenting to the public a spectacular image of the museum itself as a welcoming yet efficient facilitator of social interaction, popular entertainment, and public knowledge.</p>\n<p>All of this is certainly impressive, but where has the art gone? We are not allowed to see the exhibitions until we have completed the necessary inductions. We are greeted by a hugely expanded cloakroom, screening off our vision to the right, followed by a large visitor information office leading to the ticket booths. Above us is the café, and to our left, we cannot escape the NGV shop, set alongside the exit.</p>\n<p>And what of the redesigned galleries themselves? In fact, they represent a wonderfully elegant reframing of the permanent collections in ways that should offer first-time visitors and seasoned members alike many new avenues for engagement in the years to come. But herein lies the conundrum posed by the NGV renovation and by the global sweep of new museum projects more generally. The mainstay elements of a permanent collection can become all too easily lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself.</p>\n<p>At its most extreme, this results in the construction of new buildings that supplant the artworks inside them, becoming the major attractions themselves.</p>\n<p>These challenges are most keenly felt in the area of the temporary exhibition. Entrance to the NGV permanent collection is now free, so the NGV needs something to keep the paying public coming back. The answer lies in the international ‘blockbuster’ exhibition.</p>\n<p>For example, The Impressionists netted a total of 380,000 visitors, making it one of the most popular exhibitions in Australian history. There has also been, it needs to be said, a commendable attempt to leaven the international masterpieces with selected highlights from the permanent collection. Overall, though, the prevalence of these ‘rental’ blockbusters cannot help but introduce a certain ‘off-the-rack’ feeling to the institution’s exhibition program.</p>\n<p>More importantly, they narrow the options for other worthy but less glamorous projects, and they take energy away from the curators’ potential to do further work on and around the permanent collection itself.</p>\n<p>Yet the show must go on, and shows can’t exist without the public. Even the most adroit organization, as the NGV assuredly is, needs to be able to juggle numerous, often conflicting priorities: the need to advance scholarship versus the imperative of access; the need to introduce audiences to new areas versus the necessity of luring them in with instant brand recognition.</p>\n<p>Nobody said it was going to be easy, and the effect of too much innovation in museums can be disastrous.</p>",
+   "groups": [
+    {
+     "instr": "Questions 27–30<br>Choose the correct letter, <b>A</b>, <b>B</b>, <b>C</b> or <b>D</b>.",
+     "type": "mcq",
+     "items": [
+      {
+       "q": 27,
+       "text": "What is the writer doing in paragraph 1?",
+       "options": [
+        "comparing the old NGV with the new NGV",
+        "describing the role of art museums in Australian culture",
+        "considering the influence of gallery design on art appreciation",
+        "suggesting there has been little recent change in gallery design"
+       ]
+      },
+      {
+       "q": 28,
+       "text": "The writer criticises the old NGV because",
+       "options": [
+        "the permanent collection was poorly displayed.",
+        "the building tended to make art seem remote.",
+        "Asian and Pacific art was neglected.",
+        "the foyer resembled a shop."
+       ]
+      },
+      {
+       "q": 29,
+       "text": "What does the writer notice about the new NGV?",
+       "options": [
+        "He thinks the ticket booths are well positioned.",
+        "He is upset that he is made to move so quickly.",
+        "He is frustrated because the art is obscured by the entrance.",
+        "He thinks the redevelopment fails to keep up with international trends."
+       ]
+      },
+      {
+       "q": 30,
+       "text": "The writer argues that rental ‘blockbuster’ exhibitions",
+       "options": [
+        "should be cheaper.",
+        "are a financial necessity.",
+        "should be increased in number.",
+        "allow the museum to present an original programme."
+       ]
+      }
+     ]
+    },
+    {
+     "instr": "Questions 31–35<br>Do the following statements agree with the claims of the writer in Reading Passage 3?<br><b>YES</b> if the statement agrees with the claims of the writer<br><b>NO</b> if the statement contradicts the claims of the writer<br><b>NOT GIVEN</b> if it is impossible to say what the writer thinks about this",
+     "type": "choice",
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "items": [
+      {
+       "q": 31,
+       "text": "Roy Grounds’s design failed to recognise the importance of functions and performances in museums."
+      },
+      {
+       "q": 32,
+       "text": "Mario Bellini’s new NGV rejects international museum design trends."
+      },
+      {
+       "q": 33,
+       "text": "Mario Bellini’s work on subsequent museum projects has been less successful than that on the NGV."
+      },
+      {
+       "q": 34,
+       "text": "The NGV monitors the number of first-time visitors to permanent collections."
+      },
+      {
+       "q": 35,
+       "text": "Too much change may have negative impacts on museums."
+      }
+     ]
+    },
+    {
+     "instr": "Questions 36–40<br>Complete each sentence with the correct ending, <b>A–G</b>, below.",
+     "type": "match",
+     "boxTitle": "List of Endings",
+     "box": [
+      [
+       "A",
+       "the museum programme will lose its individuality."
+      ],
+      [
+       "B",
+       "the museum will lose credibility."
+      ],
+      [
+       "C",
+       "the art loses its importance."
+      ],
+      [
+       "D",
+       "it will have to balance opposing demands."
+      ],
+      [
+       "E",
+       "this will encourage museum visitors in the future."
+      ],
+      [
+       "F",
+       "it will have the capability of increasing revenue."
+      ],
+      [
+       "G",
+       "the architect’s reputation might suffer."
+      ]
+     ],
+     "items": [
+      {
+       "q": 36,
+       "text": "If a large space is available in the museum,"
+      },
+      {
+       "q": 37,
+       "text": "If children are allowed to move freely in parts of the gallery,"
+      },
+      {
+       "q": 38,
+       "text": "If too much emphasis is placed on the museum building itself,"
+      },
+      {
+       "q": 39,
+       "text": "If there is an over-reliance on blockbuster exhibitions,"
+      },
+      {
+       "q": 40,
+       "text": "If the NGV wants to continue to be successful,"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answers": {
+  "27": "A",
+  "28": "B",
+  "29": "C",
+  "30": "B",
+  "31": "NO",
+  "32": "NO",
+  "33": "NOT GIVEN",
+  "34": "NOT GIVEN",
+  "35": "YES",
+  "36": "F",
+  "37": "E",
+  "38": "C",
+  "39": "A",
+  "40": "D"
+ },
+ "explain": {
+  "27": {
+   "quote": "Paragraph 1: “considering the 2003 redevelopment of the National Gallery of Victoria … in the light of the aspirations embodied in the original building that served as its template.”",
+   "vi": "Xem xét bản cải tạo NGV năm 2003 dưới góc nhìn của những mục tiêu mà tòa nhà gốc đã đặt ra.",
+   "why": "Tác giả đặt NGV mới cạnh NGV cũ để đối chiếu → A.",
+   "kw": "comparing the old NGV with the new NGV → 2003 redevelopment … in the light of … the original building"
+  },
+  "28": {
+   "quote": "Paragraph 5: “the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the institution.”",
+   "vi": "Bức tường dài không cửa sổ và con hào bao quanh khiến bảo tàng trông khá lạnh lùng, không chào đón.",
+   "why": "Tòa nhà “unwelcoming” làm nghệ thuật trở nên xa cách với công chúng → B. Bài không nói về cách trưng bày, nghệ thuật châu Á hay sảnh giống cửa hàng (D là chuyện của NGV mới).",
+   "kw": "make art seem remote → unwelcoming expression of the institution"
+  },
+  "29": {
+   "quote": "Paragraph 7: “where has the art gone? We are not allowed to see the exhibitions until we have completed the necessary inductions. We are greeted by a hugely expanded cloakroom, screening off our vision …”",
+   "vi": "Nghệ thuật đâu rồi? Phải qua phòng gửi đồ, quầy thông tin, quầy vé, quán cafe và cửa hàng mới thấy được triển lãm.",
+   "why": "Khu lối vào che khuất tác phẩm nghệ thuật khiến tác giả bực bội → C.",
+   "kw": "the art is obscured by the entrance → screening off our vision, where has the art gone?"
+  },
+  "30": {
+   "quote": "Paragraph 10: “Entrance to the NGV permanent collection is now free, so the NGV needs something to keep the paying public coming back. The answer lies in the international ‘blockbuster’ exhibition.”",
+   "vi": "Vào xem bộ sưu tập thường trực nay miễn phí, nên NGV cần thứ gì đó để khách trả tiền quay lại: triển lãm “bom tấn”.",
+   "why": "Triển lãm bom tấn là cách để có doanh thu → cần thiết về tài chính → B. D sai vì chúng mang lại cảm giác “off-the-rack” (thiếu bản sắc).",
+   "kw": "financial necessity → keep the paying public coming back"
+  },
+  "31": {
+   "quote": "Paragraph 3: “a vast Great Hall, which represented an unprecedented emphasis on the ancillary roles of corporate functions and public performances in the contemporary museum.”",
+   "vi": "Đại sảnh thể hiện sự chú trọng chưa từng có vào vai trò của các sự kiện doanh nghiệp và biểu diễn công cộng.",
+   "why": "Roy Grounds rất coi trọng các chức năng này, trái với “failed to recognise” → NO.",
+   "kw": "functions and performances → corporate functions and public performances"
+  },
+  "32": {
+   "quote": "Paragraph 6: “his design reflects what the new, improved, twenty-first-century global museum feels it should be emphasizing to its visitors.”",
+   "vi": "Thiết kế của Bellini phản ánh những gì bảo tàng toàn cầu thế kỷ 21 muốn nhấn mạnh.",
+   "why": "Phản ánh xu hướng quốc tế, không phải từ chối → NO.",
+   "kw": "rejects international trends ↔ reflects … global museum"
+  },
+  "33": {
+   "quote": "Bài chỉ nói về NGV của Bellini (2003).",
+   "vi": "Bài không nhắc đến các dự án bảo tàng khác của Mario Bellini.",
+   "why": "Không có thông tin để so sánh → NOT GIVEN.",
+   "kw": "subsequent museum projects → không được đề cập"
+  },
+  "34": {
+   "quote": "Paragraph 8: “should offer first-time visitors and seasoned members alike many new avenues for engagement”",
+   "vi": "Có nhắc đến khách đến lần đầu, nhưng không nói NGV theo dõi hay đếm số lượng khách này.",
+   "why": "“first-time visitors” chỉ là từ khóa bẫy → NOT GIVEN.",
+   "kw": "monitors the number → không có thông tin"
+  },
+  "35": {
+   "quote": "Last paragraph: “the effect of too much innovation in museums can be disastrous.”",
+   "vi": "Đổi mới quá nhiều có thể gây hậu quả thảm khốc cho bảo tàng.",
+   "why": "too much change = too much innovation; negative impacts = disastrous → YES.",
+   "kw": "negative impacts → disastrous"
+  },
+  "36": {
+   "quote": "Paragraph 4: “museums have come to place increasing emphasis on corporate sponsorship and the need to generate additional funds via room hire.”",
+   "vi": "Không gian lớn (Great Hall) giúp bảo tàng kiếm thêm tiền nhờ cho thuê phòng.",
+   "why": "large space → generate additional funds → F.",
+   "kw": "increasing revenue → generate additional funds via room hire"
+  },
+  "37": {
+   "quote": "Paragraph 4: “provided an area for children to roam at large … As an unintimidating introduction to the lifelong rigors of visiting art museums, its impact on attendance cannot be overestimated.”",
+   "vi": "Khu vực cho trẻ em chạy nhảy tự do là bước làm quen nhẹ nhàng, giúp các em gắn bó với việc đi bảo tàng suốt đời.",
+   "why": "Trẻ em được tự do → sau này sẽ tiếp tục đến bảo tàng → E.",
+   "kw": "move freely → roam at large; encourage visitors in the future → lifelong, impact on attendance"
+  },
+  "38": {
+   "quote": "Paragraph 9: “this results in the construction of new buildings that supplant the artworks inside them, becoming the major attractions themselves.”",
+   "vi": "Tòa nhà mới lấn át các tác phẩm bên trong và trở thành điểm thu hút chính.",
+   "why": "Quá chú trọng vào tòa nhà → nghệ thuật mất đi tầm quan trọng → C.",
+   "kw": "emphasis on the building itself → buildings that supplant the artworks"
+  },
+  "39": {
+   "quote": "Paragraph 11: “the prevalence of these ‘rental’ blockbusters cannot help but introduce a certain ‘off-the-rack’ feeling to the institution’s exhibition program.”",
+   "vi": "Quá nhiều triển lãm bom tấn thuê về khiến chương trình triển lãm có cảm giác “hàng may sẵn”, thiếu bản sắc.",
+   "why": "off-the-rack = mất đi nét riêng → A.",
+   "kw": "lose its individuality → ‘off-the-rack’ feeling"
+  },
+  "40": {
+   "quote": "Paragraph 13: “Even the most adroit organization, as the NGV assuredly is, needs to be able to juggle numerous, often conflicting priorities”",
+   "vi": "Ngay cả tổ chức khéo léo như NGV cũng phải xoay xở giữa nhiều ưu tiên thường mâu thuẫn nhau.",
+   "why": "juggle conflicting priorities = balance opposing demands → D.",
+   "kw": "balance opposing demands → juggle … conflicting priorities"
+  }
+ }
+});

@@ -690,6 +690,8 @@ const IELTS = (() => {
 
       <section class="library" id="library">
         <div class="lib-head"><h2>Thư viện đề</h2><div class="lib-groups"></div></div>
+        <input type="search" class="lib-search" placeholder="🔍 Tìm bài theo tên, vd. The fashion industry">
+        <div class="lib-search-results"></div>
         <div class="tabs2 lib-subtabs"></div>
         <div class="lib-body"></div>
       </section>
@@ -793,6 +795,30 @@ const IELTS = (() => {
     // book groups (Cambridge / VOL / Recent Tests) + book subtabs
     const groupsEl = wrap.querySelector(".lib-groups"), tabsEl = wrap.querySelector(".lib-subtabs"), body = wrap.querySelector(".lib-body");
     const ICON = { listening: "🎧", reading: "📖", writing: "✍️", speaking: "🗣️" };
+
+    // search every Reading passage and Listening part by its title, across all books
+    const searchInp = wrap.querySelector(".lib-search"), searchOut = wrap.querySelector(".lib-search-results");
+    const fold = (x) => String(x || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[‘’'"“”]/g, "").replace(/\s+/g, " ").trim();
+    function drawSearch() {
+      const q = fold(searchInp.value);
+      const searching = q.length >= 2;
+      wrap.querySelector("#library").classList.toggle("searching", searching);
+      if (!searching) { searchOut.replaceChildren(); return; }
+      const hits = [];
+      for (const b of books) for (const t of b.tests) for (const sk of ["reading", "listening"]) {
+        const secs = sk === "reading" ? t.reading?.passages : t.listening?.parts;
+        (secs || []).forEach((sec, i) => {
+          const title = sec.title || "";
+          if (!fold(title).includes(q) && !fold(t.name).includes(q)) return;
+          const part = sk === "reading" ? `Passage ${i + 1}` : `Part ${i + 1}`;
+          hits.push(`<a class="qtype-result" href="#/${b.id}/${t.n}/${sk}/p${i + 1}"><small>${esc(bookFull(b.id))} · ${esc(testName(t))} · ${ICON[sk]} ${SKILL_NAMES[sk]} · ${part}</small><b>${esc(title || part)}</b></a>`);
+        });
+      }
+      searchOut.innerHTML = hits.length
+        ? `<div class="qtype-results-head"><h3>${hits.length} kết quả</h3></div><div class="qtype-results">${hits.join("")}</div>`
+        : `<p class="lib-search-empty">Không tìm thấy bài nào tên “${esc(searchInp.value.trim())}”.</p>`;
+    }
+    searchInp.oninput = drawSearch;
     let curGrp = BOOK_GROUPS.find(g => g.ids.includes(tab)) || BOOK_GROUPS[0];
     let typeMode = false, selectedType = null, typeSource = "all", typeSkill = "reading", typeWritingTask = "all";
     function questionTypeCatalog() {

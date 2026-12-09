@@ -1013,3 +1013,167 @@ IELTS.addLinkedParts(104, [
   "part": 1
  }
 ]);
+// Duck Circle Reading: passages from the Duck Circle reading list
+IELTS.addBook({"id": 105, "title": "Duck Circle Reading", "tests": []});
+IELTS.addLinkedParts(105, [
+ {
+  "n": 1,
+  "name": "The history of pencil",
+  "skill": "reading",
+  "book": 101,
+  "test": 10,
+  "part": 1
+ },
+ {
+  "n": 2,
+  "name": "The Voynich manuscript",
+  "skill": "reading",
+  "book": 205,
+  "test": 1,
+  "part": 3
+ },
+ {
+  "n": 3,
+  "name": "Robert Louis Stevenson",
+  "skill": "reading",
+  "book": 101,
+  "test": 2,
+  "part": 3
+ },
+ {
+  "n": 4,
+  "name": "Rubber",
+  "skill": "reading",
+  "book": 207,
+  "test": 4,
+  "part": 1
+ },
+ {
+  "n": 5,
+  "name": "When people are deaf to music",
+  "skill": "reading",
+  "book": 203,
+  "test": 7,
+  "part": 3
+ },
+ {
+  "n": 6,
+  "name": "200 years of Australian landscapes at the Royal Academy in London",
+  "skill": "reading",
+  "book": 101,
+  "test": 6,
+  "part": 3
+ },
+ {
+  "n": 7,
+  "name": "Memory champions…or just good at tricks",
+  "skill": "reading",
+  "book": 101,
+  "test": 8,
+  "part": 3
+ },
+ {
+  "n": 8,
+  "name": "Science and filmmaking",
+  "skill": "reading",
+  "book": 101,
+  "test": 15,
+  "part": 3
+ },
+ {
+  "n": 9,
+  "name": "New understanding of giraffes in the wild",
+  "skill": "reading",
+  "book": 101,
+  "test": 5,
+  "part": 1
+ },
+ {
+  "n": 10,
+  "name": "Birds migration",
+  "skill": "reading",
+  "book": 101,
+  "test": 14,
+  "part": 2
+ },
+ {
+  "n": 11,
+  "name": "The history of tea",
+  "skill": "reading",
+  "book": 101,
+  "test": 11,
+  "part": 1
+ },
+ {
+  "n": 12,
+  "name": "Dark chocolate's health benefits",
+  "skill": "reading",
+  "book": 209,
+  "test": 9,
+  "part": 2
+ },
+ {
+  "n": 13,
+  "name": "Lever Brothers' Sunlight soap",
+  "skill": "reading",
+  "book": 101,
+  "test": 12,
+  "part": 1
+ },
+ {
+  "n": 14,
+  "name": "Katherine Mansfield",
+  "skill": "reading",
+  "book": 203,
+  "test": 8,
+  "part": 1
+ },
+ {
+  "n": 15,
+  "name": "A closer examination of a study on verbal and non-verbal messages",
+  "skill": "reading",
+  "book": 101,
+  "test": 11,
+  "part": 3
+ },
+ {
+  "n": 16,
+  "name": "The art of deception",
+  "skill": "reading",
+  "book": 202,
+  "test": 8,
+  "part": 3
+ },
+ {
+  "n": 17,
+  "name": "Playing soccer",
+  "skill": "reading",
+  "book": 207,
+  "test": 7,
+  "part": 2
+ },
+ {
+  "n": 18,
+  "name": "A survivor's story",
+  "skill": "reading",
+  "book": 205,
+  "test": 2,
+  "part": 1
+ },
+ {
+  "n": 19,
+  "name": "Multitasking and the brain",
+  "skill": "reading",
+  "book": 208,
+  "test": 7,
+  "part": 2
+ },
+ {
+  "n": 20,
+  "name": "Facial expression",
+  "skill": "reading",
+  "book": 101,
+  "test": 3,
+  "part": 2
+ }
+]);

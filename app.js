@@ -4,14 +4,14 @@ const IELTS = (() => {
   const BOOK_GROUPS = [
     { key: "cam", label: "📚 Cambridge", ids: [13, 14, 15, 16, 17, 18, 19, 20, 21] },
     { key: "vol", label: "🗂️ VOL", ids: [201, 202, 203, 204, 205, 206, 207, 208, 209] },
-    { key: "recent", label: "📝 Recent Tests", ids: [101, 102, 103, 104] }
+    { key: "recent", label: "📝 Recent Tests", ids: [101, 102, 103, 104, 105] }
   ];
   const ALL_BOOKS = BOOK_GROUPS.flatMap(g => g.ids);
   // a test can carry a display name (e.g. "8/12") instead of its number
   const testName = (t) => t.name || `Test ${t.n}`;
   const testShort = (t) => t.name || `T${t.n}`;
-  const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id === 103 ? "🎯 Focus" : id === 104 ? "🦆 Duck Circle Focus" : id > 100 ? "Recent Tests" : `Cam ${id}`;
-  const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id === 103 ? "Focus" : id === 104 ? "Duck Circle Focus" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
+  const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id === 103 ? "🎯 Focus" : id === 104 ? "🦆 Duck Circle Focus" : id === 105 ? "🦆 Duck Circle Reading" : id > 100 ? "Recent Tests" : `Cam ${id}`;
+  const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id === 103 ? "Focus" : id === 104 ? "Duck Circle Focus" : id === 105 ? "Duck Circle Reading" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
   const SKILL_NAMES = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
 
   // ---------- storage (never required to work) ----------
@@ -1026,7 +1026,7 @@ const IELTS = (() => {
       }
       const grid = h(`<div class="tiles"></div>`);
       b.tests.forEach((t, ti) => {
-        const subText = b.id > 100 && t.reading ? t.reading.passages.map(p => p.title).join(" · ") : t.linked ? `${bookFull(t.linked.book)} · Test ${t.linked.test} · Part ${t.linked.part}` : "";
+        const subText = t.linked ? `${bookFull(t.linked.book)} · Test ${t.linked.test} · ${t.linked.skill === "reading" ? "Passage" : "Part"} ${t.linked.part}` : b.id > 100 && t.reading ? t.reading.passages.map(p => p.title).join(" · ") : "";
         const sub = subText && subText !== t.name ? `<div class="tile-sub">${esc(subText)}</div>` : "";
         const tile = h(`<div class="tile v${ti % 4}"><div class="tile-top"><span class="tile-no">${t.name ? "★" : t.n}</span><div><div class="tile-title">${esc(testName(t))}</div>${sub}</div></div><div class="tile-skills"></div></div>`);
         const box = tile.querySelector(".tile-skills");
@@ -2797,13 +2797,19 @@ const IELTS = (() => {
       for (const it of items) {
         const srcBook = books.find(x => x.id === it.book);
         const src = srcBook?.tests.find(t => t.n === it.test);
-        const part = src?.listening?.parts?.[it.part - 1];
+        const skill = it.skill || "listening";
+        const part = skill === "reading" ? src?.reading?.passages?.[it.part - 1] : src?.listening?.parts?.[it.part - 1];
         if (!part || b.tests.some(t => t.n === it.n)) continue;
-        const answers = Object.fromEntries(sectionQs(part).map(q => [q, src.listening.answers[q]]));
-        b.tests.push({
-          n: it.n, name: it.name || part.title, linked: { book: it.book, test: it.test, part: it.part },
-          listening: { parts: [{ ...part, audio: part.audio ? (srcBook.audioDir || "") + part.audio : part.audio }], answers }
-        });
+        const qs = sectionQs(part);
+        const answers = Object.fromEntries(qs.map(q => [q, src[skill].answers[q]]));
+        const test = { n: it.n, name: it.name || part.title, linked: { book: it.book, test: it.test, part: it.part, skill } };
+        if (skill === "reading") {
+          const explain = src.reading.explain ? Object.fromEntries(qs.filter(q => src.reading.explain[q]).map(q => [q, src.reading.explain[q]])) : null;
+          test.reading = { passages: [part], answers, ...(explain ? { explain } : {}) };
+        } else {
+          test.listening = { parts: [{ ...part, audio: part.audio ? (srcBook.audioDir || "") + part.audio : part.audio }], answers };
+        }
+        b.tests.push(test);
       }
       b.tests.sort((x, y) => x.n - y.n);
     }

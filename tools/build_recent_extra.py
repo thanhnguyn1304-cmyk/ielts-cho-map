@@ -526,6 +526,34 @@ for i, (name, src) in enumerate(DUCK):
         duck.append({"n": i + 1, "name": name, "book": src[0], "test": src[1], "part": src[2]})
 duck_book = {"id": 104, "title": "Duck Circle Focus", "tests": duck_tests}
 
+# Duck Circle reading list (screenshots), in the list's order; all already on the site, linked to the original
+# passage. Not found anywhere (left out): How do plants talk to each other?, What are the 1,000 foods to eat
+# before you die?, Maori fish hooks (only a different, sign-up-only version), Children's literature studies today.
+DUCK_READING = [
+    ("The history of pencil", 101, 10, 1),
+    ("The Voynich manuscript", 205, 1, 3),
+    ("Robert Louis Stevenson", 101, 2, 3),
+    ("Rubber", 207, 4, 1),
+    ("When people are deaf to music", 203, 7, 3),
+    ("200 years of Australian landscapes at the Royal Academy in London", 101, 6, 3),
+    ("Memory champions…or just good at tricks", 101, 8, 3),
+    ("Science and filmmaking", 101, 15, 3),
+    ("New understanding of giraffes in the wild", 101, 5, 1),
+    ("Birds migration", 101, 14, 2),
+    ("The history of tea", 101, 11, 1),
+    ("Dark chocolate's health benefits", 209, 9, 2),
+    ("Lever Brothers' Sunlight soap", 101, 12, 1),
+    ("Katherine Mansfield", 203, 8, 1),
+    ("A closer examination of a study on verbal and non-verbal messages", 101, 11, 3),
+    ("The art of deception", 202, 8, 3),
+    ("Playing soccer", 207, 7, 2),
+    ("A survivor's story", 205, 2, 1),
+    ("Multitasking and the brain", 208, 7, 2),
+    ("Facial expression", 101, 3, 2),       # "The purpose of facial expression": same topic, other question types
+]
+duck_reading = [{"n": i + 1, "name": name, "skill": "reading", "book": b, "test": t, "part": p}
+                for i, (name, b, t, p) in enumerate(DUCK_READING)]
+
 book = {"id": 103, "title": "Focus", "tests": [
     {"n": 1, "name": "5/12", "reading": ocean},
     {"n": 2, "name": "8/12", "reading": fashion},
@@ -539,6 +567,9 @@ js = ("/* Focus: single Reading passages supplied as screenshots (Recent Tests >
       f"IELTS.addLinkedParts(103, {json.dumps(linked, ensure_ascii=False, indent=1)});\n"
       "// Duck Circle Focus: listening sections from the Duck Circle list that are already on the site\n"
       f"IELTS.addBook({json.dumps(duck_book, ensure_ascii=False)});\n"
-      f"IELTS.addLinkedParts(104, {json.dumps(duck, ensure_ascii=False, indent=1)});\n")
+      f"IELTS.addLinkedParts(104, {json.dumps(duck, ensure_ascii=False, indent=1)});\n"
+      "// Duck Circle Reading: passages from the Duck Circle reading list\n"
+      "IELTS.addBook({\"id\": 105, \"title\": \"Duck Circle Reading\", \"tests\": []});\n"
+      f"IELTS.addLinkedParts(105, {json.dumps(duck_reading, ensure_ascii=False, indent=1)});\n")
 open(os.path.join(ROOT, "data", "recent-extra.js"), "w", encoding="utf-8", newline="\n").write(js)
 print("ok", len(js))

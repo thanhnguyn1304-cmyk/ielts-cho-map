@@ -37,9 +37,11 @@ for (const [id, items] of linked) {
   const b = books.find(x => x.id === id);
   for (const it of items) {
     const srcBook = books.find(x => x.id === it.book), src = srcBook?.tests.find(t => t.n === it.test);
-    const part = src?.listening?.parts?.[it.part - 1];
+    const skill = it.skill || "listening";
+    const part = skill === "reading" ? src?.reading?.passages?.[it.part - 1] : src?.listening?.parts?.[it.part - 1];
     if (!b || !part) { console.error(`linked part not found: ${JSON.stringify(it)}`); continue; }
-    b.tests.push({ n: it.n, name: it.name || part.title, linked: it,
+    if (skill === "reading") b.tests.push({ n: it.n, name: it.name || part.title, linked: it, reading: { passages: [part], answers: src.reading.answers } });
+    else b.tests.push({ n: it.n, name: it.name || part.title, linked: it,
       listening: { parts: [{ ...part, audio: part.audio ? (srcBook.audioDir || "") + part.audio : part.audio }], answers: src.listening.answers } });
   }
 }

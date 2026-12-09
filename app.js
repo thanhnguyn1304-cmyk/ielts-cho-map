@@ -4,14 +4,14 @@ const IELTS = (() => {
   const BOOK_GROUPS = [
     { key: "cam", label: "📚 Cambridge", ids: [13, 14, 15, 16, 17, 18, 19, 20, 21] },
     { key: "vol", label: "🗂️ VOL", ids: [201, 202, 203, 204, 205, 206, 207, 208, 209] },
-    { key: "recent", label: "📝 Recent Tests", ids: [101, 102, 103] }
+    { key: "recent", label: "📝 Recent Tests", ids: [101, 102, 103, 104] }
   ];
   const ALL_BOOKS = BOOK_GROUPS.flatMap(g => g.ids);
   // a test can carry a display name (e.g. "8/12") instead of its number
   const testName = (t) => t.name || `Test ${t.n}`;
   const testShort = (t) => t.name || `T${t.n}`;
-  const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id === 103 ? "🎯 Focus" : id > 100 ? "Recent Tests" : `Cam ${id}`;
-  const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id === 103 ? "Focus" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
+  const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id === 103 ? "🎯 Focus" : id === 104 ? "🦆 Duck Circle Focus" : id > 100 ? "Recent Tests" : `Cam ${id}`;
+  const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id === 103 ? "Focus" : id === 104 ? "Duck Circle Focus" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
   const SKILL_NAMES = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
 
   // ---------- storage (never required to work) ----------

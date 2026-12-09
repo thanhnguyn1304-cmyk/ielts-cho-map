@@ -904,3 +904,112 @@ IELTS.addLinkedParts(103, [
   "part": 4
  }
 ]);
+// Duck Circle Focus: listening sections from the Duck Circle list that are already on the site
+IELTS.addBook({"id": 104, "title": "Duck Circle Focus", "tests": []});
+IELTS.addLinkedParts(104, [
+ {
+  "n": 1,
+  "name": "Forensic linguistics",
+  "book": 209,
+  "test": 1,
+  "part": 3
+ },
+ {
+  "n": 2,
+  "name": "Natural rubber production",
+  "book": 21,
+  "test": 1,
+  "part": 4
+ },
+ {
+  "n": 3,
+  "name": "Volunteer work application form Grace Brown",
+  "book": 205,
+  "test": 6,
+  "part": 1
+ },
+ {
+  "n": 4,
+  "name": "Inquiries on hot air balloon trip",
+  "book": 205,
+  "test": 9,
+  "part": 1
+ },
+ {
+  "n": 5,
+  "name": "The sense of smell",
+  "book": 203,
+  "test": 9,
+  "part": 4
+ },
+ {
+  "n": 6,
+  "name": "Birthday party arrangements",
+  "book": 204,
+  "test": 1,
+  "part": 1
+ },
+ {
+  "n": 7,
+  "name": "Melbourne Zoo",
+  "book": 202,
+  "test": 5,
+  "part": 2
+ },
+ {
+  "n": 8,
+  "name": "Information for fire wardens",
+  "book": 204,
+  "test": 6,
+  "part": 2
+ },
+ {
+  "n": 9,
+  "name": "Dolphin presentation",
+  "book": 205,
+  "test": 1,
+  "part": 3
+ },
+ {
+  "n": 10,
+  "name": "African clawed frog",
+  "book": 207,
+  "test": 8,
+  "part": 4
+ },
+ {
+  "n": 11,
+  "name": "Oxytocin and trust",
+  "book": 205,
+  "test": 5,
+  "part": 4
+ },
+ {
+  "n": 12,
+  "name": "Historical mining village",
+  "book": 21,
+  "test": 2,
+  "part": 2
+ },
+ {
+  "n": 13,
+  "name": "Film club",
+  "book": 203,
+  "test": 10,
+  "part": 1
+ },
+ {
+  "n": 14,
+  "name": "Caller record card",
+  "book": 209,
+  "test": 8,
+  "part": 1
+ },
+ {
+  "n": 15,
+  "name": "Second-hand cars",
+  "book": 204,
+  "test": 10,
+  "part": 1
+ }
+]);

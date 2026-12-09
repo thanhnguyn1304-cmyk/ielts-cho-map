@@ -850,7 +850,7 @@ IELTS.addBook({
      "5": "FALSE",
      "6": "NOT GIVEN",
      "7": "FALSE",
-     "8": "29 centimeters|29 centimetres",
+     "8": "29 centimeters|29 centimetres|29 cm",
      "9": "rocks",
      "10": "bill",
      "11": "day",

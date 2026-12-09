@@ -213,6 +213,27 @@ def vol2_reading_keys(reading):
                         it['options'] = [o[2:] for o in it['options']]
 
 
+def duck_reading_keys(reading):
+    """Duck Circle Reading audit (all 20 passages checked against our text)."""
+    # Recent Reading T8 P3: the passage's own fuller phrases (three words) are also right.
+    reading(101, 8)['answers'].update({'33': '(specific) human being', '35': '(specific) familiar path'})
+    # Recent Reading T15 P3: Q40 asked for TWO types of reflection in one two-word box; ask for one.
+    rr15 = reading(101, 15)
+    g = next(g for g in rr15['passages'][2]['groups'] if '[[40]]' in g.get('html', ''))
+    g['html'] = g['html'].replace(
+        '40. Which two types of reflection did the researchers’ later work focus on replicating? [[40]]',
+        '40. Which type of reflection, in which light glints off individual fibers or skin oils, did the researchers’ later work focus on replicating? [[40]]')
+    rr15['answers'].update({'35': '(three-dimensional) map|three dimensional map', '37': '(fully) opaque', '40': 'specular (reflection)'})
+    if rr15.get('explain', {}).get('40'):
+        rr15['explain']['40'] = {
+            'quote': '“Their subsequent work focused on replicating the phenomenon of specular reflection, where light glints off individual fibers or skin oils, and diffuse reflection...”',
+            'vi': 'Công trình sau đó tập trung tái tạo hiện tượng phản xạ gương (specular reflection), khi ánh sáng loé lên trên từng sợi vải hoặc lớp dầu trên da.',
+            'why': 'Câu hỏi mô tả “light glints off individual fibers or skin oils” → specular reflection (diffuse reflection là ánh sáng tán xạ đều từ bề mặt nhám).',
+            'kw': 'glints off individual fibers or skin oils → specular reflection'}
+    # VOL 5 T2 P1: "29 cm" is the same answer as "29 centimeters".
+    reading(205, 2)['answers']['8'] = '29 centimeters|29 centimetres|29 cm'
+
+
 def main():
     registrations = []
     tests = {}
@@ -407,6 +428,7 @@ def main():
     recent['answers']['24'] = 'direction|directions'
     # Same bird passage in VOL 7 T16: paragraph F is about "setting off at the right time" (heading i).
     reading(207, 16)['answers']['19'] = 'i'
+    duck_reading_keys(reading)
 
     changed = {}
     for path, text, start, end, obj, before in registrations:

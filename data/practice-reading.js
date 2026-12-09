@@ -4050,9 +4050,9 @@ IELTS.addBook({
      "25": "unpleasant",
      "26": "childhood",
      "32": "F",
-     "33": "specific human being",
+     "33": "(specific) human being",
      "34": "three cards",
-     "35": "specific familiar path",
+     "35": "(specific) familiar path",
      "36": "mental walk",
      "37": "B",
      "38": "C",
@@ -7792,7 +7792,7 @@ IELTS.addBook({
        {
         "instr": "Questions 37–40<br>Answer the questions below.<br>Choose <b>NO MORE THAN TWO WORDS</b> from the passage for each answer.",
         "type": "html",
-        "html": "<p>37. What did early CGI systems incorrectly assume about human skin? [[37]]</p><p>38. What scientific field provided the original mathematical concepts for simulating skin translucency? [[38]]</p><p>39. What specific visual problem did the researchers address after winning the Oscar to achieve realism in close-ups? [[39]]</p><p>40. Which two types of reflection did the researchers’ later work focus on replicating? [[40]]</p>"
+        "html": "<p>37. What did early CGI systems incorrectly assume about human skin? [[37]]</p><p>38. What scientific field provided the original mathematical concepts for simulating skin translucency? [[38]]</p><p>39. What specific visual problem did the researchers address after winning the Oscar to achieve realism in close-ups? [[39]]</p><p>40. Which type of reflection, in which light glints off individual fibers or skin oils, did the researchers’ later work focus on replicating? [[40]]</p>"
        }
       ]
      }
@@ -7827,12 +7827,12 @@ IELTS.addBook({
      "32": "reflection",
      "33": "computerized tomography",
      "34": "radiation",
-     "35": "map",
+     "35": "(three-dimensional) map|three dimensional map",
      "36": "algorithms",
-     "37": "fully opaque",
+     "37": "(fully) opaque",
      "38": "astrophysics",
      "39": "light reflection",
-     "40": "specular reflection|diffuse reflection",
+     "40": "specular (reflection)",
      "27": "NOT GIVEN",
      "28": "TRUE",
      "29": "NOT GIVEN",
@@ -8045,10 +8045,10 @@ IELTS.addBook({
       "kw": "visual problem = light reflection"
      },
      "40": {
-      "quote": "“Their subsequent work focused on replicating the phenomenon of specular reflection... and diffuse reflection...”",
-      "vi": "Công trình sau đó của họ tập trung tái tạo hiện tượng phản xạ gương và phản xạ khuếch tán.",
-      "why": "Hai loại phản xạ là specular reflection và diffuse reflection. Nếu đề chỉ có một ô trả lời, nên ghi gọn bằng dấu “/”.",
-      "kw": "two types of reflection = specular reflection / diffuse reflection"
+      "quote": "“Their subsequent work focused on replicating the phenomenon of specular reflection, where light glints off individual fibers or skin oils, and diffuse reflection...”",
+      "vi": "Công trình sau đó tập trung tái tạo hiện tượng phản xạ gương (specular reflection), khi ánh sáng loé lên trên từng sợi vải hoặc lớp dầu trên da.",
+      "why": "Câu hỏi mô tả “light glints off individual fibers or skin oils” → specular reflection (diffuse reflection là ánh sáng tán xạ đều từ bề mặt nhám).",
+      "kw": "glints off individual fibers or skin oils → specular reflection"
      },
      "27": {
       "quote": "“In 2004 a notable event took place... researchers from Stanford University... were awarded an Oscar.”",

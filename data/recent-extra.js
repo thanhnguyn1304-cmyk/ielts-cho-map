@@ -1014,7 +1014,173 @@ IELTS.addLinkedParts(104, [
  }
 ]);
 // Duck Circle Reading: passages from the Duck Circle reading list
-IELTS.addBook({"id": 105, "title": "Duck Circle Reading", "tests": []});
+IELTS.addBook({
+ "id": 105,
+ "title": "Duck Circle Reading",
+ "tests": [
+  {
+   "n": 20,
+   "name": "Facial expression",
+   "reading": {
+    "passages": [
+     {
+      "title": "Facial expression",
+      "text": "<h3>Facial expression</h3>\n<p><b>A</b> A facial expression is one or more motions or positions of the muscles in the skin. These movements convey the emotional state of the individual to observers. Facial expressions are a form of nonverbal communication. They are a primary means of conveying social information among humans, but also occur in most other mammals and some other animal species. Facial expressions and their significance in the perceiver can, to some extent, vary between cultures, with evidence from descriptions in the works of Charles Darwin.</p>\n<p><b>B</b> Humans can adopt a facial expression as a voluntary action. However, because expressions are closely tied to emotion, they are more often involuntary. It can be nearly impossible to avoid expressions for certain emotions, even when it would be strongly desirable to do so; a person who is trying to avoid insulting an individual he or she finds highly unattractive might, nevertheless, show a brief expression of disgust before being able to reassume a neutral expression. Microexpressions are one example of this phenomenon. The close link between emotion and expression can also work in the other direction; it has been observed that voluntarily assuming an expression can actually cause the associated emotion.</p>\n<p><b>C</b> Some expressions can be accurately interpreted even between members of different species – anger and extreme contentment being the primary examples. Others, however, are difficult to interpret even in familiar individuals. For instance, disgust and fear can be tough to tell apart. Because faces have only a limited range of movement, expressions rely upon fairly minuscule differences in the proportion and relative position of facial features, and reading them requires considerable sensitivity to some. Some faces are often falsely read as expressing some emotion, even when they are neutral, because their proportions naturally resemble those another face would temporarily assume when emoting.</p>\n<p><b>D</b> Also, a person’s eyes reveal much about how they are feeling, or what they are thinking. Blink rate can reveal how nervous or at ease a person may be. Research by Boston College professor Joe Tecce suggests that stress levels are revealed by blink rates. He supports his data with statistics on the relation between the blink rates of presidential candidates and their success in their races. Tecce claims that the faster blinker in the presidential debates has lost every election since 1980. Though Tecce’s data is interesting, it is important to recognize that non-verbal communication is multi-channeled, and focusing on only one aspect is reckless. Nervousness can also be measured by examining each candidate’s perspiration, eye contact and stiffness.</p>\n<p><b>E</b> As Charles Darwin noted in his book The Expression of the Emotions in Man and Animals: the young and the old of widely different races, both with man and animals, express the same state of mind by the same movements. Still, up to the mid-20th century most anthropologists believed that facial expressions were entirely learned and could therefore differ among cultures. Studies conducted in the 1960s by Paul Ekman eventually supported Darwin’s belief to a large degree.</p>\n<p><b>F</b> Ekman’s work on facial expressions had its starting point in the work of psychologist Silvan Tomkins. Ekman showed that contrary to the belief of some anthropologists including Margaret Mead, facial expressions of emotion are not culturally determined, but universal across human cultures. The South Fore people of New Guinea were chosen as subjects for one such survey. The study consisted of 189 adults and 130 children from among a very isolated population, as well as twenty-three members of the culture who lived a less isolated lifestyle as a control group. Participants were told a story that described one particular emotion; they were then shown three pictures (two for children) of facial expressions and asked to match the picture which expressed the story’s emotion.</p>\n<p><b>G</b> While the isolated South Fore people could identify emotions with the same accuracy as the non-isolated control group, problems associated with the study include the fact that both fear and surprise were constantly misidentified. The study concluded that certain facial expressions correspond to particular emotions and cannot be covered, regardless of cultural background, and regardless of whether or not the culture has been isolated or exposed to the mainstream.</p>\n<p><b>H</b> Ekman found that expressions of anger, disgust, fear, joy, sadness and surprise are recognised everywhere. The picture is less clear for emotions that have a social side, such as shame, pride and the pleasure people take in another’s misfortune, and for contempt, which is also social, although early evidence suggests that contempt too is widely recognised. Ekman’s findings suggest that facial expressions are closely tied to the mind, and that each part of the face can express a particular emotion.</p>",
+      "groups": [
+       {
+        "instr": "Questions 27–31<br>Complete the summary below.<br>Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+        "type": "html",
+        "html": "<p>The result of Ekman’s study demonstrates that fear and surprise are persistently [[27]] and made a conclusion that some facial expressions have something to do with certain [[28]] which is impossible to be covered in spite of [[29]] and whether the culture has been [[30]] or [[31]] to the mainstream.</p>"
+       },
+       {
+        "instr": "Questions 32–37<br>The Reading Passage has eight paragraphs, <b>A–H</b>.<br>Which paragraph contains the following information?<br>Write the correct letter, <b>A–H</b>.<br><b>NB</b> You may use any letter more than once.",
+        "type": "match",
+        "letters": "ABCDEFGH",
+        "items": [
+         {
+          "q": 32,
+          "text": "the difficulty identifying the actual meaning of facial expressions"
+         },
+         {
+          "q": 33,
+          "text": "the importance of culture in facial expressions is initially described"
+         },
+         {
+          "q": 34,
+          "text": "collected data for the research on the relation between blink and the success in elections"
+         },
+         {
+          "q": 35,
+          "text": "the features on sociality of several facial expressions"
+         },
+         {
+          "q": 36,
+          "text": "an indicator to reflect one’s extent of nervousness"
+         },
+         {
+          "q": 37,
+          "text": "the relation between emotion and facial expressions"
+         }
+        ]
+       },
+       {
+        "instr": "Questions 38–39<br>Choose <b>TWO</b> letters, <b>A–E</b>.",
+        "type": "multi",
+        "qs": [
+         38,
+         39
+        ],
+        "text": "Which TWO of the following statements are true according to Ekman’s theory?",
+        "options": [
+         "No evidence shows animals have their own facial expressions.",
+         "The potential relationship between facial expressions and state of mind exists.",
+         "Facial expressions are concerning different cultures.",
+         "Different areas on face convey certain state of mind.",
+         "Mind controls men’s facial expressions more obviously than women’s."
+        ]
+       }
+      ]
+     }
+    ],
+    "answers": {
+     "27": "misidentified",
+     "28": "emotions",
+     "29": "cultural background",
+     "30": "isolated",
+     "31": "exposed",
+     "32": "C",
+     "33": "A",
+     "34": "D",
+     "35": "H",
+     "36": "D",
+     "37": "B",
+     "38": "B",
+     "39": "D"
+    },
+    "explain": {
+     "27": {
+      "quote": "Paragraph G: “both fear and surprise were constantly misidentified.”",
+      "vi": "Cả sợ hãi và ngạc nhiên liên tục bị nhận nhầm.",
+      "why": "persistently = constantly → misidentified.",
+      "kw": "persistently → constantly"
+     },
+     "28": {
+      "quote": "Paragraph G: “certain facial expressions correspond to particular emotions and cannot be covered”",
+      "vi": "Một số biểu cảm tương ứng với những cảm xúc nhất định và không thể che giấu.",
+      "why": "have something to do with = correspond to → emotions.",
+      "kw": "have something to do with → correspond to"
+     },
+     "29": {
+      "quote": "Paragraph G: “regardless of cultural background”",
+      "vi": "bất kể nền tảng văn hoá.",
+      "why": "in spite of = regardless of → cultural background.",
+      "kw": "in spite of → regardless of"
+     },
+     "30": {
+      "quote": "Paragraph G: “whether or not the culture has been isolated or exposed to the mainstream.”",
+      "vi": "dù nền văn hoá đó bị cô lập hay đã tiếp xúc với dòng chính.",
+      "why": "→ isolated.",
+      "kw": "isolated or exposed"
+     },
+     "31": {
+      "quote": "Paragraph G: “isolated or exposed to the mainstream.”",
+      "vi": "bị cô lập hay đã tiếp xúc với dòng chính.",
+      "why": "… or [31] to the mainstream → exposed.",
+      "kw": "to the mainstream"
+     },
+     "32": {
+      "quote": "Paragraph C: “Others, however, are difficult to interpret even in familiar individuals … disgust and fear can be tough to tell apart.”",
+      "vi": "Một số biểu cảm rất khó hiểu, ngay cả ở người quen; ghê tởm và sợ hãi khó phân biệt.",
+      "why": "difficulty identifying the actual meaning = difficult to interpret → C.",
+      "kw": "difficulty identifying → difficult to interpret"
+     },
+     "33": {
+      "quote": "Paragraph A: “Facial expressions and their significance in the perceiver can, to some extent, vary between cultures”",
+      "vi": "Biểu cảm khuôn mặt và ý nghĩa của nó có thể khác nhau giữa các nền văn hoá.",
+      "why": "Đây là lần đầu tiên bài nói đến vai trò của văn hoá → A (đoạn E nói lại sau đó).",
+      "kw": "initially described → lần đầu xuất hiện ở đoạn A"
+     },
+     "34": {
+      "quote": "Paragraph D: “He supports his data with statistics on the relation between the blink rates of presidential candidates and their success in their races.”",
+      "vi": "Ông dùng số liệu về mối liên hệ giữa tốc độ chớp mắt của các ứng viên tổng thống và việc họ thắng cử.",
+      "why": "→ D.",
+      "kw": "success in elections → success in their races"
+     },
+     "35": {
+      "quote": "Paragraph H: “The picture is less clear for emotions that have a social side, such as shame, pride … and for contempt, which is also social”",
+      "vi": "Với những cảm xúc mang tính xã hội như xấu hổ, tự hào, khinh miệt, kết quả kém rõ ràng hơn.",
+      "why": "features on sociality → emotions that have a social side → H.",
+      "kw": "sociality → social side"
+     },
+     "36": {
+      "quote": "Paragraph D: “Blink rate can reveal how nervous or at ease a person may be.”",
+      "vi": "Tốc độ chớp mắt cho thấy một người lo lắng hay thoải mái đến mức nào.",
+      "why": "indicator of nervousness = blink rate → D.",
+      "kw": "indicator → blink rate; nervousness → nervous"
+     },
+     "37": {
+      "quote": "Paragraph B: “because expressions are closely tied to emotion, they are more often involuntary … The close link between emotion and expression can also work in the other direction”",
+      "vi": "Biểu cảm gắn chặt với cảm xúc; mối liên hệ này còn có thể tác động theo chiều ngược lại.",
+      "why": "→ B.",
+      "kw": "relation between emotion and facial expressions → close link between emotion and expression"
+     },
+     "38": {
+      "quote": "Paragraph H: “facial expressions are closely tied to the mind, and … each part of the face can express a particular emotion.”",
+      "vi": "Biểu cảm gắn chặt với tâm trí, và mỗi phần của khuôn mặt có thể thể hiện một cảm xúc riêng.",
+      "why": "B (liên hệ giữa biểu cảm và trạng thái tâm trí) và D (mỗi vùng trên mặt thể hiện một trạng thái) đúng. A sai: đoạn A nói động vật cũng có biểu cảm. C sai: Ekman cho rằng biểu cảm mang tính phổ quát, không phụ thuộc văn hoá. E không được nhắc đến.",
+      "kw": "state of mind → tied to the mind; different areas on face → each part of the face"
+     },
+     "39": {
+      "quote": "Paragraph H: “facial expressions are closely tied to the mind, and … each part of the face can express a particular emotion.”",
+      "vi": "Biểu cảm gắn chặt với tâm trí, và mỗi phần của khuôn mặt có thể thể hiện một cảm xúc riêng.",
+      "why": "B (liên hệ giữa biểu cảm và trạng thái tâm trí) và D (mỗi vùng trên mặt thể hiện một trạng thái) đúng. A sai: đoạn A nói động vật cũng có biểu cảm. C sai: Ekman cho rằng biểu cảm mang tính phổ quát, không phụ thuộc văn hoá. E không được nhắc đến.",
+      "kw": "state of mind → tied to the mind; different areas on face → each part of the face"
+     }
+    }
+   }
+  }
+ ]
+});
 IELTS.addLinkedParts(105, [
  {
   "n": 1,
@@ -1166,14 +1332,6 @@ IELTS.addLinkedParts(105, [
   "skill": "reading",
   "book": 208,
   "test": 7,
-  "part": 2
- },
- {
-  "n": 20,
-  "name": "Facial expression",
-  "skill": "reading",
-  "book": 101,
-  "test": 3,
   "part": 2
  }
 ]);

@@ -1,4 +1,4 @@
-"""Write data/recent-extra.js: single-passage Recent Reading tests supplied as screenshots."""
+"""Write data/recent-extra.js: the "Focus" book (Recent Tests > Focus) of single passages supplied as screenshots."""
 import json
 
 import os
@@ -294,10 +294,92 @@ museums = {
     },
 }
 
-js = ("/* Recent Reading tests supplied as single passages (screenshots); named by date.\n"
-      "   addReading(book, n, reading, name): name replaces \"Test n\" on the site. */\n"
-      f"IELTS.addReading(101, 16, {json.dumps(ocean, ensure_ascii=False, indent=1)}, \"5/12\");\n"
-      f"IELTS.addReading(101, 17, {json.dumps(fashion, ensure_ascii=False, indent=1)}, \"8/12\");\n"
-      f"IELTS.addReading(101, 18, {json.dumps(museums, ensure_ascii=False, indent=1)});\n")
-open(ROOT + r"\data\recent-extra.js", "w", encoding="utf-8", newline="\n").write(js)
+gardens = {
+    "passages": [{
+        "title": "Preserving the Gardens of the Past",
+        "text": page("Preserving the Gardens of the Past", "Very old, or ‘heritage’ gardens are an important part of conservation work in New Zealand", [
+            ("", "If the challenges of preserving heritage buildings seem enormous, the tasks faced by those trying to manage heritage gardens are even more demanding, because gardeners are dealing with living things. And what defines a ‘heritage’ garden anyway, given the fact that the one thing that is reliable about gardens is that they are constantly changing? The definition is far-ranging, from the historical significance of the site, to a fine example of a domestic garden or an exceptional plant collection. A site that is associated with the nation’s cultural heritage also falls within the definition."),
+            ("", "The early European settlers in New Zealand were often dismissive of the native plant species of their adopted country, preferring to plant species they were already familiar with. Consequently, heritage gardens in New Zealand do not generally reflect the country’s native flora. One of those charged with preserving these gardens is Susan Clunie of the New Zealand Historic Places Trust. Clunie is familiar with the intellectual and physical requirements of maintaining heritage gardens on a variety of sites. For her, the role of heritage gardens is clearly defined: it is ‘… inherently educational, in the broadest sense of raising awareness about heritage and the way it can be experienced. They contain elements that anyone can aspire to replicate, even if it’s only a bed of flowers. This makes them one of the more accessible forms of heritage.’ Some experts see the process of heritage gardening as one of constant evolution that should face few restrictions imposed by planning. Clunie, however, is adamant that there is no room for random planting in a true heritage garden. ‘Heritage gardens require a robust conservation planning process, that has at its heart comprehensive research,’ she says."),
+            ("", "So what about specific heritage gardens in New Zealand? The garden at the Pompallier Mission is one of the oldest in the country. It was established in the early 20th century using plants that were typical of that era. As part of the garden’s restoration programme Clunie re-used the plants that were already on site, adding to them with plants her team had identified from photographs that still survive of the early house and garden. When particular varieties and plants from the original garden were no longer available, she made sensitive and educated decisions about what substitute would be appropriate, based on the plants known to be in common use in that period."),
+            ("", "Greg Rine is responsible for the ongoing maintenance and development of the garden originally established by Bernie Hollard, an enthusiastic plant collector. Rine has recently put up signs for the first time, written in an old-fashioned style, so that it seems as if Bernie Hollard himself is actually speaking as visitors go around his garden. That said, Rine recognises that they have done some things at the garden, such as constructing the playground, that seem to contradict heritage principles, but it was necessary to attract visitors."),
+            ("", "Paul Wynen is curator of the Eastwoodhill Arboretum, which contains the largest collection of Northern-Hemisphere trees south of the equator. The garden was started in 1910 by Douglas Cook, and includes many endangered species. As Cook watched what was unfolding in Europe, he saw his collection as a sanctuary for species that could otherwise be destroyed during two world wars. ‘We’re in the process of completing a 100-year plan for managing the arboretum,’ explains Wynen. One problem is that Cook wasn’t very organised, and many of the trees are too close together. To deal with this issue of overcrowding, Wynen has the task of trying to preserve the past collection while redesigning it in a more efficient way. Managing a plant collection of this nature is a sensitive matter because decisions will have consequences for hundreds of years to come. It may be that in future the arboretum’s most precious asset is not the living plants themselves. With worldwide threats to biodiversity, climate change and deforestation, it is the massive collection of seeds that can most easily be transported to affected parts of the globe."),
+            ("", "Susie Fitzgerald, volunteer heritage gardener, has a different reference point for the ongoing development of the heritage gardens around the house of Katherine Mansfield, a famous writer. Mansfield only lived in the house for the first five years of her life; there is some information available relating to the property from the late 1880s, but almost no details about the garden. As a result, the board of trustees decided that they would create a late-Victorian style of garden, and are doing that by incorporating a lot of the flowers and plants that Mansfield wrote about in her books. So the garden reflects its literary heritage in a horticultural way. One big challenge is finding appropriate flowers, because so many have been cross-bred over time. For instance, the colour of petunias and other species these days is often not appropriate for what was available then."),
+            ("", "In contrast, the relatively new South Seas Garden, showcasing ‘southern plants’, is all about expanding people’s horizons. It features a collection of plants from neighbouring islands, including tiny dots on the map such as the Chathams and Kermadecs, and underlines New Zealand’s wider geographical and horticultural heritage as a South Pacific nation."),
+        ]),
+        "groups": [
+            {"instr": "Questions 1–4<br>Do the following statements agree with the information given in Reading Passage 1?" + TFNG,
+             "type": "choice", "choices": ["TRUE", "FALSE", "NOT GIVEN"], "items": [
+                {"q": 1, "text": "Preserving heritage buildings is easier than preserving heritage gardens."},
+                {"q": 2, "text": "Heritage gardens in New Zealand contain fewer European plants than native plants."},
+                {"q": 3, "text": "Susan Clunie has written a book about the role of heritage gardens."},
+                {"q": 4, "text": "Clunie says that heritage gardens are easier for ordinary people to understand than some other types of heritage."}]},
+            {"instr": "Questions 5–13<br>Complete the notes below.<br>Choose <b>ONE WORD ONLY</b> from the passage for each answer.", "type": "html",
+             "html": ("<h4 class=\"center\">Heritage Gardens in New Zealand</h4>"
+                      "<p><b>Pompallier Mission – the restoration programme</b></p><ul><li>existing plants were re-used when possible</li>"
+                      "<li>gardeners used [[5]] to discover what other plants had been in the garden</li>"
+                      "<li>when original plant species could not be found, a [[6]] was used</li></ul>"
+                      "<p><b>Bernie Hollard’s Garden</b></p><ul><li>new [[7]] are intended to create a historical atmosphere</li>"
+                      "<li>some compromises were necessary, which included the addition of a [[8]]</li></ul>"
+                      "<p><b>Eastwoodhill Arboretum</b></p><ul><li>it was developed to protect species threatened by [[9]] in Europe</li>"
+                      "<li>the garden is being redesigned to solve the problem of [[10]]</li>"
+                      "<li>in future, the variety of [[11]] may be more valuable than the living trees</li></ul>"
+                      "<p><b>Katherine Mansfield’s Garden</b></p><ul><li>gardeners used Mansfield’s [[12]] to decide which species to plant</li></ul>"
+                      "<p><b>South Seas Garden</b></p><ul><li>species from [[13]] around New Zealand reflect the region</li></ul>")},
+        ],
+    }],
+    "answers": {"1": "TRUE", "2": "FALSE", "3": "NOT GIVEN", "4": "TRUE", "5": "photographs", "6": "substitute", "7": "signs",
+                "8": "playground", "9": "wars", "10": "overcrowding", "11": "seeds", "12": "books", "13": "islands"},
+    "explain": {
+        "1": {"quote": "Paragraph 1: “If the challenges of preserving heritage buildings seem enormous, the tasks faced by those trying to manage heritage gardens are even more demanding, because gardeners are dealing with living things.”",
+              "vi": "Nếu bảo tồn công trình di sản đã khó, thì quản lý vườn di sản còn khó hơn vì người làm vườn phải xử lý những thứ còn sống.",
+              "why": "Vườn khó hơn → bảo tồn công trình dễ hơn bảo tồn vườn → TRUE.", "kw": "easier ↔ even more demanding"},
+        "2": {"quote": "Paragraph 2: “The early European settlers … preferring to plant species they were already familiar with. Consequently, heritage gardens in New Zealand do not generally reflect the country’s native flora.”",
+              "vi": "Người định cư châu Âu thích trồng loài cây quen thuộc, nên vườn di sản ở New Zealand thường không phản ánh hệ thực vật bản địa.",
+              "why": "Vườn chủ yếu là cây châu Âu, ít cây bản địa — ngược với câu hỏi → FALSE.", "kw": "fewer European plants than native ↔ do not reflect native flora"},
+        "3": {"quote": "Paragraph 2: “For her, the role of heritage gardens is clearly defined …”",
+              "vi": "Bài có nêu quan điểm của Clunie về vai trò của vườn di sản nhưng không nói bà viết sách.",
+              "why": "Không có thông tin về việc Clunie viết sách → NOT GIVEN.", "kw": "written a book → không được đề cập"},
+        "4": {"quote": "Paragraph 2: “They contain elements that anyone can aspire to replicate … This makes them one of the more accessible forms of heritage.”",
+              "vi": "Vườn có những yếu tố mà ai cũng có thể làm theo, nên đây là một trong những loại di sản dễ tiếp cận hơn.",
+              "why": "more accessible = dễ hiểu, dễ tiếp cận với người bình thường (anyone) → TRUE.", "kw": "easier for ordinary people → anyone, more accessible forms of heritage"},
+        "5": {"quote": "Paragraph 3: “adding to them with plants her team had identified from photographs that still survive of the early house and garden.”",
+              "vi": "Bổ sung những cây mà nhóm của bà xác định được từ các bức ảnh cũ còn lại của ngôi nhà và khu vườn.",
+              "why": "Nhóm dùng ảnh để tìm ra những cây từng có trong vườn → photographs.", "kw": "discover → identified from photographs"},
+        "6": {"quote": "Paragraph 3: “When particular varieties … were no longer available, she made sensitive and educated decisions about what substitute would be appropriate”",
+              "vi": "Khi không còn tìm được giống cây gốc, bà chọn cây thay thế phù hợp.",
+              "why": "could not be found = no longer available → dùng cây thay thế → substitute.", "kw": "could not be found → no longer available"},
+        "7": {"quote": "Paragraph 4: “Rine has recently put up signs for the first time, written in an old-fashioned style, so that it seems as if Bernie Hollard himself is actually speaking”",
+              "vi": "Rine vừa dựng biển chỉ dẫn viết theo lối xưa, như thể chính Bernie Hollard đang nói chuyện với khách.",
+              "why": "Biển mới tạo cảm giác lịch sử → signs.", "kw": "historical atmosphere → old-fashioned style"},
+        "8": {"quote": "Paragraph 4: “they have done some things at the garden, such as constructing the playground, that seem to contradict heritage principles, but it was necessary to attract visitors.”",
+              "vi": "Họ đã làm một số việc trái với nguyên tắc di sản, như xây sân chơi, nhưng cần thiết để thu hút khách.",
+              "why": "Thỏa hiệp = xây thêm sân chơi → playground.", "kw": "compromises → contradict heritage principles, but … necessary"},
+        "9": {"quote": "Paragraph 5: “he saw his collection as a sanctuary for species that could otherwise be destroyed during two world wars.”",
+              "vi": "Ông xem bộ sưu tập là nơi trú ẩn cho các loài có thể bị hủy diệt trong hai cuộc thế chiến.",
+              "why": "threatened by … in Europe → (world) wars. Chỉ được một từ: wars.", "kw": "threatened → could otherwise be destroyed"},
+        "10": {"quote": "Paragraph 5: “many of the trees are too close together. To deal with this issue of overcrowding, Wynen has the task of … redesigning it in a more efficient way.”",
+               "vi": "Nhiều cây trồng quá sát nhau; để giải quyết tình trạng quá dày này, Wynen thiết kế lại vườn.",
+               "why": "redesigned to solve the problem → issue of overcrowding.", "kw": "problem → issue; redesigned → redesigning"},
+        "11": {"quote": "Paragraph 5: “It may be that in future the arboretum’s most precious asset is not the living plants themselves … it is the massive collection of seeds”",
+               "vi": "Trong tương lai, tài sản quý nhất của vườn có thể không phải là cây sống mà là bộ sưu tập hạt giống khổng lồ.",
+               "why": "more valuable than the living trees → most precious asset … seeds.", "kw": "more valuable → most precious asset"},
+        "12": {"quote": "Paragraph 6: “incorporating a lot of the flowers and plants that Mansfield wrote about in her books.”",
+               "vi": "Trồng nhiều loài hoa và cây mà Mansfield đã viết trong các cuốn sách của bà.",
+               "why": "Dùng sách của Mansfield để chọn loài cây → books.", "kw": "decide which species to plant → incorporating flowers and plants … wrote about"},
+        "13": {"quote": "Last paragraph: “It features a collection of plants from neighbouring islands … New Zealand’s wider geographical and horticultural heritage as a South Pacific nation.”",
+               "vi": "Vườn có bộ sưu tập cây từ các đảo lân cận, cho thấy di sản rộng hơn của New Zealand như một quốc gia Nam Thái Bình Dương.",
+               "why": "species from … around New Zealand → neighbouring islands.", "kw": "around New Zealand → neighbouring; reflect the region → South Pacific nation"},
+    },
+}
+
+book = {"id": 103, "title": "Focus", "tests": [
+    {"n": 1, "name": "5/12", "reading": ocean},
+    {"n": 2, "name": "8/12", "reading": fashion},
+    {"n": 3, "reading": museums},
+    {"n": 4, "reading": gardens},
+]}
+js = ("/* Focus: single Reading passages supplied as screenshots (Recent Tests > Focus).\n"
+      "   Generated by tools/build_recent_extra.py; a test's \"name\" replaces \"Test n\" on the site. */\n"
+      f"IELTS.addBook({json.dumps(book, ensure_ascii=False, indent=1)});\n")
+open(os.path.join(ROOT, "data", "recent-extra.js"), "w", encoding="utf-8", newline="\n").write(js)
 print("ok", len(js))

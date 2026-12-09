@@ -4,14 +4,14 @@ const IELTS = (() => {
   const BOOK_GROUPS = [
     { key: "cam", label: "📚 Cambridge", ids: [13, 14, 15, 16, 17, 18, 19, 20, 21] },
     { key: "vol", label: "🗂️ VOL", ids: [201, 202, 203, 204, 205, 206, 207, 208, 209] },
-    { key: "recent", label: "📝 Recent Tests", ids: [101, 102] }
+    { key: "recent", label: "📝 Recent Tests", ids: [101, 102, 103] }
   ];
   const ALL_BOOKS = BOOK_GROUPS.flatMap(g => g.ids);
   // a test can carry a display name (e.g. "8/12") instead of its number
   const testName = (t) => t.name || `Test ${t.n}`;
   const testShort = (t) => t.name || `T${t.n}`;
-  const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id > 100 ? "Recent Tests" : `Cam ${id}`;
-  const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
+  const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id === 103 ? "🎯 Focus" : id > 100 ? "Recent Tests" : `Cam ${id}`;
+  const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id === 103 ? "Focus" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
   const SKILL_NAMES = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
 
   // ---------- storage (never required to work) ----------
@@ -20,6 +20,46 @@ const IELTS = (() => {
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
     del(k) { try { localStorage.removeItem(k); } catch {} }
   };
+  // Tests moved to another book keep their saved progress: answers, scores, history, missions,
+  // error log and "continue" link are re-keyed once. (Recent Reading 16-18 became Focus 1-3.)
+  const MOVED_TESTS = [[101, 16, 103, 1], [101, 17, 103, 2], [101, 18, 103, 3]];
+  (function migrateMovedTests() {
+    const flag = "ielts:migrated:focus";
+    if (store.get(flag, false)) return;
+    try {
+      for (const [ob, ot, nb, nt] of MOVED_TESTS) {
+        const from = `${ob}:${ot}:`, to = `${nb}:${nt}:`;
+        for (const k of Object.keys(localStorage)) {
+          if (!k.startsWith(`ielts:${from}`)) continue;
+          localStorage.setItem(`ielts:${to}` + k.slice(`ielts:${from}`.length), localStorage.getItem(k));
+          localStorage.removeItem(k);
+        }
+        const hist = store.get("ielts:history", null);
+        if (hist) {
+          for (const e of hist) if (e.bookId === ob && e.test === ot) Object.assign(e, { bookId: nb, test: nt, bookTitle: "Focus", id: e.id.replace(from, to) });
+          store.set("ielts:history", hist);
+        }
+        const daily = store.get("ielts:daily", null);
+        if (daily) {
+          for (const d of Object.values(daily)) for (const list of [d.lParts, d.rPassages]) (list || []).forEach((x, i) => { if (x.startsWith(from)) list[i] = to + x.slice(from.length); });
+          store.set("ielts:daily", daily);
+        }
+        const log = store.get("ielts:errlog", null);
+        if (log) {
+          for (const [id, e] of Object.entries(log)) {
+            if (!id.startsWith(`${ob}-${ot}-`)) continue;
+            const nid = `${nb}-${nt}-` + id.slice(`${ob}-${ot}-`.length);
+            log[nid] = { ...e, id: nid, book: nb, test: nt };
+            delete log[id];
+          }
+          store.set("ielts:errlog", log);
+        }
+        const last = store.get("ielts:last", null);
+        if (last?.hash?.startsWith(`#/${ob}/${ot}/`)) store.set("ielts:last", { ...last, hash: `#/${nb}/${nt}/` + last.hash.slice(`#/${ob}/${ot}/`.length) });
+      }
+    } catch {}
+    store.set(flag, true);
+  })();
   const prefs = Object.assign({ theme: "default", font: "Lexend", size: 19 }, store.get("ielts:prefs", {}));
   function applyPrefs() {
     document.documentElement.dataset.theme = prefs.theme;

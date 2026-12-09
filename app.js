@@ -1026,7 +1026,8 @@ const IELTS = (() => {
       }
       const grid = h(`<div class="tiles"></div>`);
       b.tests.forEach((t, ti) => {
-        const sub = b.id > 100 && t.reading ? `<div class="tile-sub">${t.reading.passages.map(p => esc(p.title)).join(" · ")}</div>` : "";
+        const subText = b.id > 100 && t.reading ? t.reading.passages.map(p => p.title).join(" · ") : t.linked ? `${bookFull(t.linked.book)} · Test ${t.linked.test} · Part ${t.linked.part}` : "";
+        const sub = subText && subText !== t.name ? `<div class="tile-sub">${esc(subText)}</div>` : "";
         const tile = h(`<div class="tile v${ti % 4}"><div class="tile-top"><span class="tile-no">${t.name ? "★" : t.n}</span><div><div class="tile-title">${esc(testName(t))}</div>${sub}</div></div><div class="tile-skills"></div></div>`);
         const box = tile.querySelector(".tile-skills");
         for (const s of Object.keys(SKILL_NAMES)) {
@@ -1873,7 +1874,8 @@ const IELTS = (() => {
       status.textContent = sec.audio ? (shared ? "Audio toàn bộ đề" : `Audio Part ${num(index)}`) : `Part ${num(index)} chưa có audio`;
       if (!sec.audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); return; }
       const src = new URL(encodeURI((book.audioDir || "") + sec.audio), document.baseURI).href;
-      const start = listeningMode === "exam" && fullListening ? 0 : (sec.audioStart || 0);
+      // a linked Focus part plays from its own offset even when it is the whole "test"
+      const start = listeningMode === "exam" && fullListening && !test.linked ? 0 : (sec.audioStart || 0);
       if (audio.src !== src) {
         pendingAudioStart = start;
         audio.src = src;
@@ -2787,6 +2789,26 @@ const IELTS = (() => {
     renderQuiz(app, book, test, skill, mode, mode2, mode3);
   }
 
+  const linkedParts = [];
+  function resolveLinkedParts() {
+    for (const [bookId, items] of linkedParts) {
+      const b = books.find(x => x.id === bookId);
+      if (!b) continue;
+      for (const it of items) {
+        const srcBook = books.find(x => x.id === it.book);
+        const src = srcBook?.tests.find(t => t.n === it.test);
+        const part = src?.listening?.parts?.[it.part - 1];
+        if (!part || b.tests.some(t => t.n === it.n)) continue;
+        const answers = Object.fromEntries(sectionQs(part).map(q => [q, src.listening.answers[q]]));
+        b.tests.push({
+          n: it.n, name: it.name || part.title, linked: { book: it.book, test: it.test, part: it.part },
+          listening: { parts: [{ ...part, audio: part.audio ? (srcBook.audioDir || "") + part.audio : part.audio }], answers }
+        });
+      }
+      b.tests.sort((x, y) => x.n - y.n);
+    }
+  }
+
   return {
     addBook(b) { books.push(b); },
     setAudioStarts(starts) {
@@ -2810,6 +2832,9 @@ const IELTS = (() => {
       if (name) t.name = name;
     },
     setQuestionTypeOverrides(overrides) { Object.assign(QUESTION_TYPE_OVERRIDES, overrides); },
-    start() { applyPrefs(); window.addEventListener("hashchange", route); route(); }
+    // Focus can reuse Listening parts from other books; they are built once every data file has loaded,
+    // so transcripts, audio offsets and later fixes to the original part all carry over.
+    addLinkedParts(bookId, items) { linkedParts.push([bookId, items]); },
+    start() { resolveLinkedParts(); applyPrefs(); window.addEventListener("hashchange", route); route(); }
   };
 })();

@@ -100,7 +100,7 @@ def check_test(book, test, skill, root=ROOT):
     if dup:
         errs.append(f"questions appear twice: {dup}")
     # a single-passage Recent test (e.g. "8/12") covers only its own question range
-    single = skill == 'reading' and len(test['reading']['passages']) == 1
+    single = len(test[skill]['passages' if skill == 'reading' else 'parts']) == 1
     expect = list(range(min(seen), max(seen) + 1)) if single and seen else list(range(1, 41))
     missing = [q for q in expect if q not in seen]
     if missing:

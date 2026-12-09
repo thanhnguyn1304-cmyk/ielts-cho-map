@@ -420,6 +420,7 @@ IELTS.addBook({
   },
   {
    "n": 3,
+   "name": "Rebranding Art Museums",
    "reading": {
     "passages": [
      {
@@ -669,6 +670,7 @@ IELTS.addBook({
   },
   {
    "n": 4,
+   "name": "Preserving the Gardens of the Past",
    "reading": {
     "passages": [
      {
@@ -809,3 +811,96 @@ IELTS.addBook({
   }
  ]
 });
+// Listening parts already on the site, linked into Focus (resolved when the app starts)
+IELTS.addLinkedParts(103, [
+ {
+  "n": 5,
+  "book": 207,
+  "test": 5,
+  "part": 1
+ },
+ {
+  "n": 6,
+  "book": 209,
+  "test": 9,
+  "part": 1
+ },
+ {
+  "n": 7,
+  "book": 209,
+  "test": 5,
+  "part": 1
+ },
+ {
+  "n": 8,
+  "book": 208,
+  "test": 4,
+  "part": 1
+ },
+ {
+  "n": 9,
+  "book": 207,
+  "test": 10,
+  "part": 1
+ },
+ {
+  "n": 10,
+  "book": 206,
+  "test": 3,
+  "part": 1
+ },
+ {
+  "n": 11,
+  "book": 209,
+  "test": 9,
+  "part": 2
+ },
+ {
+  "n": 12,
+  "book": 209,
+  "test": 6,
+  "part": 2
+ },
+ {
+  "n": 13,
+  "book": 209,
+  "test": 5,
+  "part": 2
+ },
+ {
+  "n": 14,
+  "book": 209,
+  "test": 2,
+  "part": 2
+ },
+ {
+  "n": 15,
+  "book": 202,
+  "test": 10,
+  "part": 3
+ },
+ {
+  "n": 16,
+  "book": 207,
+  "test": 4,
+  "part": 3
+ },
+ {
+  "n": 17,
+  "book": 205,
+  "test": 5,
+  "part": 4
+ },
+ {
+  "n": 18,
+  "book": 209,
+  "test": 9,
+  "part": 4
+ },
+ {
+  "n": 19,
+  "book": 209,
+  "test": 8,
+  "part": 4
+ }
+]);

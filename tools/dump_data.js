@@ -28,6 +28,19 @@ const IELTS = {
     t.reading = reading;
     if (name) t.name = name;
   },
+  addLinkedParts: (id, items) => linked.push([id, items]),
 };
+const linked = [];
 for (const f of files) new Function("IELTS", fs.readFileSync(path.join(root, f), "utf8"))(IELTS);
+// same as app.js resolveLinkedParts: a Focus test made of one Listening part from another book
+for (const [id, items] of linked) {
+  const b = books.find(x => x.id === id);
+  for (const it of items) {
+    const srcBook = books.find(x => x.id === it.book), src = srcBook?.tests.find(t => t.n === it.test);
+    const part = src?.listening?.parts?.[it.part - 1];
+    if (!b || !part) { console.error(`linked part not found: ${JSON.stringify(it)}`); continue; }
+    b.tests.push({ n: it.n, name: it.name || part.title, linked: it,
+      listening: { parts: [{ ...part, audio: part.audio ? (srcBook.audioDir || "") + part.audio : part.audio }], answers: src.listening.answers } });
+  }
+}
 process.stdout.write(JSON.stringify(books));

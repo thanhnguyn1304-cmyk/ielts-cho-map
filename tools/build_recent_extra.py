@@ -6,6 +6,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import duck_reading_more as duck_more
+import duck_reading_docs as duck_docs
 
 
 def page(title, sub, paras):
@@ -624,7 +625,7 @@ js = ("/* Focus: single Reading passages supplied as screenshots (Recent Tests >
       f"IELTS.addBook({json.dumps(duck_book, ensure_ascii=False)});\n"
       f"IELTS.addLinkedParts(104, {json.dumps(duck, ensure_ascii=False, indent=1)});\n"
       "// Duck Circle Reading: passages from the Duck Circle reading list\n"
-      f"IELTS.addBook({json.dumps({'id': 105, 'title': 'Duck Circle Reading', 'tests': [{'n': len(DUCK_READING) + 1, 'name': 'Facial expression', 'reading': facial}] + [{'n': n, 'name': nm, 'reading': r} for n, nm, r in duck_more.NATIVE]}, ensure_ascii=False, indent=1)});\n"
-      f"IELTS.addLinkedParts(105, {json.dumps(duck_reading, ensure_ascii=False, indent=1)});\n")
+      f"IELTS.addBook({json.dumps({'id': 105, 'title': 'Duck Circle Reading', 'tests': [{'n': len(DUCK_READING) + 1, 'name': 'Facial expression', 'reading': facial}] + [{'n': n, 'name': nm, 'reading': r} for n, nm, r in duck_more.NATIVE + duck_docs.NATIVE]}, ensure_ascii=False, indent=1)});\n"
+      f"IELTS.addLinkedParts(105, {json.dumps(duck_reading + duck_docs.LINKED, ensure_ascii=False, indent=1)});\n")
 open(os.path.join(ROOT, "data", "recent-extra.js"), "w", encoding="utf-8", newline="\n").write(js)
 print("ok", len(js))

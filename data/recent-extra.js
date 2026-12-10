@@ -1704,6 +1704,814 @@ IELTS.addBook({
      }
     }
    }
+  },
+  {
+   "n": 24,
+   "name": "Portrait of Bianca Sforza",
+   "reading": {
+    "passages": [
+     {
+      "title": "Portrait of Bianca Sforza",
+      "text": "<h3>Portrait of Bianca Sforza</h3>\n<p class=\"sub\"><i>Leonardo da Vinci’s Lost Masterpiece</i></p>\n<p>In 2010, a discovery shook the art world. A portrait of a young woman, purchased at a small auction in Switzerland for a modest sum, was identified by some experts as a previously unknown work by Leonardo da Vinci. The painting, known as La Bella Principessa, depicts Bianca Sforza, the illegitimate daughter of Ludovico Sforza, Duke of Milan. If authentic, it would not only expand da Vinci’s already extraordinary oeuvre, but also change our understanding of his work during the late 15th century.</p>\n<p>The portrait’s journey into the limelight began when Canadian art collector Peter Silverman acquired it. At first glance, the delicate image seemed like a typical Renaissance portrait. However, certain details—the subtle shading of the sitter’s face, the exquisite treatment of her hair, and the ethereal quality of the gaze—suggested a hand far more skilled than the German artist to whom it had previously been attributed. Suspecting something greater, Silverman enlisted the help of leading da Vinci expert Martin Kemp.</p>\n<p>Kemp, emeritus professor of art history at Oxford University, had spent decades studying Leonardo’s techniques. Upon examining the portrait, he was struck by several features. The sitter’s hairstyle and costume matched Milanese fashion of the 1490s, and the fine lines of the drawing displayed Leonardo’s characteristic sfumato technique—the subtle blending of tones without abrupt edges. Moreover, the use of vellum—a material made from calfskin—was consistent with Leonardo’s known experiments during his Milanese period.</p>\n<p>To bolster the claim of authenticity, scientific tests were conducted. Multispectral imaging revealed a series of faint fingerprint marks on the surface of the portrait. These prints, made in the paint layer before it dried, were compared with known fingerprints from Leonardo’s notebooks. Astonishingly, there appeared to be a partial match, suggesting that Leonardo himself might have handled the work. Further analysis of the pigments confirmed that they were consistent with materials available in the late 15th century.</p>\n<p>Nevertheless, the attribution remains controversial. Critics argue that the portrait lacks the dynamism and innovation typical of Leonardo’s other works. Carmen Bambach, curator at the Metropolitan Museum of Art, is among those who remain unconvinced. She suggests that, while the portrait is of high quality, it could have been created by one of Leonardo’s pupils or a talented contemporary imitator. Such doubts are not uncommon in the world of Old Master attributions, where connoisseurship and scientific evidence often clash.</p>\n<p>Adding to the intrigue is the identity of the sitter. Historical records indicate that Bianca Sforza was married at a young age to Galeazzo Sanseverino, a prominent Milanese courtier. Tragically, she died shortly thereafter at the age of 14, possibly from childbirth complications. The portrait’s subtle melancholy, combined with the youthful features of the sitter, supports the theory that it may have been commissioned to commemorate her short life.</p>\n<p>The debate surrounding La Bella Principessa reflects broader challenges in art authentication. As technology advances, tools such as carbon dating, digital microscopy, and chemical analysis provide new insights. Yet they rarely offer conclusive answers. In the case of this portrait, scientific findings, historical context, and stylistic analysis each tell part of the story, but none can definitively declare Leonardo’s authorship.</p>\n<p>For now, La Bella Principessa remains both a tantalising possibility and a symbol of art history’s enduring mysteries. Whether or not it is confirmed as a work by Leonardo, the portrait has captured the imagination of scholars and the public alike. As Martin Kemp once remarked, ‘Even if we can never be 100 percent certain, the dialogue between art and science has brought us closer than ever before to understanding this beautiful, enigmatic figure.’</p>",
+      "groups": [
+       {
+        "instr": "Questions 1–5<br>Do the following statements agree with the claims of the writer in Reading Passage 1?<br><b>YES</b> if the statement agrees with the claims of the writer<br><b>NO</b> if the statement contradicts the claims of the writer<br><b>NOT GIVEN</b> if it is impossible to say what the writer thinks about this",
+        "type": "choice",
+        "choices": [
+         "YES",
+         "NO",
+         "NOT GIVEN"
+        ],
+        "items": [
+         {
+          "q": 1,
+          "text": "The portrait La Bella Principessa was initially believed to be the work of a German artist."
+         },
+         {
+          "q": 2,
+          "text": "Martin Kemp was the first person to suggest that the portrait might be by Leonardo da Vinci."
+         },
+         {
+          "q": 3,
+          "text": "Leonardo da Vinci frequently used vellum for his paintings during his time in Milan."
+         },
+         {
+          "q": 4,
+          "text": "The fingerprint marks found on the portrait perfectly matched those in Leonardo’s notebooks."
+         },
+         {
+          "q": 5,
+          "text": "Historical records confirm that Bianca Sforza died due to an illness."
+         }
+        ]
+       },
+       {
+        "instr": "Questions 6–9<br>Choose the correct letter, <b>A</b>, <b>B</b>, <b>C</b> or <b>D</b>.",
+        "type": "mcq",
+        "items": [
+         {
+          "q": 6,
+          "text": "What first made Peter Silverman suspect that the portrait might be a Leonardo da Vinci?",
+          "options": [
+           "The high price paid at the auction",
+           "The exceptional quality of shading and details",
+           "A signature found on the back of the painting",
+           "The subject’s resemblance to other da Vinci works"
+          ]
+         },
+         {
+          "q": 7,
+          "text": "According to Martin Kemp, what technique in the portrait is characteristic of Leonardo?",
+          "options": [
+           "The use of bright, contrasting colours",
+           "The sfumato blending of tones",
+           "The precise outlines of facial features",
+           "The heavy application of paint"
+          ]
+         },
+         {
+          "q": 8,
+          "text": "Why do some experts doubt that the portrait is by Leonardo?",
+          "options": [
+           "It was painted on paper instead of wood.",
+           "It lacks the innovation seen in his other works.",
+           "The pigments used were not available in the 15th century.",
+           "The subject was not a member of the Sforza family."
+          ]
+         },
+         {
+          "q": 9,
+          "text": "What does the passage suggest about the portrait’s connection to Bianca Sforza?",
+          "options": [
+           "It was definitely painted after her death.",
+           "It may have been a memorial piece.",
+           "It was commissioned by her husband.",
+           "It was hidden for centuries before being discovered."
+          ]
+         }
+        ]
+       },
+       {
+        "instr": "Questions 10–13<br>Complete the sentences below.<br>Write <b>NO MORE THAN TWO WORDS</b> from the passage for each answer.",
+        "type": "html",
+        "html": "<p>10. The portrait was purchased at an auction in [[10]] before being identified as a possible da Vinci.</p><p>11. Scientific tests revealed fingerprint marks made in the [[11]] before it dried.</p><p>12. Critics argue that the portrait could have been painted by one of Leonardo’s [[12]] or an imitator.</p><p>13. The debate over the portrait highlights the challenges of [[13]] in art history.</p>"
+       }
+      ]
+     }
+    ],
+    "answers": {
+     "1": "YES",
+     "2": "NO",
+     "3": "NOT GIVEN",
+     "4": "NO",
+     "5": "NO",
+     "6": "B",
+     "7": "B",
+     "8": "B",
+     "9": "B",
+     "10": "Switzerland",
+     "11": "paint layer",
+     "12": "pupils",
+     "13": "(art) authentication"
+    },
+    "explain": {
+     "1": {
+      "quote": "“a hand far more skilled than the German artist to whom it had previously been attributed”",
+      "why": "Trước đây bức tranh được cho là của một hoạ sĩ người Đức → YES."
+     },
+     "2": {
+      "quote": "“Suspecting something greater, Silverman enlisted the help of leading da Vinci expert Martin Kemp.”",
+      "why": "Silverman nghi ngờ trước rồi mới nhờ Kemp, nên Kemp không phải người đầu tiên → NO."
+     },
+     "3": {
+      "quote": "“the use of vellum … was consistent with Leonardo’s known experiments during his Milanese period”",
+      "why": "Bài chỉ nói ‘thử nghiệm’ với vellum, không nói ông dùng thường xuyên → NOT GIVEN."
+     },
+     "4": {
+      "quote": "“there appeared to be a partial match”",
+      "why": "Chỉ trùng khớp một phần, không phải hoàn toàn → NO."
+     },
+     "5": {
+      "quote": "“she died shortly thereafter at the age of 14, possibly from childbirth complications”",
+      "why": "Có thể do biến chứng sinh nở (không chắc chắn, không phải bệnh) → NO."
+     },
+     "6": {
+      "quote": "“the subtle shading of the sitter’s face, the exquisite treatment of her hair …”",
+      "why": "Chi tiết và cách đánh bóng tinh tế → B."
+     },
+     "7": {
+      "quote": "“displayed Leonardo’s characteristic sfumato technique—the subtle blending of tones”",
+      "why": "→ B."
+     },
+     "8": {
+      "quote": "“Critics argue that the portrait lacks the dynamism and innovation typical of Leonardo’s other works.”",
+      "why": "→ B. C sai: chất màu phù hợp với cuối thế kỷ 15."
+     },
+     "9": {
+      "quote": "“it may have been commissioned to commemorate her short life”",
+      "why": "commemorate = tưởng niệm → memorial piece → B."
+     },
+     "10": {
+      "quote": "“purchased at a small auction in Switzerland”",
+      "why": "→ Switzerland."
+     },
+     "11": {
+      "quote": "“These prints, made in the paint layer before it dried”",
+      "why": "→ paint layer."
+     },
+     "12": {
+      "quote": "“it could have been created by one of Leonardo’s pupils or a talented contemporary imitator”",
+      "why": "→ pupils."
+     },
+     "13": {
+      "quote": "“The debate surrounding La Bella Principessa reflects broader challenges in art authentication.”",
+      "why": "→ art authentication."
+     }
+    }
+   }
+  },
+  {
+   "n": 25,
+   "name": "The Rise of Coffee Houses",
+   "reading": {
+    "passages": [
+     {
+      "title": "The Rise of Coffee Houses",
+      "text": "<h3>The Rise of Coffee Houses</h3>\n<p>Today, the coffee shop is a familiar feature of towns and cities everywhere, a place to meet friends, work, or simply pause during a busy day. But the coffee house is far from a modern invention. Centuries ago, coffee houses played a remarkable role in social and intellectual life, serving as centres of conversation, business and the exchange of ideas.</p>\n<p>Coffee itself came to many parts of the world from elsewhere, and as the drink spread, places devoted to serving it began to appear. These establishments quickly became more than places simply to drink coffee. They became social spaces where people from different backgrounds could gather, sit together, and talk — something that was not always easy to do elsewhere.</p>\n<p>Part of the appeal of the coffee house lay in the drink it served. Unlike alcoholic drinks, which dull the mind, coffee was thought to sharpen it, keeping people alert and encouraging lively conversation. A place where people gathered to drink coffee was therefore a place of talk and thought, rather than of drunkenness, and this gave coffee houses a particular character. They gained a reputation as places where serious matters could be discussed and where ideas could be shared and debated.</p>\n<p>Coffee houses became important centres of intellectual life. People went to them not only to drink but to read, to discuss the news, and to exchange opinions on all manner of subjects. In an age when information was harder to come by, the coffee house was a place where one could learn what was happening in the world, hear a range of views, and take part in debate. For many, they served as a kind of informal school, where knowledge and ideas circulated freely.</p>\n<p>They were also important for business and commerce. Merchants and traders met in coffee houses to discuss deals, share information about prices and markets, and conduct their affairs. Some coffee houses became so closely associated with particular kinds of business that they effectively served as early meeting places for merchants and financiers, and in certain cases important commercial institutions grew out of the gatherings that took place in them.</p>\n<p>The atmosphere of the coffee house encouraged a certain equality. Within its walls, people of different ranks could, to some extent, mix and converse more freely than was usual in the wider society of the time. Anyone who could pay for a cup of coffee could enter, sit down, and join the conversation. This relatively open atmosphere was part of what made coffee houses such lively and productive places.</p>\n<p>Of course, not everyone approved. Some in authority viewed coffee houses with suspicion, precisely because they were places where people gathered to talk, share news, and discuss ideas, including ideas that those in power might prefer not to be discussed. At various times, attempts were made to control or restrict them, though coffee houses generally proved too popular and too useful to suppress.</p>\n<p>The coffee house, then, was far more than a place to enjoy a drink. It was a centre of conversation, learning and commerce, a space where ideas and information flowed freely, and where people of different backgrounds could meet and talk. In this respect, the coffee houses of the past were the ancestors not only of today’s cafés but of many of the ways in which people still come together to share ideas.</p>",
+      "groups": [
+       {
+        "instr": "Questions 1–5<br>Complete each sentence with the correct ending, <b>A–H</b>, below.",
+        "type": "match",
+        "box": [
+         [
+          "A",
+          "discuss deals and share information about markets"
+         ],
+         [
+          "B",
+          "they became social spaces where people could gather and talk"
+         ],
+         [
+          "C",
+          "a kind of informal school where ideas circulated"
+         ],
+         [
+          "D",
+          "alcoholic drinks, which dull the mind"
+         ],
+         [
+          "E",
+          "they were too expensive for ordinary people"
+         ],
+         [
+          "F",
+          "they were places where people gathered to share news and ideas"
+         ],
+         [
+          "G",
+          "they served only one kind of customer"
+         ],
+         [
+          "H",
+          "coffee was difficult to obtain"
+         ]
+        ],
+        "items": [
+         {
+          "q": 1,
+          "text": "Coffee houses became more than places to drink because"
+         },
+         {
+          "q": 2,
+          "text": "Coffee was thought to sharpen the mind, unlike"
+         },
+         {
+          "q": 3,
+          "text": "In an age when information was scarce, coffee houses served as"
+         },
+         {
+          "q": 4,
+          "text": "Merchants met in coffee houses to"
+         },
+         {
+          "q": 5,
+          "text": "Some in authority were suspicious of coffee houses because"
+         }
+        ]
+       },
+       {
+        "instr": "Questions 6–11<br>Do the following statements agree with the information given in Reading Passage 1?<br><b>TRUE</b> if the statement agrees with the information<br><b>FALSE</b> if the statement contradicts the information<br><b>NOT GIVEN</b> if there is no information on this",
+        "type": "choice",
+        "choices": [
+         "TRUE",
+         "FALSE",
+         "NOT GIVEN"
+        ],
+        "items": [
+         {
+          "q": 6,
+          "text": "Coffee houses were places where people from different backgrounds could gather."
+         },
+         {
+          "q": 7,
+          "text": "Coffee was believed to make people alert and encourage conversation."
+         },
+         {
+          "q": 8,
+          "text": "Coffee houses charged very high prices to keep out ordinary people."
+         },
+         {
+          "q": 9,
+          "text": "Some important commercial institutions grew out of coffee-house gatherings."
+         },
+         {
+          "q": 10,
+          "text": "Attempts to control coffee houses always succeeded."
+         },
+         {
+          "q": 11,
+          "text": "Coffee houses were banned across Europe before the 19th century."
+         }
+        ]
+       },
+       {
+        "instr": "Questions 12–13<br>Complete the notes below.<br>Choose <b>ONE WORD ONLY</b> from the passage for each answer.",
+        "type": "html",
+        "html": "<h4>The Role and Atmosphere of Early Coffee Houses</h4><ul><li>Provided an open environment that promoted a degree of [[12]] among customers of varying social ranks.</li><li>Functioned as the [[13]] of modern cafés and contemporary spaces for exchanging ideas.</li></ul>"
+       }
+      ]
+     }
+    ],
+    "answers": {
+     "1": "B",
+     "2": "D",
+     "3": "C",
+     "4": "A",
+     "5": "F",
+     "6": "TRUE",
+     "7": "TRUE",
+     "8": "FALSE",
+     "9": "TRUE",
+     "10": "FALSE",
+     "11": "NOT GIVEN",
+     "12": "equality",
+     "13": "ancestors"
+    },
+    "explain": {
+     "1": {
+      "quote": "“They became social spaces where people from different backgrounds could gather, sit together, and talk”",
+      "why": "→ B."
+     },
+     "2": {
+      "quote": "“Unlike alcoholic drinks, which dull the mind, coffee was thought to sharpen it”",
+      "why": "→ D."
+     },
+     "3": {
+      "quote": "“In an age when information was harder to come by … they served as a kind of informal school”",
+      "why": "→ C."
+     },
+     "4": {
+      "quote": "“Merchants and traders met in coffee houses to discuss deals, share information about prices and markets”",
+      "why": "→ A."
+     },
+     "5": {
+      "quote": "“Some in authority viewed coffee houses with suspicion, precisely because they were places where people gathered to talk, share news, and discuss ideas”",
+      "why": "→ F."
+     },
+     "6": {
+      "quote": "“social spaces where people from different backgrounds could gather”",
+      "why": "→ TRUE."
+     },
+     "7": {
+      "quote": "“coffee was thought to sharpen it, keeping people alert and encouraging lively conversation”",
+      "why": "→ TRUE."
+     },
+     "8": {
+      "quote": "“Anyone who could pay for a cup of coffee could enter”",
+      "why": "Quán mở cửa cho bất kỳ ai trả tiền một tách cà phê, không nhằm ngăn người bình dân → FALSE."
+     },
+     "9": {
+      "quote": "“important commercial institutions grew out of the gatherings that took place in them”",
+      "why": "→ TRUE."
+     },
+     "10": {
+      "quote": "“attempts were made to control or restrict them, though coffee houses generally proved too popular and too useful to suppress”",
+      "why": "Các nỗ lực kiểm soát thường thất bại → FALSE."
+     },
+     "11": {
+      "quote": "—",
+      "why": "Bài không nhắc đến việc cấm quán cà phê khắp châu Âu → NOT GIVEN."
+     },
+     "12": {
+      "quote": "“The atmosphere of the coffee house encouraged a certain equality.”",
+      "why": "→ equality."
+     },
+     "13": {
+      "quote": "“the coffee houses of the past were the ancestors not only of today’s cafés”",
+      "why": "→ ancestors."
+     }
+    }
+   }
+  },
+  {
+   "n": 27,
+   "name": "Tasmanian tiger",
+   "reading": {
+    "passages": [
+     {
+      "title": "Tasmanian Tiger",
+      "text": "<h3>Tasmanian Tiger</h3>\n<p><b>A</b> Although it was called tiger, it looked like a dog with black stripes on its back and it was the largest known carnivorous marsupial of modern times. Yet, despite its fame for being one of the most fabled animals in the world, it is one of the least understood of Tasmania’s native animals. The scientific name for the Tasmanian tiger is Thylacine and it is believed that they have become extinct in the 20th century.</p>\n<p><b>B</b> Fossils of thylacines dating from almost 12 million years ago have been dug up at various places in Victoria, South Australia and Western Australia. They were widespread in Australia 7,000 years ago, but have probably been extinct on the continent for 2,000 years. This is believed to be because of the introduction of dingoes around 8,000 years ago. Because of disease, thylacine numbers may have been declining in Tasmania at the time of European settlement 200 years ago, but the decline was certainly accelerated by the new arrivals. The last known Tasmanian tiger died in Hobart Zoo in 1936 and the animal is officially classified as extinct. Technically, this means that it has not been officially sighted in the wild or captivity for 50 years. However, there are still unsubstantiated sightings.</p>\n<p><b>C</b> Hans Naarding, whose study of animals had taken him around the world, was conducting a survey of a species of endangered migratory bird. The sight he saw that night is now regarded as the most credible sighting recorded of a thylacine that many believe has been extinct for more than 70 years.</p>\n<p><b>D</b> ‘I had to work at night,’ Naarding takes up the story. ‘I was in the habit of intermittently shining a spotlight around. The beam fell on an animal in front of the vehicle, less than 10m away. Instead of risking movement by grabbing for a camera, I decided to register very carefully what I was seeing. The animal was about the size of a small shepherd dog, a very healthy male in prime condition. What set it apart from a dog, though, was a slightly sloping hindquarter, with a fairly thick tail being a straight continuation of the backline of the animal. It had 12 distinct stripes on its back, continuing onto its butt. I knew perfectly well what I was seeing. As soon as I reached for the camera, it disappeared into the tea-tree undergrowth and scrub.’</p>\n<p><b>E</b> The director of Tasmania’s National Parks at the time, Peter Morrow, decided in his wisdom to keep Naarding’s sighting of the thylacine secret for two years. When the news finally broke, it was accompanied by pandemonium. ‘I was besieged by television crews, including four to five from Japan, and others from the United Kingdom, Germany, New Zealand and South America,’ said Naarding.</p>\n<p><b>F</b> Government and private search parties combed the region, but no further sightings were made. The tiger, as always, had escaped to its lair, a place many insist exists only in our imagination. But since then, the thylacine has staged something of a comeback, becoming part of Australian mythology.</p>\n<p><b>G</b> There have been more than 4,000 claimed sightings of the beast since it supposedly died out, and the average claims each year reported to authorities now number 150. Associate professor of zoology at the University of Tasmania, Randolph Rose, has said he dreams of seeing a thylacine. But Rose, who in his 35 years in Tasmanian academia has fielded countless reports of thylacine sightings, is now convinced that his dream will go unfulfilled.</p>\n<p><b>H</b> ‘The consensus among conservationists is that usually any animal with a population base of less than 1,000 is headed for extinction within 60 years,’ says Rose. ‘Sixty years ago, there was only one thylacine that we know of, and that was in Hobart Zoo,’ he says.</p>\n<p><b>I</b> Dr David Pemberton, curator of zoology at the Tasmanian Museum and Art Gallery, whose PhD thesis was on the thylacine, says that despite scientific thinking that 500 animals are required to sustain a population, the Florida panther is down to a dozen or so animals and, while it does have some inbreeding problems, is still ticking along. ‘I’ll take a punt and say that, if we manage to find a thylacine in the scrub, it means that there are 50-plus animals out there.’</p>\n<p><b>J</b> After all, animals can be notoriously elusive. The strange fish known as the coelacanth, with its ‘proto-legs’, was thought to have died out along with the dinosaurs 70 million years ago until a specimen was dragged to the surface in a shark net off the south-east coast of South Africa in 1938.</p>\n<p><b>K</b> Wildlife biologist Nick Mooney has the unenviable task of investigating all ‘sightings’ of the tiger, totalling 4,000 since the mid-1980s, and averaging about 150 a year. It was Mooney who was first consulted late last month about the authenticity of digital photographic images purportedly taken by a German tourist while on a recent bushwalk in the state. On face value, Mooney says, the account of the sighting, and the two photographs submitted as the proof amount to one of the most convincing cases for the species’ survival he has seen.</p>\n<p><b>L</b> And Mooney has seen it all – the mistakes, the hoaxes, the illusions and the plausible accounts of sightings. Hoaxers aside, most people who report sightings end up believing they have seen a thylacine, and are themselves believable to the point they could pass a lie-detector test, according to Mooney. Others, having tabled a creditable report, then become utterly obsessed, like the Tasmanian who has registered 99 thylacine sightings to date. Mooney has seen individuals bankrupted by the obsession, and families destroyed. ‘It is a blind optimism that something is, rather than a cynicism that something isn’t,’ Mooney says. ‘If something crosses the road, it’s not a case of “I wonder what that was?” Rather, it is a case of “that’s a thylacine!” It is a bit like a gold prospector’s blind faith, “it has got to be there”.’</p>\n<p><b>M</b> However, Mooney treats all reports on face value. ‘I never try to embarrass people or make fools of them. But the fact that I don’t pack the car immediately they ring can often be taken as ridicule. Obsessive characters get irate that someone in my position is not out there when they think the thylacine is there.’</p>\n<p><b>N</b> But Hans Naarding, whose sighting of a striped animal two decades ago was the highlight of ‘a life of animal spotting’, remains bemused by the time and money people waste on tiger searches. He says resources would be better applied to save the Tasmanian devil, and helping migratory bird populations that are declining as a result of shrinking wetlands across Australia.</p>\n<p><b>O</b> Could the thylacine still be out there? ‘Sure,’ Naarding says. But he also says any discovery of surviving thylacines would be ‘rather pointless’. ‘How do you save a species from extinction? What could you do with it? If there are thylacines out there, they are better off right where they are.’</p>",
+      "groups": [
+       {
+        "instr": "Questions 14–17<br>Complete the summary below.<br>Choose <b>NO MORE THAN TWO WORDS</b> from the passage for each answer.",
+        "type": "html",
+        "html": "<p>The Tasmanian tiger, also called thylacine, resembles a dog and has [[14]] on its fur coat. Many fossils have been found, showing that thylacines had existed as early as [[15]] years ago. They lived throughout [[16]] before disappearing from the mainland. And soon after the [[17]] settlers arrived, the size of the thylacine population in Tasmania shrank at a higher speed.</p>"
+       },
+       {
+        "instr": "Questions 18–23<br>Look at the following statements and the list of people below.<br>Match each statement with the correct person, <b>A–D</b>.<br><b>NB</b> You may use any letter more than once.",
+        "type": "match",
+        "boxTitle": "List of People",
+        "box": [
+         [
+          "A",
+          "Hans Naarding"
+         ],
+         [
+          "B",
+          "Randolph Rose"
+         ],
+         [
+          "C",
+          "David Pemberton"
+         ],
+         [
+          "D",
+          "Nick Mooney"
+         ]
+        ],
+        "items": [
+         {
+          "q": 18,
+          "text": "His report of seeing a live thylacine in the wild attracted international interest."
+         },
+         {
+          "q": 19,
+          "text": "Many eye-witnesses’ reports are not trustworthy."
+         },
+         {
+          "q": 20,
+          "text": "It doesn’t require a certain number of animals to ensure the survival of a species."
+         },
+         {
+          "q": 21,
+          "text": "There is no hope of finding a surviving Tasmanian tiger."
+         },
+         {
+          "q": 22,
+          "text": "Do not disturb them if there are any Tasmanian tigers still living today."
+         },
+         {
+          "q": 23,
+          "text": "The interpretation of evidence can be affected by people’s beliefs."
+         }
+        ]
+       },
+       {
+        "instr": "Questions 24–26<br>Choose the correct letter, <b>A</b>, <b>B</b>, <b>C</b> or <b>D</b>.",
+        "type": "mcq",
+        "items": [
+         {
+          "q": 24,
+          "text": "Hans Naarding’s sighting has resulted in",
+          "options": [
+           "government and organisations’ cooperative efforts to protect the thylacine.",
+           "extensive interest in finding a living thylacine.",
+           "an increase in the number of reports of the thylacine worldwide.",
+           "growth of the popularity of the thylacine in literature."
+          ]
+         },
+         {
+          "q": 25,
+          "text": "The example of the coelacanth is to illustrate that",
+          "options": [
+           "it lived in the same period as the dinosaurs.",
+           "dinosaurs evolved legs.",
+           "some animals are difficult to catch in the wild.",
+           "the extinction of certain species can be mistaken."
+          ]
+         },
+         {
+          "q": 26,
+          "text": "Mooney believes that all sighting reports should be",
+          "options": [
+           "given some credit as they claim, even if they are untrue.",
+           "acted upon immediately.",
+           "viewed as equally untrustworthy.",
+           "questioned and carefully investigated."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "answers": {
+     "14": "(black) stripes",
+     "15": "12 million|twelve million",
+     "16": "Australia",
+     "17": "European",
+     "18": "A",
+     "19": "D",
+     "20": "C",
+     "21": "B",
+     "22": "A",
+     "23": "D",
+     "24": "B",
+     "25": "D",
+     "26": "A"
+    },
+    "explain": {
+     "14": {
+      "quote": "A: “it looked like a dog with black stripes on its back”",
+      "why": "→ black stripes."
+     },
+     "15": {
+      "quote": "B: “Fossils of thylacines dating from almost 12 million years ago”",
+      "why": "→ 12 million."
+     },
+     "16": {
+      "quote": "B: “They were widespread in Australia 7,000 years ago”",
+      "why": "lived throughout = widespread → Australia."
+     },
+     "17": {
+      "quote": "B: “at the time of European settlement … the decline was certainly accelerated by the new arrivals”",
+      "why": "shrank at a higher speed = decline accelerated → European."
+     },
+     "18": {
+      "quote": "E: “I was besieged by television crews, including four to five from Japan, and others from the United Kingdom …”",
+      "why": "→ A (Naarding)."
+     },
+     "19": {
+      "quote": "L: “Mooney has seen it all – the mistakes, the hoaxes, the illusions …”",
+      "why": "→ D (Mooney)."
+     },
+     "20": {
+      "quote": "I: “despite scientific thinking that 500 animals are required … the Florida panther is down to a dozen or so animals … still ticking along”",
+      "why": "→ C (Pemberton)."
+     },
+     "21": {
+      "quote": "G: “is now convinced that his dream will go unfulfilled”",
+      "why": "→ B (Rose)."
+     },
+     "22": {
+      "quote": "O: “If there are thylacines out there, they are better off right where they are.”",
+      "why": "→ A (Naarding)."
+     },
+     "23": {
+      "quote": "L: “It is a blind optimism that something is … ‘that’s a thylacine!’”",
+      "why": "Niềm tin khiến người ta hiểu sai bằng chứng → D (Mooney)."
+     },
+     "24": {
+      "quote": "E–F: “pandemonium … Government and private search parties combed the region”",
+      "why": "→ B."
+     },
+     "25": {
+      "quote": "J: “was thought to have died out along with the dinosaurs … until a specimen was dragged to the surface”",
+      "why": "Tưởng đã tuyệt chủng nhưng thật ra chưa → D."
+     },
+     "26": {
+      "quote": "M: “However, Mooney treats all reports on face value.”",
+      "why": "on face value = tin như người báo cáo nói → A."
+     }
+    }
+   }
+  },
+  {
+   "n": 28,
+   "name": "Muscle loss",
+   "reading": {
+    "passages": [
+     {
+      "title": "Muscle Loss",
+      "text": "<h3>Muscle Loss</h3>\n<p><b>A</b> For people confined to bed for long periods of time, or for astronauts in microgravity, muscle wasting is a serious problem. Wasting, or atrophy, is a symptom not only of disuse and injury, but of many diseases, including kidney failure, cancer and AIDS. Once enough muscle has been lost, a vicious cycle sets in as exercise becomes increasingly difficult, which in turn leads to disuse and further atrophy.</p>\n<p><b>B</b> Despite more than three decades of research into alternatives, the only way to stop such patients losing muscle is a long course of physiotherapy involving weight-bearing exercise, but this is of little use to the weakest and sickest – and in most cases, starts only after wasting has already set in. The use of anabolic steroids is being explored for some conditions. But these compounds have a huge range of effects on the body besides promoting muscle growth, some of them undesirable, and only appear to work well in conjunction with exercise.</p>\n<p><b>C</b> Alfred Goldberg, a cell biologist at Harvard University, began studying muscle atrophy in the late 1960s. What he and others discovered was that, rather than being a passive side effect of disuse or disease, muscle wasting is an active process controlled by a complex genetic pathway. So, if someone found out how it was turned on, it ought to be possible to turn it off. ‘Back then we didn’t know the pathway for muscle breakdown,’ says Goldberg, ‘but about five years ago our work showed that no matter what the trigger – disuse, metabolic disease or fasting – the same biochemical programme is responsible.’</p>\n<p><b>D</b> The process involves the ubiquitin-proteasome pathway (UPP), the disposal machinery used to break down unwanted proteins in the cell. Once the system has been activated, ubiquitin ‘destroy me’ labels are added to muscle proteins. This breaks down the muscle filaments within cells, but does not change the number of muscle cells. Instead, they become thinner and weaker. Further studies showed that at least 90 genes are involved in atrophy; Goldberg calls them ‘atrogenes’. Although it is still unknown which of these genes triggers atrophy, it soon became clear that two of them are essential to the process. Atrogin1 and muRF1 were first described in 2001 and are the only two atrogenes active only during muscle atrophy. They code for ubiquitin ligases, the enzymes that attach the ‘destroy me’ labels to proteins. The genes are barely active in normal muscle, but expression levels shoot up in sick animals. Knock out either, and muscle wasting all but stops.</p>\n<p><b>E</b> An experiment was conducted on a ‘superboy’ who was normal at birth, lacking fat; by the age of five, he was excellent at weightlifting, lifting as much as three kilograms. The scientists found that this is closely related to his mother, who is a professional runner, and that his extended family has unusually strong abilities. Doctors later found that the boy had a mutation in the gene that produces myostatin, a protein that normally limits muscle growth.</p>\n<p><b>F</b> There are still many gaps to be filled in, but those in the field agree that the question is no longer if we can develop anti-wasting treatments, but when. As researchers close in on this target, excitement is mounting about exactly what such treatments could achieve. Patients due to be confined to bed for more than a few days could be given the drug as soon as they begin bed rest to prevent muscle loss that would otherwise slow their recovery. Weaning patients off respirators would become easier as doctors could prevent wasting of the diaphragm. Disease need no longer lead to weakness, and broken bones would not mean long and painful physiotherapy sessions to rebuild muscle strength. And since loss of muscle mass is a major reason why we grow frail with age, an anti-wasting drug could keep older people on their feet and living independently for longer.</p>\n<p><b>G</b> The prospect of preventing atrophy is also of great interest to NASA, particularly in view of its much talked-about mission to Mars. By the time astronauts reach the Red Planet, they can expect to lose up to 25 per cent of their muscle mass and be too weak to walk, let alone put on a space suit and carry out repairs. That is why Goldberg’s work is funded by the National Space Biomedical Research Institute in Houston, Texas, set up by NASA.</p>\n<p><b>H</b> While there are valid medical and space applications for anti-wasting drugs, as a safer alternative to steroids they will inevitably be hugely tempting for athletes too, not to mention the lazy as well. Although Goldberg is keen to point out that helping cheats and couch potatoes is not the focus of his work, he admits that it will undoubtedly happen sooner or later.</p>",
+      "groups": [
+       {
+        "instr": "Questions 14–19<br>Reading Passage 2 has eight paragraphs, <b>A–H</b>.<br>Which paragraph contains the following information?<br>Write the correct letter, <b>A–H</b>.",
+        "type": "match",
+        "letters": "ABCDEFGH",
+        "items": [
+         {
+          "q": 14,
+          "text": "a description of a boy with unusual muscle strength"
+         },
+         {
+          "q": 15,
+          "text": "a reference to the limitations of current treatments for muscle loss"
+         },
+         {
+          "q": 16,
+          "text": "a mention of a space agency’s interest in anti-wasting research"
+         },
+         {
+          "q": 17,
+          "text": "a reason why space travel could lead to severe muscle loss"
+         },
+         {
+          "q": 18,
+          "text": "an explanation of the biological process that causes muscle breakdown"
+         },
+         {
+          "q": 19,
+          "text": "a prediction of the wide-ranging benefits of anti-wasting drugs"
+         }
+        ]
+       },
+       {
+        "instr": "Questions 20–21<br>Choose <b>TWO</b> letters, <b>A–E</b>.",
+        "type": "multi",
+        "qs": [
+         20,
+         21
+        ],
+        "text": "Which TWO statements are true about the genes Atrogin1 and muRF1?",
+        "options": [
+         "They are active in normal muscle tissue.",
+         "They are only active during muscle atrophy.",
+         "They prevent the breakdown of muscle proteins.",
+         "They are responsible for producing muscle filaments.",
+         "They code for enzymes that label proteins for destruction."
+        ]
+       },
+       {
+        "instr": "Questions 22–26<br>Complete the summary below.<br>Choose <b>ONE WORD ONLY</b> from the passage for each answer.",
+        "type": "html",
+        "html": "<p>The study of the ‘superboy’ revealed he had very little [[22]] at birth. By the age of five, he could lift up to [[23]] kilograms. His mother works as a [[24]], and other members of his family have [[25]] great strength. This condition is linked to a lack of [[26]].</p>"
+       }
+      ]
+     }
+    ],
+    "answers": {
+     "14": "E",
+     "15": "B",
+     "16": "G",
+     "17": "A",
+     "18": "D",
+     "19": "F",
+     "20": "B",
+     "21": "E",
+     "22": "fat",
+     "23": "three|3",
+     "24": "runner",
+     "25": "unusually",
+     "26": "myostatin"
+    },
+    "explain": {
+     "14": {
+      "quote": "E: “a ‘superboy’ … by the age of five, he was excellent at weightlifting”",
+      "why": "→ E."
+     },
+     "15": {
+      "quote": "B: “the only way … is a long course of physiotherapy … of little use to the weakest and sickest”",
+      "why": "Hạn chế của các phương pháp điều trị hiện tại → B."
+     },
+     "16": {
+      "quote": "G: “The prospect of preventing atrophy is also of great interest to NASA”",
+      "why": "→ G."
+     },
+     "17": {
+      "quote": "A: “for astronauts in microgravity, muscle wasting is a serious problem”",
+      "why": "Nguyên nhân là môi trường vi trọng lực → A. (G chỉ nói mức độ mất cơ khi lên sao Hoả, không nêu nguyên nhân.)"
+     },
+     "18": {
+      "quote": "D: “The process involves the ubiquitin-proteasome pathway … ‘destroy me’ labels are added to muscle proteins”",
+      "why": "→ D."
+     },
+     "19": {
+      "quote": "F: “excitement is mounting about exactly what such treatments could achieve. Patients … respirators … older people …”",
+      "why": "→ F."
+     },
+     "20": {
+      "quote": "D: “are the only two atrogenes active only during muscle atrophy”",
+      "why": "→ B. A sai: gen hầu như không hoạt động trong cơ bình thường."
+     },
+     "21": {
+      "quote": "D: “They code for ubiquitin ligases, the enzymes that attach the ‘destroy me’ labels to proteins.”",
+      "why": "→ E."
+     },
+     "22": {
+      "quote": "E: “normal at birth, lacking fat”",
+      "why": "→ fat."
+     },
+     "23": {
+      "quote": "E: “lifting as much as three kilograms”",
+      "why": "→ three."
+     },
+     "24": {
+      "quote": "E: “his mother, who is a professional runner”",
+      "why": "→ runner."
+     },
+     "25": {
+      "quote": "E: “his extended family has unusually strong abilities”",
+      "why": "→ unusually."
+     },
+     "26": {
+      "quote": "E: “a mutation in the gene that produces myostatin, a protein that normally limits muscle growth”",
+      "why": "Đột biến gen làm thiếu myostatin → myostatin."
+     }
+    }
+   }
+  },
+  {
+   "n": 29,
+   "name": "Memory decoding",
+   "reading": {
+    "passages": [
+     {
+      "title": "Memory Decoding",
+      "text": "<h3>Memory Decoding</h3>\n<p>Try this memory test: Study each face and compose a vivid image for the person’s first and last name. Rose Leo, for example, could be a rosebud and a lion. The Examinations School at Oxford University is an austere building of oak-panelled rooms, large Gothic windows, and looming portraits of eminent dukes and earls. It is where generations of Oxford students have tested their memory on final exams, and it is where, last August, 34 contestants gathered at the World Memory Championships to be examined in an entirely different manner.</p>\n<p><b>A</b> In timed trials, contestants were challenged to look at and then recite a two-page poem, memorize rows of 40-digit numbers, recall the names of 110 people after looking at their photographs, and perform seven other feats of extraordinary retention. Some tests took just a few minutes; others lasted hours. In the 14 years since the World Memory Championships was founded, no one has memorized the order of a shuffled deck of playing cards in less than 30 seconds. That nice round number has become the four-minute mile of competitive memory, a benchmark that the world’s best ‘mental athletes’, as some of them like to be called, are closing in on. Most contestants claim to have just average memories, and scientific testing confirms that they’re not just being modest. Their feats are based on tricks that capitalize on how the human brain encodes information. Anyone can learn them.</p>\n<p><b>B</b> Psychologists Elizabeth Valentine and John Wilding, authors of the monograph Superior Memory, recently teamed up with Eleanor Maguire, a neuroscientist at University College London, to study eight people, including Karsten, who had finished near the top of the World Memory Championships. They wondered if the contestants’ brains were different in some way. The researchers put the competitors and a group of control subjects into an MRI machine and asked them to perform several different memory tests while their brains were being scanned. When it came to memorizing sequences of three-digit numbers, the difference between the memory contestants and the control subjects was, as expected, immense. However, when they were shown photographs of magnified snowflakes, images that the competitors had never tried to memorize before, the champions did no better than the control group. When the researchers analyzed the brain scans, they found that the memory champs were activating some brain regions that were different from those the control subjects were using. These regions, which included the right posterior hippocampus, are known to be involved in visual memory and spatial navigation.</p>\n<p><b>C</b> It might seem odd that the memory contestants would use visual imagery and spatial navigation to remember numbers, but the activity makes sense when their techniques are revealed. Cooke, a 23-year-old cognitive-science graduate student with a shoulder-length mop of curly hair, is a grand master of brain storage. He can memorize the order of 10 decks of playing cards in less than an hour or one deck of cards in less than a minute. He is closing in on the 30-second deck. In the Lamb and Flag pub, Cooke pulled out a deck of cards and shuffled it. He held up three cards – the 7 of spades, the queen of clubs, and the 10 of spades. He pointed at a fireplace and said, ‘Destiny’s Child is whacking Franz Schubert with handbags.’ The next three cards were the king of hearts, the king of spades, and the jack of clubs.</p>\n<p><b>D</b> How did he do it? Cooke has already memorized a specific person, verb, and object that he associates with each card in the deck. For example, for the 7 of spades, the person (or, in this case, persons) is always the singing group Destiny’s Child, the action is surviving a storm, and the image is a dinghy. The queen of clubs is always his friend Henrietta, the action is thwacking with a handbag, and the image is of wardrobes filled with designer clothes. When Cooke commits a deck to memory, he does it three cards at a time. Every three-card group forms a single image of a person doing something to an object. The first card in the triplet becomes the person, the second the verb, the third the object. He then places those images along a specific familiar route, such as the one he took through the Lamb and Flag. In competitions, he uses an imaginary route that he has designed to be as smooth and downhill as possible. When it comes time to recall, Cooke takes a mental walk along his route and translates the images into cards. That’s why the MRIs of the memory contestants showed activation in the brain areas associated with visual imagery and spatial navigation.</p>\n<p><b>E</b> The more resonant the images are, the more difficult they are to forget. But even meaningful information is hard to remember when there’s a lot of it. That’s why competitive memorizers place their images along an imaginary route. That technique, known as the loci method, reportedly originated in 477 BC with the Greek poet Simonides of Ceos. Simonides was the sole survivor of a roof collapse that killed all the other guests at a royal banquet. The bodies were mangled beyond recognition, but Simonides was able to reconstruct the guest list by closing his eyes and recalling each individual around the dinner table. What he had discovered was that our brains are exceptionally good at remembering images and spatial information. Evolutionary psychologists have offered an explanation: presumably, our ancestors found it important to recall where they found their last meal or the way back to the cave. After Simonides’ discovery, the loci method became popular across ancient Greece as a trick for memorizing speeches and texts. Aristotle wrote about it, and later a number of treatises on the art of memory were published in Rome. Before printed books, the art of memory was considered a staple of classical education, on a par with grammar, logic, and rhetoric.</p>\n<p><b>F</b> The most famous of the naturals was the Russian journalist S.V. Shereshevski, who could recall long lists of numbers memorized decades earlier, as well as poems, strings of nonsense syllables, and just about anything else he was asked to remember. ‘The capacity of his memory had no distinct limits,’ wrote Alexander Luria, the Russian psychologist who studied him. Shereshevski also had synesthesia, a rare condition in which the senses become intertwined. For example, every number may be associated with a colour or every word with a taste. Synesthetic reactions evoke a response in more areas of the brain, making memory easier.</p>\n<p><b>G</b> K. Anders Ericsson, a Swedish-born psychologist at Florida State University, thinks anyone can acquire Shereshevski’s skills. He cites an experiment with S. F., an undergraduate who was paid to take a standard test of memory called the digit span for one hour a day, two or three days a week. When he started, he could hold, like most people, only about seven digits in his head at any given time (conveniently, the length of a phone number). Over two years, S. F. completed 250 hours of testing. By then, he had stretched his digit span from 7 to more than 80. The study of S. F. led Ericsson to believe that innately superior memory doesn’t exist at all. When he reviewed original case studies of naturals, he found that exceptional memorizers were using techniques – sometimes without realizing it – and lots of practice. Often, exceptional memory was only for a single type of material, like digits. ‘If we look at some of these memory tasks, they’re the kind of thing most people don’t even waste one hour practicing, but if they wasted 50 hours, they’d be exceptional at it,’ Ericsson says. It would be remarkable, he adds, to find a ‘person who is exceptional across a number of tasks. I don’t think that there’s any compelling evidence that there are such people.’</p>",
+      "groups": [
+       {
+        "instr": "Questions 27–31<br>Reading Passage 3 has seven paragraphs, <b>A–G</b>.<br>Which paragraph contains the following information?<br>Write the correct letter, <b>A–G</b>.",
+        "type": "match",
+        "letters": "ABCDEFG",
+        "items": [
+         {
+          "q": 27,
+          "text": "the reason why the competence of super memory is significant in academic settings"
+         },
+         {
+          "q": 28,
+          "text": "mention of a contest for extraordinary memory held in consecutive years"
+         },
+         {
+          "q": 29,
+          "text": "a demonstrative example of an extraordinary person doing an unusual recalling game"
+         },
+         {
+          "q": 30,
+          "text": "a belief that extraordinary memory can be gained through enough practice"
+         },
+         {
+          "q": 31,
+          "text": "a depiction of the rare ability which assists the extraordinary memory reactions"
+         }
+        ]
+       },
+       {
+        "instr": "Questions 32–36<br>Complete the summary below.<br>Choose <b>NO MORE THAN THREE WORDS</b> from the passage for each answer.",
+        "type": "html",
+        "html": "<p>Using visual imagery and spatial navigation to remember numbers is investigated and explained. In a pub, Ed Cooke spoke a string of odd words when he held up cards. The 7 of spades (the first card of the group) was remembered because he encoded it as a [[32]], and he commits the deck to memory [[33]] at a time. When it comes time to recall, Cooke takes a [[34]] along his route and translates the imaginary scenes into cards. This superior memory skill can be traced back to ancient times: the strategy was called the [[35]], and the art of memory had been a major subject in ancient [[36]].</p>"
+       },
+       {
+        "instr": "Questions 37–38<br>Choose <b>TWO</b> letters, <b>A–E</b>.",
+        "type": "multi",
+        "qs": [
+         37,
+         38
+        ],
+        "text": "According to the passage, which TWO activities at the World Memory Championships need good memory?",
+        "options": [
+         "memorizing long rows of digits",
+         "recalling people’s faces",
+         "writing a long Greek poem",
+         "matching names with photographs of people",
+         "recalling what people ate and did yesterday"
+        ]
+       },
+       {
+        "instr": "Questions 39–40<br>Choose <b>TWO</b> letters, <b>A–E</b>.",
+        "type": "multi",
+        "qs": [
+         39,
+         40
+        ],
+        "text": "Which TWO findings came out of the MRI experiment by Elizabeth Valentine, John Wilding and Eleanor Maguire?",
+        "options": [
+         "The champions’ brains are different in structure from those of ordinary people.",
+         "The champions performed far better than the control subjects when memorizing sequences of three-digit numbers.",
+         "The champions did much worse when they were asked to remember photographs.",
+         "The memory champions activated more brain regions than the control subjects.",
+         "Some parts of the brain that the champions used deal with visual and spatial memory."
+        ]
+       }
+      ]
+     }
+    ],
+    "answers": {
+     "27": "E",
+     "28": "A",
+     "29": "C",
+     "30": "G",
+     "31": "F",
+     "32": "person",
+     "33": "three cards",
+     "34": "mental walk",
+     "35": "loci method",
+     "36": "Greece",
+     "37": "A",
+     "38": "D",
+     "39": "B",
+     "40": "E"
+    },
+    "explain": {
+     "27": {
+      "quote": "E: “Before printed books, the art of memory was considered a staple of classical education”",
+      "why": "Trí nhớ là môn cốt lõi trong giáo dục → E."
+     },
+     "28": {
+      "quote": "A: “In the 14 years since the World Memory Championships was founded”",
+      "why": "Cuộc thi tổ chức hằng năm → A."
+     },
+     "29": {
+      "quote": "C: “He held up three cards … and said, ‘Destiny’s Child is whacking Franz Schubert with handbags.’”",
+      "why": "→ C."
+     },
+     "30": {
+      "quote": "G: “Ericsson … thinks anyone can acquire Shereshevski’s skills … lots of practice”",
+      "why": "→ G."
+     },
+     "31": {
+      "quote": "F: “Shereshevski also had synesthesia, a rare condition … making memory easier”",
+      "why": "→ F."
+     },
+     "32": {
+      "quote": "D: “The first card in the triplet becomes the person”",
+      "why": "→ person."
+     },
+     "33": {
+      "quote": "D: “he does it three cards at a time”",
+      "why": "→ three cards."
+     },
+     "34": {
+      "quote": "D: “Cooke takes a mental walk along his route and translates the images into cards”",
+      "why": "→ mental walk."
+     },
+     "35": {
+      "quote": "E: “That technique, known as the loci method”",
+      "why": "→ loci method."
+     },
+     "36": {
+      "quote": "E: “the loci method became popular across ancient Greece … a staple of classical education”",
+      "why": "→ Greece."
+     },
+     "37": {
+      "quote": "A: “memorize rows of 40-digit numbers, recall the names of 110 people after looking at their photographs”",
+      "why": "A (dãy số) và D (ghép tên với ảnh). B chỉ nhớ mặt, không có tên; C, E không được nhắc đến."
+     },
+     "38": {
+      "quote": "A: “memorize rows of 40-digit numbers, recall the names of 110 people after looking at their photographs”",
+      "why": "A (dãy số) và D (ghép tên với ảnh). B chỉ nhớ mặt, không có tên; C, E không được nhắc đến."
+     },
+     "39": {
+      "quote": "B: “When it came to memorizing sequences of three-digit numbers, the difference … was, as expected, immense … These regions … are known to be involved in visual memory and spatial navigation.”",
+      "why": "B và E. D sai: các nhà vô địch dùng vùng não khác, không phải nhiều hơn; C sai: họ làm ngang nhóm đối chứng."
+     },
+     "40": {
+      "quote": "B: “When it came to memorizing sequences of three-digit numbers, the difference … was, as expected, immense … These regions … are known to be involved in visual memory and spatial navigation.”",
+      "why": "B và E. D sai: các nhà vô địch dùng vùng não khác, không phải nhiều hơn; C sai: họ làm ngang nhóm đối chứng."
+     }
+    }
+   }
   }
  ]
 });
@@ -1851,5 +2659,13 @@ IELTS.addLinkedParts(105, [
   "book": 208,
   "test": 7,
   "part": 2
+ },
+ {
+  "n": 26,
+  "name": "The Origins of Cinema",
+  "skill": "reading",
+  "book": 101,
+  "test": 1,
+  "part": 1
  }
 ]);

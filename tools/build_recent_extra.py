@@ -1,8 +1,11 @@
 """Write data/recent-extra.js: the "Focus" book (Recent Tests > Focus) of single passages supplied as screenshots."""
 import json
+import sys
 
 import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import duck_reading_more as duck_more
 
 
 def page(title, sub, paras):
@@ -542,7 +545,7 @@ DUCK_READING = [
     ("Birds migration", 101, 14, 2),
     ("The history of tea", 101, 11, 1),
     ("Dark chocolate's health benefits", 209, 9, 2),
-    ("Lever Brothers' Sunlight soap", 101, 12, 1),
+    ("Lever Brothers' Sunlight soap", None, 0, 0),  # the list's own version: duck_reading_more.sunlight
     ("Katherine Mansfield", 203, 8, 1),
     ("A closer examination of a study on verbal and non-verbal messages", 101, 11, 3),
     ("The art of deception", 202, 8, 3),
@@ -551,7 +554,7 @@ DUCK_READING = [
     ("Multitasking and the brain", 208, 7, 2),
 ]
 duck_reading = [{"n": i + 1, "name": name, "skill": "reading", "book": b, "test": t, "part": p}
-                for i, (name, b, t, p) in enumerate(DUCK_READING)]
+                for i, (name, b, t, p) in enumerate(DUCK_READING) if b]
 
 # "Facial expression" as supplied (screenshots; numbered 27-39, no Q40). The copy stopped at paragraph G although
 # its questions use A-H; paragraph H below restates the missing content in our own words so that Q35 (H) and
@@ -621,7 +624,7 @@ js = ("/* Focus: single Reading passages supplied as screenshots (Recent Tests >
       f"IELTS.addBook({json.dumps(duck_book, ensure_ascii=False)});\n"
       f"IELTS.addLinkedParts(104, {json.dumps(duck, ensure_ascii=False, indent=1)});\n"
       "// Duck Circle Reading: passages from the Duck Circle reading list\n"
-      f"IELTS.addBook({json.dumps({'id': 105, 'title': 'Duck Circle Reading', 'tests': [{'n': len(DUCK_READING) + 1, 'name': 'Facial expression', 'reading': facial}]}, ensure_ascii=False, indent=1)});\n"
+      f"IELTS.addBook({json.dumps({'id': 105, 'title': 'Duck Circle Reading', 'tests': [{'n': len(DUCK_READING) + 1, 'name': 'Facial expression', 'reading': facial}] + [{'n': n, 'name': nm, 'reading': r} for n, nm, r in duck_more.NATIVE]}, ensure_ascii=False, indent=1)});\n"
       f"IELTS.addLinkedParts(105, {json.dumps(duck_reading, ensure_ascii=False, indent=1)});\n")
 open(os.path.join(ROOT, "data", "recent-extra.js"), "w", encoding="utf-8", newline="\n").write(js)
 print("ok", len(js))

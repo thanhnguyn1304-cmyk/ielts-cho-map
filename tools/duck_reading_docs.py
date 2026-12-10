@@ -296,3 +296,60 @@ NATIVE = [(24, "Portrait of Bianca Sforza", bianca), (25, "The Rise of Coffee Ho
           (27, "Tasmanian tiger", tiger), (28, "Muscle loss", muscle), (29, "Memory decoding", memory)]
 # already on the site: linked to the original passage
 LINKED = [{"n": 26, "name": "The Origins of Cinema", "skill": "reading", "book": 101, "test": 1, "part": 1}]
+
+
+# ---------------------------------------------------------------- Sleep study (10/12, screenshots; only Q5-13 were supplied)
+sleep = {
+    "passages": [{
+        "title": "Sleep Study on Modern-Day Hunter-Gatherers Dispels Popular Notions",
+        "text": page("Sleep Study on Modern-Day Hunter-Gatherers Dispels Popular Notions", None, [
+            ("A", "The sleep troubles common in modern life have long been blamed on our industrial society, from the city lights, long work hours and commutes, to caffeine and the Internet. Sleep researchers often look back on a time when humans were able to get more rest by sleeping and waking to the rhythms of the sun. It turns out that this may not be quite right. In fact, our ancestors may not have been getting the recommended eight hours of sleep, either."),
+            ("B", "In a recent study, researchers travelled all over the world to examine sleep in some of the world’s last remaining hunter-gatherer societies – the Hadza of Tanzania, the San of Namibia, and the Tsimane of Bolivia. Cut off from media, electricity and other distractions, these pre-industrial societies are thought to sleep the way humans did more than 10,000 years ago. Travelling to where they lived, often in humid, remote locations, researchers used medical devices to record the sleeping habits of 94 of these tribespeople and ended up collecting data representing 1,165 days."),
+            ("C", "They found very similar sleep patterns despite their geographic isolation. On average, all three groups sleep a little less than 6.5 hours a night, do not take naps, and don’t go to sleep when it gets dark. Like many of us, the Hadza, San, and Tsimane spend more time in bed – from 6.9 to 8.5 hours – than they do actually sleeping. This adds up to a sleep efficiency that is very similar to today’s industrial populations."),
+            ("D", "According to Jerome Siegel, director of the University of California’s Center for Sleep Research, evidence suggests sleep habits may not be environmental or cultural, but central to the physical makeup of humans. These findings question the millions of dollars that have been spent on research that tries to explain why some sleepers get only about six hours of sleep a night. Also, such findings question whether lack of sleep is a cause of obesity, mood disorders, and other physical and mental illnesses which have become so common in recent decades. Scientists have documented that people’s energy often falls in the mid-afternoon. Some have suggested that it’s because we’ve managed to suppress a natural desire for a nap."),
+            ("E", "However, the new study provides evidence that this is unlikely, and that napping was actually rare in hunter-gatherer societies. The researchers estimated that naps may have occurred on up to 7 percent of winter days and 22 percent of summer days. They noted that their devices were only good at detecting longer naps, so it is possible that some of the study subjects took naps that were short, perhaps 15 minutes or less."),
+            ("F", "Another fascinating finding from the study had to do with the circadian rhythms, our daily activity cycles related to sunlight. Instead of going to sleep right at dusk, tribespeople were staying awake an average of between 2.5 and 4.4 hours after sunset. All three tribes had fires going, but the light itself was much lower than you might get from a light bulb. They did, however, have a tendency to wake up anywhere between an hour before and an hour after sunrise."),
+            ("G", "Siegel and his co-authors investigated this further by looking into the significance of temperature. They found that it also played a big role, though it was somewhat less important than light in influencing sleep patterns. They wrote that ‘sleep in both the winter and summer usually occurred during the period of cooling and that waking times usually occurred near the height of the daily warming trend.’"),
+            ("H", "The tribespeople that were studied are different from people living in modern conditions in a number of respects. Importantly, almost none of them were troubled by sleeplessness. In interviews with the researchers conducted through interpreters, only 1.5 to 2.5 percent of the study subjects said they had severe difficulties sleeping more than once a year. This figure is far lower than the 10 to 30 percent recorded in many industrialized countries today. Siegel suggested that ‘mimicking aspects of the natural environment’ may therefore help treat some sleep disorders."),
+            ("I", "The tribespeople are also much healthier. Not a single one is overweight, indicating their overall higher levels of physical fitness. They also tended to have healthier hearts. Thus comes a critical question. If we can’t blame our health problems on our lack of sleep, could it be that the reason we feel so unrested is because of poor health?"),
+        ]),
+        "groups": [
+            {"instr": "Questions 5–13<br>Complete the notes below.<br>Write <b>ONE WORD ONLY</b> from the passage for each answer.", "type": "html",
+             "html": "<h4 class=\"center\">New Evidence on Sleep Patterns</h4><p><b>New ideas about napping</b></p><ul>"
+                     "<li>scientists have recorded an afternoon drop in [[5]]</li>"
+                     "<li>studies of hunter-gatherer societies show that napping was rare and occurred more often during the [[6]]</li>"
+                     "<li>the devices may not have detected [[7]] naps</li></ul><p><b>Daily activity cycles</b></p><ul>"
+                     "<li>the tribespeople went to sleep several hours after sunset with [[8]]</li>"
+                     "<li>there was little light</li>"
+                     "<li>tribespeople usually woke up around [[9]]</li>"
+                     "<li>scientists found that [[10]] had almost as much influence on sleep patterns as light</li></ul>"
+                     "<p><b>Differences between tribespeople and people in industrialised regions</b></p><ul>"
+                     "<li>[[11]] is something that very few of the tribespeople suffered from</li>"
+                     "<li>the environment of tribespeople may have been more suitable for sleep</li>"
+                     "<li>tribespeople had better fitness than industrialised populations and were not [[12]]</li>"
+                     "<li>tribespeople also had stronger [[13]]</li></ul>"},
+        ],
+    }],
+    "answers": {"5": "energy", "6": "summer", "7": "short", "8": "fires", "9": "sunrise", "10": "temperature",
+                "11": "sleeplessness", "12": "overweight", "13": "hearts"},
+    "explain": {
+        "5": ex("D: “people’s energy often falls in the mid-afternoon”", "afternoon drop = falls in the mid-afternoon → energy."),
+        "6": ex("E: “up to 7 percent of winter days and 22 percent of summer days”", "Ngủ trưa nhiều hơn vào mùa hè → summer."),
+        "7": ex("E: “their devices were only good at detecting longer naps … naps that were short”", "→ short."),
+        "8": ex("F: “staying awake … after sunset. All three tribes had fires going”", "→ fires."),
+        "9": ex("F: “wake up anywhere between an hour before and an hour after sunrise”", "→ sunrise."),
+        "10": ex("G: “temperature … also played a big role, though it was somewhat less important than light”", "almost as much influence = somewhat less important → temperature."),
+        "11": ex("H: “almost none of them were troubled by sleeplessness”", "→ sleeplessness."),
+        "12": ex("I: “Not a single one is overweight, indicating their overall higher levels of physical fitness”", "→ overweight."),
+        "13": ex("I: “They also tended to have healthier hearts.”", "stronger hearts = healthier hearts → hearts."),
+    },
+}
+
+# December Tests tab (book 103): the 9/12 reading list, all already on the site, linked in the list's order
+DEC_9 = [("The Sunlight Soap Story", 105, 13, 1), ("Portrait of Bianca Sforza", 105, 24, 1), ("The Rise of Coffee Houses", 105, 25, 1),
+         ("The Origins of Cinema", 101, 1, 1), ("Tasmanian Tiger", 105, 27, 1), ("Muscle Loss", 105, 28, 1),
+         ("Memory Decoding", 105, 29, 1), ("The Tuatara – past and future", 101, 3, 3)]
+DEC_START = 20
+DEC_LINKED = [{"n": DEC_START + i, "name": "9/12 – " + nm, "skill": "reading", "book": b, "test": t, "part": p}
+              for i, (nm, b, t, p) in enumerate(DEC_9)]
+DEC_NATIVE = [{"n": DEC_START + len(DEC_9), "name": "10/12 – Sleep study on hunter-gatherers", "reading": sleep}]

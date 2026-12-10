@@ -882,96 +882,6 @@ IELTS.addBook({
 // Listening parts already on the site, linked into Focus (resolved when the app starts)
 IELTS.addLinkedParts(103, [
  {
-  "n": 5,
-  "book": 207,
-  "test": 5,
-  "part": 1
- },
- {
-  "n": 6,
-  "book": 209,
-  "test": 9,
-  "part": 1
- },
- {
-  "n": 7,
-  "book": 209,
-  "test": 5,
-  "part": 1
- },
- {
-  "n": 8,
-  "book": 208,
-  "test": 4,
-  "part": 1
- },
- {
-  "n": 9,
-  "book": 207,
-  "test": 10,
-  "part": 1
- },
- {
-  "n": 10,
-  "book": 206,
-  "test": 3,
-  "part": 1
- },
- {
-  "n": 11,
-  "book": 209,
-  "test": 9,
-  "part": 2
- },
- {
-  "n": 12,
-  "book": 209,
-  "test": 6,
-  "part": 2
- },
- {
-  "n": 13,
-  "book": 209,
-  "test": 5,
-  "part": 2
- },
- {
-  "n": 14,
-  "book": 209,
-  "test": 2,
-  "part": 2
- },
- {
-  "n": 15,
-  "book": 202,
-  "test": 10,
-  "part": 3
- },
- {
-  "n": 16,
-  "book": 207,
-  "test": 4,
-  "part": 3
- },
- {
-  "n": 17,
-  "book": 205,
-  "test": 5,
-  "part": 4
- },
- {
-  "n": 18,
-  "book": 209,
-  "test": 9,
-  "part": 4
- },
- {
-  "n": 19,
-  "book": 209,
-  "test": 8,
-  "part": 4
- },
- {
   "n": 20,
   "name": "9/12 – The Sunlight Soap Story",
   "skill": "reading",
@@ -1143,6 +1053,90 @@ IELTS.addLinkedParts(104, [
   "book": 204,
   "test": 10,
   "part": 1
+ },
+ {
+  "n": 24,
+  "book": 207,
+  "test": 5,
+  "part": 1
+ },
+ {
+  "n": 25,
+  "book": 209,
+  "test": 9,
+  "part": 1
+ },
+ {
+  "n": 26,
+  "book": 209,
+  "test": 5,
+  "part": 1
+ },
+ {
+  "n": 27,
+  "book": 208,
+  "test": 4,
+  "part": 1
+ },
+ {
+  "n": 28,
+  "book": 207,
+  "test": 10,
+  "part": 1
+ },
+ {
+  "n": 29,
+  "book": 206,
+  "test": 3,
+  "part": 1
+ },
+ {
+  "n": 30,
+  "book": 209,
+  "test": 9,
+  "part": 2
+ },
+ {
+  "n": 31,
+  "book": 209,
+  "test": 6,
+  "part": 2
+ },
+ {
+  "n": 32,
+  "book": 209,
+  "test": 5,
+  "part": 2
+ },
+ {
+  "n": 33,
+  "book": 209,
+  "test": 2,
+  "part": 2
+ },
+ {
+  "n": 34,
+  "book": 202,
+  "test": 10,
+  "part": 3
+ },
+ {
+  "n": 35,
+  "book": 207,
+  "test": 4,
+  "part": 3
+ },
+ {
+  "n": 36,
+  "book": 209,
+  "test": 9,
+  "part": 4
+ },
+ {
+  "n": 37,
+  "book": 209,
+  "test": 8,
+  "part": 4
  }
 ]);
 // Duck Circle Reading: passages from the Duck Circle reading list

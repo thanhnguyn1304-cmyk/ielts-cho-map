@@ -528,6 +528,12 @@ for i, (name, src) in enumerate(DUCK):
         duck_tests.append({"n": i + 1, "name": name, "listening": {"parts": [part], "answers": ans}})
     else:
         duck.append({"n": i + 1, "name": name, "book": src[0], "test": src[1], "part": src[2]})
+# The former Focus listening sections (undated names) now live at the end of Duck Circle Listening
+_have = {(d["book"], d["test"], d["part"]) for d in duck}
+for b, t, p in LINKED:
+    if (b, t, p) not in _have:
+        duck.append({"n": len(DUCK) + 1 + len([d for d in duck if d["n"] > len(DUCK)]), "book": b, "test": t, "part": p})
+linked = []
 duck_book = {"id": 104, "title": "Duck Circle Listening", "tests": duck_tests}
 
 # Duck Circle reading list (screenshots), in the list's order; all already on the site, linked to the original

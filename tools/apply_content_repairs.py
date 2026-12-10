@@ -234,6 +234,56 @@ def duck_reading_keys(reading):
     reading(205, 2)['answers']['8'] = '29 centimeters|29 centimetres|29 cm'
 
 
+def vol3_standard_format(test):
+    """VOL 3 sections used in Focus / Duck Circle tabs: typed questions instead of scanned pages."""
+    def notes(rng, limit, html):
+        return [{"type": "html", "instr": f"Questions {rng}<br>Complete the notes below.<br>Write <b>{limit}</b> for each answer.", "html": html}]
+    # T9 Part 4, typed from the question paper; keys checked against the recording
+    # ("the most acute sense of smell of all, the bear"; "a smell of newly baked bread").
+    smell = test(203, 9, 'listening')
+    part = smell['parts'][3]
+    part.pop('sourcePages', None)
+    part['title'] = 'Course on the Sense of Smell'
+    part['groups'] = notes('31–40', 'ONE WORD ONLY',
+        '<h4 class="center">Course on the Sense of Smell</h4><p><b>Background</b></p><ul>'
+        '<li>People’s sense of smell is not as developed as that of some animals</li>'
+        '<li>Animal with the most accurate sense of smell is the [[31]]</li>'
+        '<li>There is a misconception that people’s sense of smell is weak</li>'
+        '<li>In fact subtle smells have great impacts on people’s mood</li>'
+        '<li>People’s noses cannot detect the [[32]] of the odour.</li></ul>'
+        '<p><b>Practical examples of how smell affects us</b></p><ul>'
+        '<li>Estate agents arranged the smell of newly made [[33]] to encourage clients to buy the property quickly</li>'
+        '<li>Dutch researchers found out that the odour of [[34]] makes people like to go to clubs</li>'
+        '<li>The smell of detergent makes students [[35]] the kitchen after using it</li>'
+        '<li>A recent study showed that people make decisions depending on [[36]]</li></ul>'
+        '<p><b>Experiments on how smells tell us people’s feelings</b></p><ul>'
+        '<li>A group of scientists chose some sweat samples from skydivers</li>'
+        '<li>Then they picked up the same subjects who worked out in a [[37]]</li>'
+        '<li>The result showed people reacted more strongly to the skydive sweat</li>'
+        '<li>Some scientists also found out that angry faces pose a [[38]]</li>'
+        '<li>Some psychologists tested whether students could smell [[39]]</li>'
+        '<li>A chef lost her sense of smell, but regained the ability by smelling [[40]] on a daily basis</li></ul>')
+    smell['answers'].update({'31': 'bear', '33': 'bread'})
+    # T10 Part 1 (keys agree with the recording).
+    film = test(203, 10, 'listening')
+    part = film['parts'][0]
+    part.pop('sourcePages', None)
+    part['title'] = 'Film Club'
+    part['groups'] = notes('1–10', 'ONE WORD AND/OR A NUMBER',
+        '<h4 class="center">Film Club</h4><p><b>Membership information</b></p>'
+        '<p>Club meets every 2 weeks</p><p>No [[1]] limit</p>'
+        '<p>Student membership costs £[[2]] per season</p>'
+        '<p>Members get:</p><ul><li>free entry to club films</li><li>£[[3]] reduction on other films at cinema</li></ul>'
+        '<p>Members are entitled to 3 hours’ free [[4]]</p>'
+        '<p><b>Films to be shown:</b></p>'
+        '<p>Oct 14: <i>Pablo</i></p><ul><li>about a child in [[5]] who runs away from home and wins a [[6]] competition on TV</li></ul>'
+        '<p>Oct 28: <i>The Soldier</i></p><ul><li>with live [[7]] accompaniment</li><li>made in the year [[8]]</li><li>type of film: a [[9]]</li></ul>'
+        '<p>Nov 11: <i>Tiger</i></p><ul><li>cartoon aimed at adults</li><li>followed by a [[10]] by the director</li></ul>')
+    # T7 Passage 3 and T8 Passage 1 are already fully typed: show the text, not the scans.
+    test(203, 7, 'reading')['passages'][2].pop('sourcePages', None)
+    test(203, 8, 'reading')['passages'][0].pop('sourcePages', None)
+
+
 def main():
     registrations = []
     tests = {}
@@ -429,6 +479,7 @@ def main():
     # Same bird passage in VOL 7 T16: paragraph F is about "setting off at the right time" (heading i).
     reading(207, 16)['answers']['19'] = 'i'
     duck_reading_keys(reading)
+    vol3_standard_format(lambda b, t, sk: tests[b, t, sk])
 
     changed = {}
     for path, text, start, end, obj, before in registrations:

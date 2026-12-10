@@ -524,7 +524,7 @@ for i, (name, src) in enumerate(DUCK):
         duck_tests.append({"n": i + 1, "name": name, "listening": {"parts": [part], "answers": ans}})
     else:
         duck.append({"n": i + 1, "name": name, "book": src[0], "test": src[1], "part": src[2]})
-duck_book = {"id": 104, "title": "Duck Circle Focus", "tests": duck_tests}
+duck_book = {"id": 104, "title": "Duck Circle Listening", "tests": duck_tests}
 
 # Duck Circle reading list (screenshots), in the list's order; all already on the site, linked to the original
 # passage. Not found anywhere (left out): How do plants talk to each other?, What are the 1,000 foods to eat
@@ -617,7 +617,7 @@ js = ("/* Focus: single Reading passages supplied as screenshots (Recent Tests >
       f"IELTS.addBook({json.dumps(book, ensure_ascii=False, indent=1)});\n"
       "// Listening parts already on the site, linked into Focus (resolved when the app starts)\n"
       f"IELTS.addLinkedParts(103, {json.dumps(linked, ensure_ascii=False, indent=1)});\n"
-      "// Duck Circle Focus: listening sections from the Duck Circle list that are already on the site\n"
+      "// Duck Circle Listening: listening sections from the Duck Circle list that are already on the site\n"
       f"IELTS.addBook({json.dumps(duck_book, ensure_ascii=False)});\n"
       f"IELTS.addLinkedParts(104, {json.dumps(duck, ensure_ascii=False, indent=1)});\n"
       "// Duck Circle Reading: passages from the Duck Circle reading list\n"

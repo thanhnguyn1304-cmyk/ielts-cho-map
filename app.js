@@ -10,8 +10,8 @@ const IELTS = (() => {
   // a test can carry a display name (e.g. "8/12") instead of its number
   const testName = (t) => t.name || `Test ${t.n}`;
   const testShort = (t) => t.name || `T${t.n}`;
-  const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id === 103 ? "🎯 Focus" : id === 104 ? "🦆 Duck Circle Focus" : id === 105 ? "🦆 Duck Circle Reading" : id > 100 ? "Recent Tests" : `Cam ${id}`;
-  const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id === 103 ? "Focus" : id === 104 ? "Duck Circle Focus" : id === 105 ? "Duck Circle Reading" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
+  const bookShort = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Reading" : id === 102 ? "Writing" : id === 103 ? "🎯 Focus" : id === 104 ? "🦆 Duck Circle Listening" : id === 105 ? "🦆 Duck Circle Reading" : id > 100 ? "Recent Tests" : `Cam ${id}`;
+  const bookFull = (id) => id >= 200 ? `VOL ${id - 200}` : id === 101 ? "Recent Reading Tests" : id === 102 ? "Recent Writing Tests" : id === 103 ? "Focus" : id === 104 ? "Duck Circle Listening" : id === 105 ? "Duck Circle Reading" : id > 100 ? "Recent Tests" : `Cambridge ${id}`;
   const SKILL_NAMES = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
 
   // ---------- storage (never required to work) ----------

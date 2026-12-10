@@ -3803,24 +3803,6 @@ IELTS.addBook({
         ]
        }
       ],
-      "sourcePages": [
-       {
-        "src": "assets/papers/v3/r7-p10-0-100.webp",
-        "alt": "VOL 3, Test 7, Reading, source page 10"
-       },
-       {
-        "src": "assets/papers/v3/r7-p11-0-100.webp",
-        "alt": "VOL 3, Test 7, Reading, source page 11"
-       },
-       {
-        "src": "assets/papers/v3/r7-p12-0-100.webp",
-        "alt": "VOL 3, Test 7, Reading, source page 12"
-       },
-       {
-        "src": "assets/papers/v3/r7-p13-0-100.webp",
-        "alt": "VOL 3, Test 7, Reading, source page 13"
-       }
-      ],
       "text": "<h3>When people are deaf to music</h3>\n<p>Music has long been considered a uniquely human concept. In fact, most psychologists agree that music is a universal human instinct. Like any ability, however, there is great variation in people's musical competence. For every brilliant pianist in the world, there are several people we refer to as 'tone deaf'. It is not simply that people with tone deafness (or 'amusia') are unable to sing in tune, they are also unable to discriminate between tones or recognize familiar melodies. Such a 'disorder' can occur after some sort of brain damage, but recently research has been undertaken in an attempt to discover the cause of congenital amusia (when people are born with the condition), which is not associated with any brain damage, hearing problems, or lack of exposure to music.</p>\n<p>According to the research of Dr. Isabelle Peretz of the University of Montreal, amusia is more complicated than the inability to distinguish pitches. An amusic (a person who has the condition of amusia) can distinguish between two pitches that are far apart, but cannot tell the difference between intervals smaller than a half step on the Western diatonic scale, while most people can easily distinguish differences smaller than that. When listening to melodies which have had a single note altered so that it is out of key with the rest of the melody, amusics do not notice a problem. As would be expected, amusics perform significantly worse at singing and tapping a rhythm along with a melody than do non-amusics.</p>\n<p>The most fascinating aspect of amusia is how specific to music it is. Because of music's close ties to language, it might be expected that a musical impairment may be caused by a language impairment. Studies suggest, however, that language and music ability are independent of one another. People with brain damage in areas critical to language are often still able to sing, despite being unable to communicate through speech. Moreover, while amusics show deficiencies in their recognition of pitch differences in melodies, they show no difficulties recognizing pitch differences in speech. Speakers of tonal languages, such as Chinese, do not report having any difficulty discriminating between words that differ only in their intonation. The linguistic cues inherent in speech make discrimination of meaning much easier for amusics. Amusics are also successful most of the time at detecting the mood of a melody, can identify a speaker based on his or her voice and can discriminate and identify environmental sounds.</p>\n<p>Recent work has been focused on locating the part of the brain that is responsible for amusia. The temporal lobes of the brain, the location of the primary auditory cortex, have been considered. It has long been believed that the temporal lobes, especially the right temporal lobe, are most active when processing musical activity, so any musical disability should logically stem from here as well. Because it has been shown that there is no hearing deficit in amusia, researchers moved on to the temporal neocortex, which is where more sophisticated processing of musical cues was thought to take place. New studies, however, have suggested that the deficits in amusics are located outside the auditory cortex. Brain scans of amusics do not show any reaction at all to differences smaller than a half step. When changes in tones are large, their brains overreact, showing twice as much activity on the right side of the brain as a normal brain hearing the same thing. These differences do not occur in the auditory cortex, indicating again that the deficits of amusia lie not in hearing impairment, but in higher processing of melodies.</p>\n<p>So what does this all mean? Looking only at the research of Peretz in the field of neuropsychology of music, it would appear that amusia is some sort of disorder. As a student of neurobiology, however, I am skeptical. Certainly the studies by Peretz that have found significant differences between the brains of so-called amusics and normal brains are legitimate. The more important question now becomes one of normality. Every trait from skin color to intelligence to mood exists on a continuum - there is a great deal of variation from one extreme to the other. Just because we recognize that basic musical ability is something that the vast majority of people have, this doesn't mean that the lack of it is abnormal.</p>\n<p>What makes an amusic worse off than a musical prodigy? Musical ability is culturally valued, and may have been a factor in survival at one point in human history, but it does not seem likely that it is being selected for on an evolutionary scale any longer. Darwin believed that music was adaptive as a way of finding a mate, but who needs to be able to sing to find a partner in an age when it is possible to express your emotions through a song on your iPod? While the idea of amusia is interesting, it seems to be just one end of the continuum of innate musical ability. Comparing this 'disorder' to learning disorders like a specific language impairment seems to be going too far. Before amusia can be declared a disability, further research must be done to determine whether lack of musical ability is actually detrimental in any way. If no disadvantages can be found of having amusia, then it is no more a disability than having poor fashion sense or bad handwriting.</p>"
      }
     ]
@@ -4038,24 +4020,6 @@ IELTS.addBook({
         "type": "html",
         "instr": "Questions 7–13<br>Complete the notes below.<br>Choose <b>ONE WORD AND/OR A NUMBER</b> from the passage for each answer.<br>Write your answers in boxes 7–13 on your answer sheet.",
         "html": "<p><b>Katherine Mansfield's adult years</b></p><p><b>[[7]]</b><br>• moved from England back to New Zealand<br>• first paid writing work was in a publication based in [[8]]<br>• her [[9]] and the New Zealand way of life made her feel dissatisfied</p><p><b>1908</b><br>• returned to London</p><p><b>1911–1919</b><br>• Met John Middleton Murry in 1911<br>• [[10]] prevented Mansfield and Murry from staying together in Paris<br>• spent time with distinguished [[11]]<br>• from 1918, tuberculosis restricted the time she spent in London</p><p><b>1920</b><br>• her [[12]] was consolidated when <i>Bliss and Other Stories</i> was published<br>• wrote several stories at 'Villa Isola Bella'</p><p><b>1923–1924</b><br>• Mansfield's [[13]] published more of her works after her death</p>"
-       }
-      ],
-      "sourcePages": [
-       {
-        "src": "assets/papers/v3/r8-p2-0-100.webp",
-        "alt": "VOL 3, Test 8, Reading, source page 2"
-       },
-       {
-        "src": "assets/papers/v3/r8-p3-0-100.webp",
-        "alt": "VOL 3, Test 8, Reading, source page 3"
-       },
-       {
-        "src": "assets/papers/v3/r8-p4-0-100.webp",
-        "alt": "VOL 3, Test 8, Reading, source page 4"
-       },
-       {
-        "src": "assets/papers/v3/r8-p5-0-100.webp",
-        "alt": "VOL 3, Test 8, Reading, source page 5"
        }
       ],
       "text": "<h3>Katherine Mansfield</h3>\n<p class=\"sub\"><i>Katherine Mansfield was a modernist writer of short fiction who was born and brought up in New Zealand</i></p>\n<p>Katherine Mansfield Beauchamp Murry was born in 1888, into a prominent family in Wellington, New Zealand. She became one of New Zealand's best-known writers, using the pen name of Katherine Mansfield. The daughter of a banker, and born into a middle-class family, she was also a first cousin of Countess Elizabeth von Arnim, a distinguished novelist in her time. Mansfield had two older sisters and a younger brother. Her father, Harold Beauchamp, went on to become the chairman of the Bank of New Zealand. In 1893, the Mansfield family moved to Karori, a suburb of Wellington, where Mansfield would spend the happiest years of her childhood; she later used her memories of this time as an inspiration for her Prelude story.</p>\n<p>Her first published stories appeared in the High School Reporter and the Wellington Girls' High School magazine in 1898 and 1899. In 1902, she developed strong feelings for a musician who played the cello, Arnold Trowell, although her feelings were not, for the most part, returned. Mansfield herself was an accomplished cellist, having received lessons from Trowell's father. Mansfield wrote in her journals of feeling isolated to some extent in New Zealand, and, in general terms of her interest in the Maori people (New Zealand's native people), who were often portrayed in a sympathetic light in her later stories, such as How Pearl Button was Kidnapped.</p>\n<p>She moved to London in 1903, where she attended Queen's College, along with her two sisters. Mansfield recommenced playing the cello, an occupation that she believed, during her time at Queen's, she would take up professionally. She also began contributing to the college newspaper, with such a dedication to it that she eventually became its editor. She was particularly interested in the works of the French writers of this period and on the 19th-century British writer, Oscar Wilde, and she was appreciated amongst fellow students at Queen's for her lively and charismatic approach to life and work. She met fellow writer Ida Baker, a South African, at the college, and the pair became lifelong friends. Mansfield did not actively support the suffragette movement in the UK. Women in New Zealand had gained the right to vote in 1893.</p>\n<p>Mansfield first began journeying into other parts of Europe in the period 1903–1906, mainly to Belgium and Germany. After finishing her schooling in England, she returned to her New Zealand home in 1906, only then beginning to write short stories in a serious way. She had several works published in Australia in a magazine called Native Companion, which was her first paid writing work, and by this time she had her mind set on becoming a professional writer. It was also the first occasion on which she used the pseudonym 'K. Mansfield'.</p>\n<p>Mansfield rapidly grew discontented with the provincial New Zealand lifestyle, and with her family. Two years later she headed again to London. Her father sent her an annual subsidy of £100 for the rest of her life. In later years, she would express both admiration and disdain for New Zealand in her journals.</p>\n<p>In 1911, Mansfield met John Middleton Murry, the Oxford scholar and editor of the literary magazine Rhythm. They were later to marry in 1918. Mansfield became a co-editor of Rhythm, which was subsequently called The Blue Review, in which more of her works were published. She and Murry lived in various houses in England and briefly in Paris. The Blue Review failed to gain enough readers and was no longer published. Their attempt to set up as writers in Paris was cut short by Murry's bankruptcy, which resulted from the failure of this and other journals. Life back in England meant frequently changed addresses and very limited funds.</p>\n<p>Between 1915 and 1918, Mansfield moved between England and Bandol, France. She and Murry developed close contact with other well-known writers of the time such as D. H. Lawrence, Bertrand Russell and Aldous Huxley. By October 1918 Mansfield had become seriously ill; she had been diagnosed with tuberculosis and was advised to enter a sanatorium. She could no longer spend winters in London. In the autumn of 1918 she was so ill that she decided to go to Ospedaletti in Italy. It was the publication of Bliss and Other Stories in 1920 that was to solidify Mansfield's reputation as a writer.</p>\n<p>Mansfield also spent time in Menton, France, as the tenant of her father's cousin at 'The Villa Isola Bella'. There she wrote what she pronounced to be '...the only story that satisfies me to any extent'.</p>\n<p>Mansfield produced a great deal of work in the final years of her life, and much of her prose and poetry remained unpublished at her death in 1923. After her death, her husband, Murry, took on the task of editing and publishing her works. His efforts resulted in two additional volumes of short stories, The Doves' Nest and Something Childish, published in 1923 and 1924 respectively, the publication of her Poems as well as a collection of critical writings (Novels and Novelists) and a number of editions of Mansfield's previously unpublished letters and journals.</p>"
@@ -4352,9 +4316,9 @@ IELTS.addBook({
      "28": "G",
      "29": "B",
      "30": "E",
-     "31": "smell",
+     "31": "bear",
      "32": "source",
-     "33": "viewers",
+     "33": "bread",
      "34": "oranges",
      "35": "clean",
      "36": "emotions",
@@ -4426,18 +4390,12 @@ IELTS.addBook({
       "audio": "t9-p3.mp3"
      },
      {
-      "title": "Test 9 · Part 4",
+      "title": "Course on the Sense of Smell",
       "groups": [
        {
         "type": "html",
-        "instr": "Questions 31–40<br>Use the question paper text above and answer each question.",
-        "html": "<details><summary>View the question paper text for Part 4</summary><pre>Questions31-40\nCompletethenotesbelow\nWriteONEWORDONLYforeachanswer.\nCourse on the Sense of Smell\nBackground\nPeople&#x27;ssense ofsmell isnot as developed as that ofsome animals\nAnimalwiththemostaccuratesenseofsmellisthe31\nThereisamisconceptionthatpeople&#x27;ssenseofsmellisweak\nIn fact subtle smells have great impacts on people&#x27;s mood\nPeople&#x27;nosescannotdetectthe32\nof the odor.\nPracticalexamplesofhowsmellaffectsus\nEstateagentsarrangedthesmellofnewlymade33\nto encourage\nclientstobuythepropertyquickly\nDutchresearchersfound out that theodorof34\nmakespeople like\nto go to clubs\nthesmellofdetergentmakesstudentsto35\nthe kitchen after using\nit\n-A recent study showed that people make decisions depending on 36\nExperiments on how smells tell us people&#x27;s feeling\nA groupofscientistschosesome sweatsamplesfromskydivers\nThen theypicked upthesamesubjectswhoworked out ina37\nSomescientists alsofound outthat angryfacespose a38\nSomepsychologiststrytotestsomestudentswhethertheycansmell\n39\na chef lost her sense of smell, but regained the ability by smelling\n40\n_on a daily basis\n\n=== PAGE 75 ===</pre></details><div class=\"interactive-answers\"><p>Question 31: [[31]]</p><p>Question 32: [[32]]</p><p>Question 33: [[33]]</p><p>Question 34: [[34]]</p><p>Question 35: [[35]]</p><p>Question 36: [[36]]</p><p>Question 37: [[37]]</p><p>Question 38: [[38]]</p><p>Question 39: [[39]]</p><p>Question 40: [[40]]</p></div>"
-       }
-      ],
-      "sourcePages": [
-       {
-        "src": "assets/papers/v3/l9-p7-0-100.webp",
-        "alt": "VOL 3, Test 9, Listening, source page 7"
+        "instr": "Questions 31–40<br>Complete the notes below.<br>Write <b>ONE WORD ONLY</b> for each answer.",
+        "html": "<h4 class=\"center\">Course on the Sense of Smell</h4><p><b>Background</b></p><ul><li>People’s sense of smell is not as developed as that of some animals</li><li>Animal with the most accurate sense of smell is the [[31]]</li><li>There is a misconception that people’s sense of smell is weak</li><li>In fact subtle smells have great impacts on people’s mood</li><li>People’s noses cannot detect the [[32]] of the odour.</li></ul><p><b>Practical examples of how smell affects us</b></p><ul><li>Estate agents arranged the smell of newly made [[33]] to encourage clients to buy the property quickly</li><li>Dutch researchers found out that the odour of [[34]] makes people like to go to clubs</li><li>The smell of detergent makes students [[35]] the kitchen after using it</li><li>A recent study showed that people make decisions depending on [[36]]</li></ul><p><b>Experiments on how smells tell us people’s feelings</b></p><ul><li>A group of scientists chose some sweat samples from skydivers</li><li>Then they picked up the same subjects who worked out in a [[37]]</li><li>The result showed people reacted more strongly to the skydive sweat</li><li>Some scientists also found out that angry faces pose a [[38]]</li><li>Some psychologists tested whether students could smell [[39]]</li><li>A chef lost her sense of smell, but regained the ability by smelling [[40]] on a daily basis</li></ul>"
        }
       ],
       "audio": "t9-p4.mp3"
@@ -4866,18 +4824,12 @@ IELTS.addBook({
     },
     "parts": [
      {
-      "title": "Test 10 · Part 1",
+      "title": "Film Club",
       "groups": [
        {
         "type": "html",
-        "instr": "Questions 1–10<br>Use the question paper text above and answer each question.",
-        "html": "<details><summary>View the question paper text for Part 1</summary><pre>Questions 1-10\nWriteONEWORDAND/ORANUMBERforeachanswer.\nFilm Club\nMembershipinformation\nClub meets every 2 weeks\nNo 1\n.limit\nStudentmembershipcosts2f\n..perseason\nMembers get:\nfreeentrytoclubfilms\n3\n.reductiononotherfilmsatcinema\nMembersareentitledto3hours&#x27;free4\nFilms to be shown:\nOct 14:Pablo\naboutachildin5\nwhorunsawayfromhomeandwins\na6\n...competitiononTV\nOct28:TheSoldier\nwith live7\n...accompaniment\nmade in the year8\ntype of film:a9\nNov 11:Tiger\ncartoonaimedatadults\nfolloww.. .oya...\n.bythedirector\n\n=== PAGE 78 ===</pre></details><div class=\"interactive-answers\"><p>Question 1: [[1]]</p><p>Question 2: [[2]]</p><p>Question 3: [[3]]</p><p>Question 4: [[4]]</p><p>Question 5: [[5]]</p><p>Question 6: [[6]]</p><p>Question 7: [[7]]</p><p>Question 8: [[8]]</p><p>Question 9: [[9]]</p><p>Question 10: [[10]]</p></div>"
-       }
-      ],
-      "sourcePages": [
-       {
-        "src": "assets/papers/v3/l10-p2-0-100.webp",
-        "alt": "VOL 3, Test 10, Listening, source page 2"
+        "instr": "Questions 1–10<br>Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+        "html": "<h4 class=\"center\">Film Club</h4><p><b>Membership information</b></p><p>Club meets every 2 weeks</p><p>No [[1]] limit</p><p>Student membership costs £[[2]] per season</p><p>Members get:</p><ul><li>free entry to club films</li><li>£[[3]] reduction on other films at cinema</li></ul><p>Members are entitled to 3 hours’ free [[4]]</p><p><b>Films to be shown:</b></p><p>Oct 14: <i>Pablo</i></p><ul><li>about a child in [[5]] who runs away from home and wins a [[6]] competition on TV</li></ul><p>Oct 28: <i>The Soldier</i></p><ul><li>with live [[7]] accompaniment</li><li>made in the year [[8]]</li><li>type of film: a [[9]]</li></ul><p>Nov 11: <i>Tiger</i></p><ul><li>cartoon aimed at adults</li><li>followed by a [[10]] by the director</li></ul>"
        }
       ],
       "audio": "t10-p1.mp3"
